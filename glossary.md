@@ -30,6 +30,7 @@ The translation columns are left empty when the English term is used as is in th
 | MoE (mixture of experts) | Only a few "experts" are active per token, e.g. 35B-A3B = 35B total, 3B active. Fast for its size, but all of it must fit in memory. | mélange d'experts | Mixture of Experts | miscela di esperti |
 | MTP (multi-token prediction) | An extra model part that guesses several tokens at once to speed up generation (DeepSeek). | prédiction multi-jetons | Multi-Token-Vorhersage | previsione multi-token |
 | Multimodal | A model that handles several kinds of input, e.g. text and images. | multimodal | multimodal | multimodale |
+| N-gram embedding | Large lookup table some models use to recognise short word sequences; it adds to the file size but little to the computation (e.g. Qwen4). | | | |
 | Omni model | A model that takes and produces text, images and speech, e.g. real-time speech to speech. | modèle omni | Omni-Modell | modello omni |
 | Open weights | Weights published for download; it does not imply that the training data or code are open. | poids ouverts | offene Gewichte | pesi aperti |
 | Parameters | The number of weights, e.g. 7B = 7 billion. Gives a rough idea of size and memory needs. | paramètres | Parameter | parametri |
@@ -58,6 +59,7 @@ The translation columns are left empty when the English term is used as is in th
 | imatrix (importance matrix) | Statistics used to choose what to keep precise when quantising. | matrice d'importance | Wichtigkeitsmatrix | matrice di importanza |
 | IQ2_XXS, IQ2_M | Very low (≈ 2-bit) "importance" quantisations of llama.cpp; they need an importance matrix. | | | |
 | Model card | The `README.md` of a Hugging Face repository: description, licence, use. | fiche du modèle | Modellkarte | scheda del modello |
+| mmproj (vision projector) | Small extra file that lets a GGUF model read images in llama.cpp. | projecteur visuel | Bildprojektor | proiettore visivo |
 | NOTICE file | File that lists the authors and original licences of the work a repository is derived from. | fichier NOTICE | NOTICE-Datei | file NOTICE |
 | NPZ (`.npz`) | NumPy archive of arrays; data only if loaded without `allow_pickle`. | | | |
 | ONNX | Open format for exchanging models between frameworks. | | | |
