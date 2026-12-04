@@ -62,7 +62,7 @@
     "web": {
       "searched": "2026-11-13",
       "scope": "Searched on 13.11.2026. Sources: Hacker News comments, Hugging Face discussions, Ollama, llama.cpp and mlx-lm issues. **Reddit could not be read** (blocked for automated reading); summaries of Reddit threads by other sites were not used as evidence. Released 15.04.2026; window: since 13.05.2026 plus the launch discussion.",
-      "summary": "Fast everyday model, Haiku level, good vision; weak for agentic coding. No comment on French or German. Users wait for a Qwen3.8 version of the 35B-A3B ([ch_sm, 04.11.2026](https://news.ycombinator.com/item?id=50370244)).",
+      "summary": "Fast everyday model, Haiku level, good vision; weak for agentic coding. No comment on French or German. Succeeded by Qwen4-35B-A3B (03.12.2026).",
       "feedback": "moderate",
       "verdict": "Fast everyday model (Haiku level), good vision; weak for agentic coding, tool-call errors"
     }

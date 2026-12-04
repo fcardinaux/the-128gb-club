@@ -2,7 +2,7 @@
   "id": "qwen3.8-27b",
   "name": "Qwen3.8-27B",
   "category": "code",
-  "usage": "Code, dense 27B",
+  "usage": "General and code, dense 27B",
   "sources": [
     {
       "kind": "ollama",
@@ -57,7 +57,7 @@
     "web": {
       "searched": "2026-11-13",
       "scope": "Searched on 13.11.2026. Sources: Hacker News comments, Hugging Face discussions, Ollama, llama.cpp and mlx-lm issues. **Reddit could not be read** (blocked for automated reading); summaries of Reddit threads by other sites were not used as evidence. Released 05.08.2026; window: everything since release.",
-      "summary": "Seen as the best local coder of its size; lower the thinking effort; watch Ollama MLX memory on the M5 Max. Rumours of Qwen4 (HN, 09.11.2026), not a release.",
+      "summary": "Seen as the best local coder of its size; lower the thinking effort; watch Ollama MLX memory on the M5 Max. Qwen4 exists as a 35B-A3B only (03.12.2026), no 27B yet.",
       "feedback": "moderate",
       "verdict": "Best local coder of its size; lower the default thinking; Ollama MLX memory leak reported on M5 Max 128 GB"
     }

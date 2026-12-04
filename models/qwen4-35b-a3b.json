@@ -1,0 +1,139 @@
+{
+  "id": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "category": "llm",
+  "usage": "General and code, fast everyday model",
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "Qwen/Qwen4-35B-A3B",
+      "role": "facts"
+    },
+    {
+      "kind": "ollama",
+      "tag": "qwen4:35b-a3b-q4_K_M"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "Apache 2.0",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked": "2026-12-04"
+    },
+    "gated": {
+      "value": false,
+      "source": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "checked": "2026-12-04"
+    },
+    "publisher": {
+      "value": "Qwen (Alibaba)",
+      "source": "https://huggingface.co/Qwen",
+      "checked": "2026-12-04"
+    },
+    "release_date": {
+      "value": "2026-12-03",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked": "2026-12-04",
+      "note": "Repository creation date."
+    },
+    "parameters_total_b": {
+      "value": 57,
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked": "2026-12-04",
+      "note": "35B, plus a 20B n-gram embedding and a 2B MTP head."
+    },
+    "parameters_active_b": {
+      "value": 3,
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked": "2026-12-04"
+    },
+    "size_gb": {
+      "value": {
+        "Ollama Q4_K_M": 37,
+        "ggml-org Q8_0 (with vision projector and MTP file)": 62.3
+      },
+      "source": "https://ollama.com/library/qwen4/tags, https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "checked": "2026-12-04"
+    },
+    "formats": {
+      "value": "safetensors; GGUF; MLX (Ollama)",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B, https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF, https://ollama.com/library/qwen4/tags",
+      "checked": "2026-12-04"
+    },
+    "runtimes": {
+      "value": "llama.cpp (support merged on 03.12.2026); Ollama from 0.40.21 (0.40.19 refuses the model)",
+      "source": "https://github.com/ggml-org/llama.cpp/pull/33626, https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "checked": "2026-12-04"
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2026-12-04"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2026-12-04",
+      "scope": "Searched on 04.12.2026, the day after the release. Sources: Hacker News comments, Hugging Face discussions, Ollama and llama.cpp issues (first page). **Reddit not read**.",
+      "summary": "Very fast on Apple silicon and solid at high reasoning effort in the first tests. No report on agentic coding yet.",
+      "feedback": "thin",
+      "verdict": "Very fast; promising first tests at high reasoning effort; agentic coding not reported yet"
+    },
+    "speed": [
+      {
+        "machine": "M5 MacBook Pro",
+        "runtime": "llama.cpp",
+        "quantisation": "UD-Q4_K_S",
+        "value": "about 84 tok/s",
+        "measured_by": "web",
+        "url": "https://news.ycombinator.com/item?id=50756539",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "About 84 tokens per second on an M5 MacBook Pro with llama.cpp, feels very fast ([simonw, 04.12.2026](https://news.ycombinator.com/item?id=50756539)).",
+      "searched": "2026-12-04",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50756539",
+          "site": "hacker-news",
+          "date": "2026-12-04",
+          "label": "simonw"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Solid and fast at high reasoning effort, without the loops of Qwen3.6-35B; not tried on agentic work ([dofm, 04.12.2026](https://news.ycombinator.com/item?id=50756750)).",
+      "searched": "2026-12-04",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50756750",
+          "site": "hacker-news",
+          "date": "2026-12-04",
+          "label": "dofm"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "At low reasoning effort, rough code suggestions ([dofm, 04.12.2026](https://news.ycombinator.com/item?id=50756750)).",
+      "searched": "2026-12-04",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50756750",
+          "site": "hacker-news",
+          "date": "2026-12-04",
+          "label": "dofm"
+        }
+      ]
+    }
+  ]
+}
