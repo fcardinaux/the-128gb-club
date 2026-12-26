@@ -26,7 +26,7 @@ No maintained depth-estimation leaderboard was found.
 | 1 | **Vision-language models** → captioning, visual Q&A, charts, screenshots, multi-image, video understanding | Photo captions and search, accessibility descriptions, UI agents, video summaries | **Yes** (Qwen3-VL, Qwen3.6, Qwen3.8, Gemma 4) | Gemma 3: Gemma licence, gated (Gemma 4 is Apache); LFM2.5-VL: LFM licence; Moondream 3: "other"; many repositories ship custom Python code |
 | 2 | **Detection** → closed-set real-time, open-vocabulary (text to boxes), grounding, pointing and counting | Inventory counts, wildlife camera triage, data labelling | Partly (Falcon Perception) | Ultralytics YOLO: AGPL-3.0 and `.pt`; RF-DETR XL, 2XL and NAS: PML 1.0 (Nano to Large are Apache) |
 | 3 | **Segmentation** → semantic, instance, panoptic; promptable; text-prompted; video object tracking | Cut-outs, land-use maps, microscopy pre-labelling, video rotoscoping | **Yes** (SAM 2.1, Falcon Perception) | SAM 3 and 3.1: gated, SAM licence; DINOv3: gated; Mask2Former "other" and `.bin`; SegFormer NVIDIA licence |
-| 4 | **Depth estimation** → relative, metric, video-consistent, LiDAR-prompted | Photo refocus, AR occlusion, 3D photos, measuring | **Yes** (MoGe-3) | Licence varies by size: Depth Anything V2 Base/Large and DA3 Large/Giant are CC BY-NC; Depth Pro: Apple licence; UniDepth CC BY-NC; Marigold v1-1 OpenRAIL++ |
+| 4 | **Depth estimation** → relative, metric, video-consistent, LiDAR-prompted | Photo refocus, AR occlusion, 3D photos, measuring | **Yes** (MoGe-3, weights non-commercial since 11.12.2026) | Licence varies by size: Depth Anything V2 Base/Large and DA3 Large/Giant are CC BY-NC; Depth Pro: Apple licence; UniDepth CC BY-NC; Marigold v1-1 OpenRAIL++ |
 | 5 | **Surface normals and intrinsic decomposition** (albedo, shading) | Relighting, material capture, VFX | Partly (MoGe-3 normals) | DSINE: custom licence; Marigold v1-1 normals and IID: OpenRAIL++ |
 | 6 | **Multi-view reconstruction, cameras, matching** → feed-forward point maps, SfM/MVS | Photogrammetry, drone mapping, camera tracking | **Yes** (MapAnything) | DUSt3R, MASt3R, CUT3R: CC BY-NC-SA; VGGT: CC BY-NC or gated; Pi3: BSD-2 (not in the strict list); Fast3R: FAIR non-commercial |
 | 7 | **Gaussian splatting and NeRF** (tools) | Virtual tours, heritage capture, scene capture | No | Original INRIA 3DGS non-commercial; OpenSplat AGPL; gsplat CUDA only |
@@ -101,7 +101,7 @@ Documented: SAM 2.1 (promptable, video), Falcon Perception (text-prompted).
 
 ### 4. Depth estimation
 
-Documented: MoGe-3 (MLX port).
+Documented: MoGe-3 (MLX port; weights CC BY-NC-SA 4.0 since 11.12.2026).
 
 | Repo | Licence | Size | Commit | Runtime | Verdict |
 |---|---|---|---|---|---|

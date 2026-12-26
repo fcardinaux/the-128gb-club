@@ -46,7 +46,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [Falcon Perception (TII)](#falcon-perception-tii) | Segmentation from a text query: instance masks for named objects or surfaces | Apache 2.0 (card tag) | safetensors | 2.53 | yes | 2026-02-22 | Promising open text-to-mask model; thin feedback | thin | 0 | [2](#falcon-perception-tii) |
 | [Gemma 4 (Google): 31B, 26B-A4B, 12B, E4B](#gemma-4-google-31b-26b-a4b-12b-e4b) | Image analysis (captions, OCR, handwriting) and general assistant; 12B and E4B also take audio | Apache 2.0 | safetensors, GGUF, MLX | 31B bf16: 62.55; 26B-A4B bf16: 51.61; 12B bf16: 23.92; E4B bf16: 15.99; 31B QAT Q4_0 GGUF + mmproj (Google): 18.85; 26B-A4B QAT Q4_0 GGUF + mmproj (Google): 15.63; 12B QAT Q4_0 GGUF + mmproj (Google): 7.16 | yes | 2026-04-02 | Strong vision for its size (12B and 26B-A4B most praised); weak at tool calling; set the image budget to 1120 tokens | rich | [10](#gemma-4-google-31b-26b-a4b-12b-e4b) | [6](#gemma-4-google-31b-26b-a4b-12b-e4b) |
 | [MapAnything, Apache variant (Meta)](#mapanything-apache-variant-meta) | Multi-view 3D reconstruction: metric points, depth, camera poses and intrinsics from one or more photos (stereo pairs included) | Apache 2.0 (card tag, GitHub README) | safetensors | 4.91 | yes | 2025-09-08 | Only permissively licensed multi-view reconstruction model found; thin feedback | thin | 0 | [1](#mapanything-apache-variant-meta) |
-| [MoGe-3 ViT-L (Microsoft), MLX port](#moge-3-vit-l-microsoft-mlx-port) | Monocular 3D geometry: metric point map, depth, surface normals and camera intrinsics from one photo | MIT (card tag) | safetensors, MLX, pickle | 1.48 | yes | 2026-08-18 | Useful one-photo geometry on Mac via MLX; metric accuracy disputed outdoors | thin | 0 | [2](#moge-3-vit-l-microsoft-mlx-port) |
+| [MoGe-3 ViT-L (Microsoft), MLX port](#moge-3-vit-l-microsoft-mlx-port) | Monocular 3D geometry: metric point map, depth, surface normals and camera intrinsics from one photo | CC BY-NC-SA 4.0 (weights, since 11.12.2026; MIT before); code MIT | safetensors, MLX, pickle | 1.48 | yes | 2026-08-18 | Useful one-photo geometry on Mac via MLX; weights now non-commercial; metric accuracy disputed outdoors | thin | 0 | [3](#moge-3-vit-l-microsoft-mlx-port) |
 | [Qwen3-VL-30B-A3B](#qwen3-vl-30b-a3b) | Image analysis | Apache 2.0 | GGUF | 19.6 | yes | 2025-09-30 | Works but slow; Qwen3.6/3.8 built-in vision praised more; thin feedback | thin | [2](#qwen3-vl-30b-a3b) | [2](#qwen3-vl-30b-a3b) |
 | [SenseNova-SI-1.3 (Qwen3-VL-8B)](#sensenova-si-13-qwen3-vl-8b) | Spatial questions on images (distances, layout, relative position), fine-tuned from Qwen3-VL-8B | Apache 2.0 (card tag) | safetensors | 17.55 | yes | 2026-04-10 | Spatially fine-tuned Qwen3-VL; untested by users | thin | 0 | [1](#sensenova-si-13-qwen3-vl-8b) |
 
@@ -972,11 +972,11 @@ Sources: huggingface `facebook/map-anything-apache`; github `facebookresearch/ma
 
 File: [`models/moge-3.json`](models/moge-3.json).
 
-Sources: huggingface `mlx-community/moge-3-vitl-mlx-fp32`; huggingface `Ruicheng/moge-3-vitl` [facts] – .pt only; github `microsoft/MoGe` [info]; huggingface `OzzyGT/MoGe_2_ViTL` [info] – MoGe-2 ViT-L (without the normal head) as fp16 safetensors, MIT with LICENSE and NOTICE; converted from Ruicheng/moge-2-vitl revision 39c4d5e9; 326.2 M parameters, 652,471,190 bytes, half of the official 1,305,030,700-byte fp32 model.pt (consistent); uploader is a Hugging Face diffusers team member; 42 downloads; checked 15.11.2026.
+Sources: huggingface `mlx-community/moge-3-vitl-mlx-fp32`; huggingface `Ruicheng/moge-3-vitl` [facts] – .pt only; github `microsoft/MoGe` [info]; huggingface `OzzyGT/MoGe_2_ViTL` [info] – MoGe-2 ViT-L (without the normal head) as fp16 safetensors, MIT with LICENSE and NOTICE; converted from Ruicheng/moge-2-vitl revision 39c4d5e9; 326.2 M parameters, 652,471,190 bytes, half of the official 1,305,030,700-byte fp32 model.pt (consistent); uploader is a Hugging Face diffusers team member; 42 downloads; checked 15.11.2026; huggingface `microsoft/moge-3-vitl` [facts] – official repository since 11.12.2026, .pt only; Ruicheng/moge-3-vitl no longer holds the weights.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
-| licence | MIT (card tag) (no LICENSE file in either repository; the official code is MIT) | [huggingface.co/mlx-community/moge-3-vitl-m…](https://huggingface.co/mlx-community/moge-3-vitl-mlx-fp32) | 2026-11-15 |
+| licence | CC BY-NC-SA 4.0 (weights, since 11.12.2026; MIT before); code MIT (Non-commercial. The MLX port, converted before the change, still shows MIT; the maintainer declines to say which licence applies to earlier copies and offers no commercial licence (microsoft/MoGe issue 183)) | [huggingface.co/microsoft/moge-3-vitl](https://huggingface.co/microsoft/moge-3-vitl), [github.com/microsoft/MoGe/commit/085eb036a…](https://github.com/microsoft/MoGe/commit/085eb036a49278290eb3d00e8d0d7b53b0fce8dc) | 2026-12-26 |
 | gated | no | [huggingface.co/mlx-community/moge-3-vitl-m…](https://huggingface.co/mlx-community/moge-3-vitl-mlx-fp32) | 2026-11-15 |
 | publisher | Microsoft (weights); MLX port by mlx-community | [huggingface.co/Ruicheng/moge-3-vitl](https://huggingface.co/Ruicheng/moge-3-vitl) | 2026-11-15 |
 | release_date | 2026-08-18 (official repository; MLX port created 02.09.2026) | [huggingface.co/Ruicheng/moge-3-vitl](https://huggingface.co/Ruicheng/moge-3-vitl) | 2026-11-15 |
@@ -992,6 +992,7 @@ Sources: huggingface `mlx-community/moge-3-vitl-mlx-fp32`; huggingface `Ruicheng
 
 - "Quality is not as good as described"; the refinement "improves some edges, but it also amplifies depth errors" ([MoGe #171, 13–16.10.2026](https://github.com/microsoft/MoGe/issues/171)). Independent reproduction of ViT-L far below the paper on KITTI (δ1 55.3 against 85.1), better on NYUv2 and ETH3D; maintainers investigating ([#173, 21.10.2026](https://github.com/microsoft/MoGe/issues/173)).
 - Normals worse than `moge-2-vitl-normal` for one user ([#163, 03.09.2026](https://github.com/microsoft/MoGe/issues/163)).
+- The weights went from MIT to a non-commercial licence, required by some training datasets; the status of copies obtained under MIT is left open ([microsoft/MoGe #183, 12–14.12.2026](https://github.com/microsoft/MoGe/issues/183)).
 
 **Neutral**
 
@@ -2185,7 +2186,7 @@ Sources: huggingface `openbmb/VoxCPM2`; huggingface `mlx-community/VoxCPM2-bf16`
 
 File: [`models/zonos3-mini.json`](models/zonos3-mini.json).
 
-Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Mini`.
+Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Mini`; huggingface `Zyphra/ZONOS3-Mini-transformers` [info] – official safetensors for Transformers (PyTorch), 27 voices included, since 16.11.2026.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2195,7 +2196,7 @@ Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Min
 | release_date | 2026-11-09 | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
 | parameters_total_b | 0.8 (sparse mixture of experts, about 0.1B active) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
 | size_gb | official (all files): 30.7; mlx-community: 1.41 | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), [huggingface.co/mlx-community/ZONOS3-Mini](https://huggingface.co/mlx-community/ZONOS3-Mini) | 2026-11-15 |
-| formats | official: mostly .pt/.bin/.pth plus a gguf folder; mlx-community: safetensors, JSON and .npz (speaker-encoder front end and preset voice embeddings) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), [huggingface.co/mlx-community/ZONOS3-Mini](https://huggingface.co/mlx-community/ZONOS3-Mini) | 2026-11-15 |
+| formats | official: safetensors (Transformers version, voices included), GGUF, and .pt/.bin/.pth; mlx-community: MLX safetensors, JSON and .npz (speaker-encoder front end and preset voice embeddings) | [huggingface.co/Zyphra/ZONOS3-Mini-transfor…](https://huggingface.co/Zyphra/ZONOS3-Mini-transformers), [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), [huggingface.co/mlx-community/ZONOS3-Mini](https://huggingface.co/mlx-community/ZONOS3-Mini) | 2026-12-26 |
 | languages | 43 languages including French and German; preset voices Gaspard (fr), Liesel and Wolfgang (de) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), [huggingface.co/mlx-community/ZONOS3-Mini](https://huggingface.co/mlx-community/ZONOS3-Mini) | 2026-11-15 |
 | runtimes | mlx-audio (native zonos3 model, mlx-community build listed in its README); ggml/Metal | [github.com/Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | 2026-11-15 |
 | fits_128gb | yes | see size_gb | 2026-11-15 |

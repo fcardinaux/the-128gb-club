@@ -11,6 +11,12 @@
     {
       "kind": "huggingface",
       "repo": "mlx-community/ZONOS3-Mini"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "Zyphra/ZONOS3-Mini-transformers",
+      "role": "info",
+      "note": "official safetensors for Transformers (PyTorch), 27 voices included, since 16.11.2026"
     }
   ],
   "facts": {
@@ -49,9 +55,9 @@
       "checked": "2026-11-15"
     },
     "formats": {
-      "value": "official: mostly .pt/.bin/.pth plus a gguf folder; mlx-community: safetensors, JSON and .npz (speaker-encoder front end and preset voice embeddings)",
-      "source": "https://huggingface.co/Zyphra/ZONOS3-Mini, https://huggingface.co/mlx-community/ZONOS3-Mini",
-      "checked": "2026-11-15"
+      "value": "official: safetensors (Transformers version, voices included), GGUF, and .pt/.bin/.pth; mlx-community: MLX safetensors, JSON and .npz (speaker-encoder front end and preset voice embeddings)",
+      "source": "https://huggingface.co/Zyphra/ZONOS3-Mini-transformers, https://huggingface.co/Zyphra/ZONOS3-Mini, https://huggingface.co/mlx-community/ZONOS3-Mini",
+      "checked": "2026-12-26"
     },
     "languages": {
       "value": "43 languages including French and German; preset voices Gaspard (fr), Liesel and Wolfgang (de)",

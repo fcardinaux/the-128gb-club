@@ -24,14 +24,20 @@
       "repo": "OzzyGT/MoGe_2_ViTL",
       "role": "info",
       "note": "MoGe-2 ViT-L (without the normal head) as fp16 safetensors, MIT with LICENSE and NOTICE; converted from Ruicheng/moge-2-vitl revision 39c4d5e9; 326.2 M parameters, 652,471,190 bytes, half of the official 1,305,030,700-byte fp32 model.pt (consistent); uploader is a Hugging Face diffusers team member; 42 downloads; checked 15.11.2026"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "microsoft/moge-3-vitl",
+      "role": "facts",
+      "note": "official repository since 11.12.2026, .pt only; Ruicheng/moge-3-vitl no longer holds the weights"
     }
   ],
   "facts": {
     "licence": {
-      "value": "MIT (card tag)",
-      "source": "https://huggingface.co/mlx-community/moge-3-vitl-mlx-fp32",
-      "checked": "2026-11-15",
-      "note": "no LICENSE file in either repository; the official code is MIT"
+      "value": "CC BY-NC-SA 4.0 (weights, since 11.12.2026; MIT before); code MIT",
+      "source": "https://huggingface.co/microsoft/moge-3-vitl, https://github.com/microsoft/MoGe/commit/085eb036a49278290eb3d00e8d0d7b53b0fce8dc",
+      "checked": "2026-12-26",
+      "note": "Non-commercial. The MLX port, converted before the change, still shows MIT; the maintainer declines to say which licence applies to earlier copies and offers no commercial licence (microsoft/MoGe issue 183)"
     },
     "gated": {
       "value": false,
@@ -83,7 +89,7 @@
       "scope": "Released 18.08.2026: all comments since release. Hacker News, Hugging Face discussions (model-card PRs only), GitHub issues of microsoft/MoGe and mlx-vlm. Reddit not readable. **Feedback thin.**",
       "summary": "Edge refinement can amplify depth errors; an independent reproduction falls far short of the paper on KITTI (outdoor), better on indoor sets; one user prefers MoGe-2 normals.",
       "feedback": "thin",
-      "verdict": "Useful one-photo geometry on Mac via MLX; metric accuracy disputed outdoors"
+      "verdict": "Useful one-photo geometry on Mac via MLX; weights now non-commercial; metric accuracy disputed outdoors"
     }
   },
   "comments": [
@@ -142,6 +148,19 @@
           "site": "github",
           "date": "2026-09-05",
           "label": "PR #2171"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "The weights went from MIT to a non-commercial licence, required by some training datasets; the status of copies obtained under MIT is left open ([microsoft/MoGe #183, 12–14.12.2026](https://github.com/microsoft/MoGe/issues/183)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://github.com/microsoft/MoGe/issues/183",
+          "site": "github",
+          "date": "2026-12-14",
+          "label": "microsoft/MoGe #183"
         }
       ]
     }
