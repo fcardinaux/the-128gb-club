@@ -16,7 +16,7 @@ Options, placed before the command:
                      public records; it is checked against FILE's sibling <name>.schema.json, and the
                      full view is written next to FILE instead of this repository
   --manifest FILE    with --private: also check consistency with a download manifest (Markdown file
-                     with a "## Manifeste" TOML block)
+                     with a "## Manifeste" TOML block); `render` then adds a "Format used" column
   --output FILE      where `render` writes its Markdown file, or `export` its JSON file (required)
 
 Never downloads weights: `refresh` only reads https://huggingface.co/api/models/<repo>.
@@ -275,6 +275,39 @@ def size_cell(rec: dict) -> str:
     return s
 
 
+FORMAT_PATTERNS = [("safetensors", r"safetensors"), ("GGUF", r"gguf"), ("MLX", r"\bmlx\b"), ("ONNX", r"onnx"),
+                   ("pickle", r"\.(?:pt|pth|bin|ckpt|pkl)\b")]
+
+
+def formats(rec: dict) -> list[str]:
+    """Weight formats recorded for a model (fact and source names), in a fixed order that implies no preference."""
+    text = " ".join([str(rec["facts"].get("formats", {}).get("value", ""))] +
+                    [s.get("repo") or "" for s in rec["sources"] if s["kind"] == "huggingface"])
+    return [name for name, pattern in FORMAT_PATTERNS if re.search(pattern, text, re.I)]
+
+
+def format_used(rec: dict, man: dict[str, dict]) -> str:
+    """Format of the files named by the manifest lines of a model."""
+    found = []
+    for mid in rec.get("manifest_ids", []):
+        entry = man.get(mid, {})
+        repo = (entry.get("hf") or "").lower()
+        if entry.get("ollama"):
+            label = "MLX (Ollama)" if re.search(r"mlx|nvfp4|mxfp", entry["ollama"]) else "GGUF (Ollama)"
+        elif not repo:
+            continue
+        elif "gguf" in repo or any("gguf" in f.lower() for f in entry.get("fichiers", [])):
+            label = "GGUF"
+        elif "mlx" in repo:
+            label = "MLX"
+        else:
+            known = formats(rec)
+            label = "GGUF" if "GGUF" in known and "safetensors" not in known else "safetensors"
+        if label not in found:
+            found.append(label)
+    return ", ".join(found) or "—"
+
+
 def size_total(rec: dict) -> float | None:
     f = rec["facts"].get("size_gb")
     if not f:
@@ -351,13 +384,15 @@ def cmd_render(_args) -> int:
         + ". **Do not edit by hand**: change the JSON files, then run the command again.",
         "",
         "Facts are verifiable: each one has its source and the date it was checked, in the model's section. "
+        "\"Formats\" lists the weight formats recorded for the model, official or third-party, without preference; \"pickle\" means `.pt`, `.pth`, `.bin` or `.ckpt` files. "
         "\"Fits 128 GB\" follows the definition in `research-method.md` (Memory target). Appraisals summarise web feedback in our own words, with links. "
         "\"Positive\" and \"Negative\" count the web comments of each kind; each count links to the model's section, "
         "where every comment is listed with its source link and date.",
         "",
     ]
     out = list(head)
-    columns = ["Model", "Usage", "Licence", "Size (GB)", "Fits 128 GB", "Released"] + (["Downloaded"] if private else []) + \
+    man = manifest() if OPTS.manifest else {}
+    columns = ["Model", "Usage", "Licence", "Formats"] + (["Format used"] if man else []) + ["Size (GB)", "Fits 128 GB", "Released"] + (["Downloaded"] if private else []) + \
               ["Web verdict", "Feedback", "Positive", "Negative"] + (["Decision"] if private else [])
 
     def row(r: dict) -> str:
@@ -367,7 +402,10 @@ def cmd_render(_args) -> int:
         name = f"[{r['name']}](#{anchor(r['name'])})"
         if private and r.get("manifest_ids"):
             name += "<br>" + ", ".join(f"`{m}`" for m in r["manifest_ids"])
-        cells = [name, cell(r.get("usage", "")), fact(r, "licence"), size_cell(r), fact(r, "fits_128gb"), fact(r, "release_date")]
+        cells = [name, cell(r.get("usage", "")), fact(r, "licence"), ", ".join(formats(r)) or "—"]
+        if man:
+            cells.append(format_used(r, man))
+        cells += [size_cell(r), fact(r, "fits_128gb"), fact(r, "release_date")]
         if private:
             down = r["facts"].get("downloaded", {}).get("value")
             cells.append(down if isinstance(down, str) else "—")

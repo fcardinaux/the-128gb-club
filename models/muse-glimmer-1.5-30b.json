@@ -1,0 +1,252 @@
+{
+  "id": "muse-glimmer-1.5-30b",
+  "name": "Muse Glimmer 1.5 30B",
+  "category": "llm",
+  "usage": "General and code; text, image and video input",
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
+      "role": "info"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "Apache 2.0",
+      "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26",
+      "note": "A separate usage policy (`USAGE_POLICY.md`) also claims to apply to users: no use under 18, no removal of the safety measures, no unlicensed legal, medical or financial practice, among others."
+    },
+    "gated": {
+      "value": false,
+      "source": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26"
+    },
+    "publisher": {
+      "value": "Meta (meta-models)",
+      "source": "https://huggingface.co/meta-models",
+      "checked": "2026-12-26"
+    },
+    "release_date": {
+      "value": "2026-12-10",
+      "source": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26",
+      "note": "createdAt of the repository; last change on 2026-12-18, first user comments on 2026-12-19."
+    },
+    "parameters_total_b": {
+      "value": 29.8,
+      "source": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26",
+      "note": "Dense, vision encoder included."
+    },
+    "size_gb": {
+      "value": {
+        "official bf16": 59.6,
+        "ggml-org GGUF Q8_0 (with vision projector and drafter)": 34.6,
+        "official GGUF INT4 (with vision projector and drafter)": 19.2,
+        "mlx-community 4-bit": 19.5
+      },
+      "source": "Hugging Face API, file sizes",
+      "checked": "2026-12-26"
+    },
+    "formats": {
+      "value": "safetensors (official, bf16); GGUF (official INT4; 8-bit by ggml-org and unsloth); MLX 4-bit (mlx-community)",
+      "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF, https://huggingface.co/ggml-org/Muse-Glimmer-1.5-30B-GGUF, https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
+      "checked": "2026-12-26"
+    },
+    "languages": {
+      "value": "not listed by the publisher",
+      "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26",
+      "note": "No user report found on French, German or Italian."
+    },
+    "runtimes": {
+      "value": "llama.cpp; mlx-vlm (images, video and drafter, merged on 21.12.2026); oMLX (image bugs still open); vLLM; SGLang",
+      "source": "https://github.com/ggml-org/llama.cpp/pulls?q=glimmer, https://github.com/Blaizzy/mlx-vlm/pull/3022, https://github.com/jundot/omlx/issues?q=glimmer, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "checked": "2026-12-26"
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2026-12-26"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2026-12-26",
+      "scope": "Released in December 2026; comments since the release. Sources: Hacker News (long result pages, only partly read), five Hugging Face discussions, pull request lists of llama.cpp, mlx-lm, mlx-vlm and oMLX. **Reddit not read**.",
+      "summary": "Well liked for code and tool use, with few tokens per task. A dense model, so slower than mixture-of-experts models of similar size on unified memory; the drafter helps. Complaints about its safeguards and its chat template. No measured speed on an M5 Max found.",
+      "feedback": "moderate",
+      "verdict": "Strong at code and tool use, concise; slow for its size because dense; heavy safeguards"
+    },
+    "speed": [
+      {
+        "machine": "DGX Spark 128 GB",
+        "runtime": "llama.cpp",
+        "quantisation": "bf16",
+        "value": "4.2 tok/s; about 10 with the drafter",
+        "measured_by": "web",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/16",
+        "date": "2026-12-19"
+      },
+      {
+        "machine": "DGX Spark 128 GB",
+        "runtime": "llama.cpp",
+        "quantisation": "Q8_0",
+        "value": "21 tok/s with the drafter",
+        "measured_by": "web",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/16",
+        "date": "2026-12-19"
+      },
+      {
+        "machine": "DGX Spark 128 GB",
+        "runtime": "llama.cpp",
+        "quantisation": "INT4",
+        "value": "51 tok/s with the drafter",
+        "measured_by": "web",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/16",
+        "date": "2026-12-19"
+      },
+      {
+        "machine": "RTX 3090",
+        "value": "about 105 tok/s",
+        "measured_by": "web",
+        "url": "https://news.ycombinator.com/item?id=51003031",
+        "date": "2026-12-22"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "Clearly ahead of Qwen4-35B-A3B on a private coding benchmark; built a small 3D game with few corrections ([ariwilson, 26.12.2026](https://news.ycombinator.com/item?id=51063389)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51063389",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "ariwilson"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Restructured a Swift application in phases on an older Mac; very concise in tokens ([dofm, 25.12.2026](https://news.ycombinator.com/item?id=51050523)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51050523",
+          "site": "hacker-news",
+          "date": "2026-12-25",
+          "label": "dofm"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Excellent tool use and good speed on an RTX 3090 Ti with LM Studio ([ajcp, 26.12.2026](https://news.ycombinator.com/item?id=51065480)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51065480",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "ajcp"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "On a Strix Halo, slower than mixture-of-experts models but economical in tokens; about 27 GB of GPU memory with context at 4 bits ([UncleOxidant, 22.12.2026](https://news.ycombinator.com/item?id=51001397)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51001397",
+          "site": "hacker-news",
+          "date": "2026-12-22",
+          "label": "UncleOxidant"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "On an M4 Max 36 GB, good at code but no better than Qwen4-35B-A3B at classifying financial records ([evanjrowley, 19.12.2026](https://news.ycombinator.com/item?id=50970250)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50970250",
+          "site": "hacker-news",
+          "date": "2026-12-19",
+          "label": "evanjrowley"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Finds the safeguards of the original too strict and uses a modified version instead ([syntaxing, 26.12.2026](https://news.ycombinator.com/item?id=51063336)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51063336",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "syntaxing"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "With thinking on, a trivial prompt led to a long, suspicious reasoning ([brofoff, 20.12.2026](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/21)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/21",
+          "site": "huggingface",
+          "date": "2026-12-20",
+          "label": "brofoff"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "The published chat template fails to load in LM Studio ([coip, 19.12.2026](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/15)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/15",
+          "site": "huggingface",
+          "date": "2026-12-19",
+          "label": "coip"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "On a DGX Spark, 8-bit and INT4 score almost the same as full precision on 50 OCR questions (46, 46 and 47 correct) ([JakeFake222, 19.12.2026](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/16)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/discussions/16",
+          "site": "huggingface",
+          "date": "2026-12-19",
+          "label": "JakeFake222"
+        }
+      ]
+    }
+  ]
+}
