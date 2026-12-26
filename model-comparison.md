@@ -6,7 +6,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 
 ## General language models
 
-9 models.
+10 models.
 
 | Model | Usage | Licence | Formats | Size (GB) | Fits 128 GB | Released | Web verdict | Feedback | Positive | Negative |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -15,6 +15,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [GLM-5.3-Flash](#glm-53-flash) | General and code, large MoE (1–2-bit) | MIT | safetensors | 328.4 (official repo) | no | 2026-08-25 | Close to Sonnet as an API model; locally 93–109 GB, tighter than DeepSeek; thin local feedback | thin | [4](#glm-53-flash) | [1](#glm-53-flash) |
 | [gpt-oss-120b](#gpt-oss-120b) | General, reasoning | Apache 2.0 | GGUF | 65.4 | yes | 2025-08-04 | Mixed | moderate | [3](#gpt-oss-120b) | [4](#gpt-oss-120b) |
 | [Kimi K3 and K3.1 Pro (Moonshot AI)](#kimi-k3-and-k31-pro-moonshot-ai) | General, reasoning and code (2.8T MoE) | other (kimi-k3, kimi-k3.1-pro) | safetensors, GGUF, MLX | 1561 | no | K3: weights late July 2026 (API 16.07.2026); K3.1 Pro: API 23.10.2026, weights early November 2026 | Near-frontier through the API (between Sonnet and Opus); unusable locally on 128 GB (0.3–2 tok/s); licence seen as not really open | moderate | [4](#kimi-k3-and-k31-pro-moonshot-ai) | [6](#kimi-k3-and-k31-pro-moonshot-ai) |
+| [Mistral 5 Nano (preview)](#mistral-5-nano-preview) | General and code, large MoE; text and image input | Mistral 5 Ecosystem Open-Weight License (modified MIT) | safetensors, GGUF, MLX | official (MXFP4): 63.3; ggml-org GGUF MXFP4 (with vision projector and MTP file): 58.7; unsloth GGUF UD-Q4_K_XL, model only: 53.4; mlx-community oQ4e with MTP: 58.5 | yes | 2026-12-16 | Often preferred to Qwen4 and Glimmer 1.5; preview; slower than Qwen4 and weak at small quantisations | moderate | [4](#mistral-5-nano-preview) | [2](#mistral-5-nano-preview) |
 | [Muse Glimmer 1.5 30B](#muse-glimmer-15-30b) | General and code; text, image and video input | Apache 2.0 | safetensors, GGUF, MLX | official bf16: 59.6; ggml-org GGUF Q8_0 (with vision projector and drafter): 34.6; official GGUF INT4 (with vision projector and drafter): 19.2; mlx-community 4-bit: 19.5 | yes | 2026-12-10 | Strong at code and tool use, concise; slow for its size because dense; heavy safeguards | moderate | [4](#muse-glimmer-15-30b) | [4](#muse-glimmer-15-30b) |
 | [Qwen3.6-35B-A3B](#qwen36-35b-a3b) | General, fast everyday model | Apache 2.0 | GGUF | 38.7 | yes | 2026-04-15 | Fast everyday model (Haiku level), good vision; weak for agentic coding, tool-call errors | moderate | [4](#qwen36-35b-a3b) | [4](#qwen36-35b-a3b) |
 | [Qwen3.8-Flash-Next](#qwen38-flash-next) | Large MoE, coding and long context | Qwen Community License 1.0 | safetensors, GGUF, MLX | official bf16: 360; ggml-org Q2_K: 83.1; ggml-org IQ4_NL: 102; mlx-community 4-bit: 111.5; ISTA-DASLab Q2_0 (incl. 28.8 GB n-gram table): 66.4; ISTA-DASLab IQ3_S (incl. 28.8 GB n-gram table): 83.6; unsloth UD-Q4_K_XL (incl. n-gram table): 111.3 | yes | 2026-08-24 | Most praised model on 128 GB Macs | thin | [3](#qwen38-flash-next) | [1](#qwen38-flash-next) |
@@ -403,6 +404,44 @@ Sources: huggingface `moonshotai/Kimi-K3` [facts] – Official weights, safetens
 - **K3.1 Pro.** Runs locally on a **MacBook Pro M5 Max with 128 GB** at about **2 tok/s decode, 8.4 tok/s prefill** (argodrive fork, SSD streaming). Same author on HF: one 96 GB GPU, 2 tok/s decode, 40 tok/s prefill. ([Argonautlabs, 2026-11-09](https://news.ycombinator.com/item?id=50431728); [konstantinnikol, HF #12 (date approx.), 2026-11-06](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/discussions/12))
 - **K3.** K3 (4-bit experts, 1.44 TB) on a 128 GB M5 Max, streaming experts from 4 SSDs (internal + 3 TB5 enclosures): 0.55 tok/s with 1 drive, about 1.0 with 4. A reply calls it painful; the author uses it only for overnight batches. Another user: 0.25–0.33 tok/s with WARP on 64/128 GB machines. ([konstantinnikol, HF #185, 2026-09-17](https://huggingface.co/moonshotai/Kimi-K3/discussions/185))
 - **K3.1 Pro.** K3.1 had dual-use cyber data removed from pretraining; one user finds it weakened for cyber tasks; a reply says it still beats K3 on cyber because it codes better, and the unrestricted checkpoint was never released. ([mapontosevenths / reissbaker, 2026-11-01](https://news.ycombinator.com/item?id=50321513))
+
+### Mistral 5 Nano (preview)
+
+File: [`models/mistral-5-nano.json`](models/mistral-5-nano.json).
+
+Sources: huggingface `mistralai/NemoChonk-Nano-95B-A7B-Preview`; huggingface `ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF` [info]; huggingface `unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF` [info]; huggingface `mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp` [info].
+
+| Fact | Value | Source | Checked |
+|---|---|---|---|
+| licence | Mistral 5 Ecosystem Open-Weight License (modified MIT) (A separate agreement with Mistral is needed to offer the model as a service to third parties, or when the licensee and its affiliates exceed US$ 1 billion of revenue over 12 months.) | [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md) | 2026-12-26 |
+| gated | no | [huggingface.co/api/models/mistralai/NemoCh…](https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| publisher | Mistral AI | [huggingface.co/mistralai](https://huggingface.co/mistralai) | 2026-12-26 |
+| release_date | 2026-12-16 (createdAt of the repository; announced on 2026-12-17 as a preview (https://mistral.ai/news/mistral-5/). No date given for the final version.) | [huggingface.co/api/models/mistralai/NemoCh…](https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| parameters_total_b | 95.2 | [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| parameters_active_b | 6.7 | [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| size_gb | official (MXFP4): 63.3; ggml-org GGUF MXFP4 (with vision projector and MTP file): 58.7; unsloth GGUF UD-Q4_K_XL, model only: 53.4; mlx-community oQ4e with MTP: 58.5 | Hugging Face API, file sizes | 2026-12-26 |
+| formats | safetensors (official, MXFP4); GGUF (ggml-org, unsloth); MLX (mlx-community) | [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview), [huggingface.co/ggml-org/NemoChonk-Nano-95B…](https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF), [huggingface.co/unsloth/NemoChonk-Nano-95B-…](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF), [huggingface.co/mlx-community/NemoChonk-Nan…](https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp) | 2026-12-26 |
+| languages | about 50, including English, French, German and Italian (No user report found on French, German or Italian.) | [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| runtimes | llama.cpp (support merged on 17.12.2026); oMLX; mlx-vlm; Ollama from 0.40.26 (text only on a Mac); vLLM (Mistral's fork); mlx-lm: pull request still open | [github.com/ggml-org/llama.cpp/pull/35028](https://github.com/ggml-org/llama.cpp/pull/35028), [github.com/ml-explore/mlx-lm/pull/2203](https://github.com/ml-explore/mlx-lm/pull/2203), [libre-software.net/ai/mistral-5-nano-mac-s…](https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/), [huggingface.co/mistralai/NemoChonk-Nano-95…](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2026-12-26 |
+| fits_128gb | yes | see size_gb | 2026-12-26 |
+
+**Web summary** (searched 2026-12-26, feedback moderate): Several users rank it above Qwen4-35B-A3B and Muse Glimmer 1.5, including on 128 GB Macs. Slower than Qwen4 on modest hardware, and weaker when heavily compressed. This is a preview: weights, licence and runtime support may still change.
+
+**Negative**
+
+- In a small quantisation, about half the speed of Qwen4, weak at tool calls and with similar mistakes ([tharkun__, 26.12.2026](https://news.ycombinator.com/item?id=51065437)).
+- Went back to Qwen4 because each task took longer (about 35 against 85 tokens per second on an old GPU) ([papyrus9244, 26.12.2026](https://news.ycombinator.com/item?id=51065589)).
+
+**Positive**
+
+- On an M3 Max 128 GB with oMLX, a real step up; prompt processing is the limit on Macs before the M5 ([mjorgers, 26.12.2026](https://news.ycombinator.com/item?id=51063761)).
+- On a Mac with the UD-Q8 build (over 100 GB of memory used), clearly better output than Qwen4, at 15 to 40 tokens per second ([abalashov, 26.12.2026](https://news.ycombinator.com/item?id=51064803)).
+- Better than both Glimmer and Qwen4 for this user, on an RTX 3090 with 64 GB of RAM ([d4rkp4ttern, 25.12.2026](https://news.ycombinator.com/item?id=51048921)).
+- Best local model in a personal benchmark, still behind commercial APIs ([egonschiele, 24.12.2026](https://news.ycombinator.com/item?id=51039447)).
+
+**Neutral**
+
+- On a Ryzen laptop, 6 tokens per second against 24 for Qwen4, but preferred because it is much less verbose ([Luker88, 26.12.2026](https://news.ycombinator.com/item?id=51065366)).
 
 ### Muse Glimmer 1.5 30B
 

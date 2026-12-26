@@ -1,0 +1,223 @@
+{
+  "id": "mistral-5-nano",
+  "name": "Mistral 5 Nano (preview)",
+  "category": "llm",
+  "usage": "General and code, large MoE; text and image input",
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp",
+      "role": "info"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "Mistral 5 Ecosystem Open-Weight License (modified MIT)",
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md",
+      "checked": "2026-12-26",
+      "note": "A separate agreement with Mistral is needed to offer the model as a service to third parties, or when the licensee and its affiliates exceed US$ 1 billion of revenue over 12 months."
+    },
+    "gated": {
+      "value": false,
+      "source": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26"
+    },
+    "publisher": {
+      "value": "Mistral AI",
+      "source": "https://huggingface.co/mistralai",
+      "checked": "2026-12-26"
+    },
+    "release_date": {
+      "value": "2026-12-16",
+      "source": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26",
+      "note": "createdAt of the repository; announced on 2026-12-17 as a preview (https://mistral.ai/news/mistral-5/). No date given for the final version."
+    },
+    "parameters_total_b": {
+      "value": 95.2,
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26"
+    },
+    "parameters_active_b": {
+      "value": 6.7,
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26"
+    },
+    "size_gb": {
+      "value": {
+        "official (MXFP4)": 63.3,
+        "ggml-org GGUF MXFP4 (with vision projector and MTP file)": 58.7,
+        "unsloth GGUF UD-Q4_K_XL, model only": 53.4,
+        "mlx-community oQ4e with MTP": 58.5
+      },
+      "source": "Hugging Face API, file sizes",
+      "checked": "2026-12-26"
+    },
+    "formats": {
+      "value": "safetensors (official, MXFP4); GGUF (ggml-org, unsloth); MLX (mlx-community)",
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview, https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF, https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF, https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp",
+      "checked": "2026-12-26"
+    },
+    "languages": {
+      "value": "about 50, including English, French, German and Italian",
+      "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26",
+      "note": "No user report found on French, German or Italian."
+    },
+    "runtimes": {
+      "value": "llama.cpp (support merged on 17.12.2026); oMLX; mlx-vlm; Ollama from 0.40.26 (text only on a Mac); vLLM (Mistral's fork); mlx-lm: pull request still open",
+      "source": "https://github.com/ggml-org/llama.cpp/pull/35028, https://github.com/ml-explore/mlx-lm/pull/2203, https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/, https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "checked": "2026-12-26"
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2026-12-26"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2026-12-26",
+      "scope": "Preview announced on 17.12.2026; comments since then. Sources: Hacker News (long result pages, only partly read), one Mac benchmark page, llama.cpp and mlx-lm pull requests. Hugging Face discussions: titles only. **Reddit not read**.",
+      "summary": "Several users rank it above Qwen4-35B-A3B and Muse Glimmer 1.5, including on 128 GB Macs. Slower than Qwen4 on modest hardware, and weaker when heavily compressed. This is a preview: weights, licence and runtime support may still change.",
+      "feedback": "moderate",
+      "verdict": "Often preferred to Qwen4 and Glimmer 1.5; preview; slower than Qwen4 and weak at small quantisations"
+    },
+    "speed": [
+      {
+        "machine": "M5 Max 128 GB",
+        "runtime": "mlx-lm (pull request)",
+        "quantisation": "MXFP4",
+        "value": "about 73 tok/s",
+        "measured_by": "web",
+        "url": "https://github.com/ml-explore/mlx-lm/pull/2203",
+        "date": "2026-12-17"
+      },
+      {
+        "machine": "M5 Ultra 96 GB",
+        "runtime": "oMLX 0.8.9",
+        "quantisation": "oQ4e (mlx-community)",
+        "value": "106 tok/s; prompt 4,860 tok/s at 8k; 137 to 183 with MTP",
+        "measured_by": "web",
+        "url": "https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/",
+        "date": "2026-12-25"
+      },
+      {
+        "machine": "M5 Ultra 96 GB",
+        "runtime": "llama.cpp b13520",
+        "quantisation": "UD-Q4_K_XL",
+        "value": "85 tok/s; prompt 1,400 tok/s; 94 to 114 with MTP",
+        "measured_by": "web",
+        "url": "https://libre-software.net/ai/mistral-5-nano-mac-studio-m5-ultra/",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "On an M3 Max 128 GB with oMLX, a real step up; prompt processing is the limit on Macs before the M5 ([mjorgers, 26.12.2026](https://news.ycombinator.com/item?id=51063761)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51063761",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "mjorgers"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "On a Mac with the UD-Q8 build (over 100 GB of memory used), clearly better output than Qwen4, at 15 to 40 tokens per second ([abalashov, 26.12.2026](https://news.ycombinator.com/item?id=51064803)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51064803",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "abalashov"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Better than both Glimmer and Qwen4 for this user, on an RTX 3090 with 64 GB of RAM ([d4rkp4ttern, 25.12.2026](https://news.ycombinator.com/item?id=51048921)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51048921",
+          "site": "hacker-news",
+          "date": "2026-12-25",
+          "label": "d4rkp4ttern"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Best local model in a personal benchmark, still behind commercial APIs ([egonschiele, 24.12.2026](https://news.ycombinator.com/item?id=51039447)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51039447",
+          "site": "hacker-news",
+          "date": "2026-12-24",
+          "label": "egonschiele"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "In a small quantisation, about half the speed of Qwen4, weak at tool calls and with similar mistakes ([tharkun__, 26.12.2026](https://news.ycombinator.com/item?id=51065437)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51065437",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "tharkun__"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Went back to Qwen4 because each task took longer (about 35 against 85 tokens per second on an old GPU) ([papyrus9244, 26.12.2026](https://news.ycombinator.com/item?id=51065589)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51065589",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "papyrus9244"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "On a Ryzen laptop, 6 tokens per second against 24 for Qwen4, but preferred because it is much less verbose ([Luker88, 26.12.2026](https://news.ycombinator.com/item?id=51065366)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51065366",
+          "site": "hacker-news",
+          "date": "2026-12-26",
+          "label": "Luker88"
+        }
+      ]
+    }
+  ]
+}
