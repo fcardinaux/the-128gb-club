@@ -66,11 +66,11 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026: Hacker News comments only (Algolia API). Reddit, Hugging Face discussions and runtime issues not read yet.",
-      "summary": "Small, Apache 2.0, a single safetensors file (no `.py`, unlike PaddleOCR-VL). Almost no feedback: read the Hugging Face discussions and test before deciding.",
-      "feedback": "none",
-      "verdict": "Almost no feedback; single safetensors file"
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026: Hacker News comments only (Algolia API). Reddit, Hugging Face discussions and runtime issues not read yet. Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
+      "summary": "Small, Apache 2.0, a single safetensors file (no `.py`, unlike PaddleOCR-VL). One user runs it in an OCR pipeline; no opinion on quality found.",
+      "feedback": "thin",
+      "verdict": "One user report, no opinion on quality; single safetensors file"
     }
   },
   "comments": [
@@ -84,6 +84,19 @@
           "site": "hacker-news",
           "date": "2026-08-14",
           "label": "dcan"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Used at Q8_0 for OCR of text fragments, next to Paddle models ([Koffiepoeder, 01.12.2026](https://news.ycombinator.com/item?id=50720906)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50720906",
+          "site": "hacker-news",
+          "date": "2026-12-01",
+          "label": "Koffiepoeder"
         }
       ]
     }

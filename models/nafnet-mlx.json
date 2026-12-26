@@ -80,8 +80,8 @@
     "web": {
       "verdict": "No feedback; niche MLX conversion",
       "summary": "Classic denoise/deblur network converted to MLX; runtime immature.",
-      "searched": "2026-11-13",
-      "scope": "Conversion 06.2026: all comments. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked.",
+      "searched": "2026-12-26",
+      "scope": "Conversion 06.2026: all comments. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

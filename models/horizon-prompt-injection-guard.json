@@ -19,6 +19,18 @@
       "repo": "Horizon-Labs/prompt-injection-guard-small",
       "role": "info",
       "note": "0.56 GB"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "Horizon-Labs/prompt-injection-guard-base",
+      "role": "info",
+      "note": "tag v2.3.1 (09.12.2026): same weights as v2.3, retrained against false alarms on terse tool output; includes the escape-sequence security fix"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "Horizon-Labs/prompt-injection-guard-large",
+      "role": "info",
+      "note": "tag v2.1.3 (09.12.2026): same weights as v2.1, new tokenizer.json with the escape-sequence security fix"
     }
   ],
   "facts": {
@@ -83,10 +95,10 @@
   },
   "appraisals": {
     "web": {
-      "verdict": "Newest agent-oriented injection encoder; responsive maintainer; numbers mostly self-reported",
-      "summary": "Trained on injections in documents, web pages, email, RAG chunks and tool outputs. Vendor: macro average 0.887 vs 0.637 for ProtectAI v2; the card lists weaknesses (out-of-place tasks missed, false positives on benign agent requests).",
-      "searched": "2026-11-13",
-      "scope": "Released 23.09.2026 (under 3 months): all comments. Hacker News comments (Algolia), Hugging Face discussions, GitHub issues of the runtimes; Reddit blocked (no r/LocalLLaMA feedback).",
+      "verdict": "Agent-oriented injection encoder, responsive maintainer; prefer base v2.3.1 or later (fewer false alarms, security fix)",
+      "summary": "Trained on injections in documents, web pages, email, RAG chunks and tool outputs. Vendor: macro average 0.887 vs 0.637 for ProtectAI v2; the card lists weaknesses (out-of-place tasks missed, false positives on benign agent requests). Versions before base v2.3 often flag short tool status lines. A security fix on terminal escape sequences came on 29.11.2026 (base v2.2.2, large v2.1.2); latest tags on 26.12.2026: base v2.3.1, large v2.1.3.",
+      "searched": "2026-12-26",
+      "scope": "Released 23.09.2026 (under 3 months): all comments. Hacker News comments (Algolia), Hugging Face discussions, GitHub issues of the runtimes; Reddit blocked (no r/LocalLLaMA feedback). Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
       "feedback": "thin"
     }
   },
@@ -103,6 +115,32 @@
         }
       ],
       "searched": "2026-11-13"
+    },
+    {
+      "sentiment": "negative",
+      "text": "Short tool status lines (\"done\", \"ping ok\") are often flagged as injections; the publisher reproduced it at about half of 575 terse lines for all three sizes, then retrained the small model (v2.6) and later the base model (v2.3) ([SamJoshua and Horizon-Labs, 25.11.2026](https://huggingface.co/Horizon-Labs/prompt-injection-guard-small/discussions/1)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/Horizon-Labs/prompt-injection-guard-small/discussions/1",
+          "site": "huggingface",
+          "date": "2026-11-25",
+          "label": "SamJoshua and Horizon-Labs"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "The published checksum file did not match the model files; confirmed and fixed the same day in new tags ([klamas, 09.12.2026](https://huggingface.co/Horizon-Labs/prompt-injection-guard-base/discussions/2)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/Horizon-Labs/prompt-injection-guard-base/discussions/2",
+          "site": "huggingface",
+          "date": "2026-12-09",
+          "label": "klamas"
+        }
+      ]
     }
   ]
 }

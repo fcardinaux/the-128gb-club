@@ -73,8 +73,8 @@
     "web": {
       "verdict": "Little feedback; small dedicated translation model, 33 languages",
       "summary": "Strong dedicated translation model, EN/FR/DE/IT included; little feedback, and no user comparison found with general LLMs such as Qwen3.8-27B or gpt-oss-120b.",
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026: Hacker News comments (Algolia API). Reddit, Hugging Face discussions and runtime issues not read.",
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026: Hacker News comments (Algolia API). Reddit, Hugging Face discussions and runtime issues not read. Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
       "feedback": "thin"
     }
   },
@@ -101,6 +101,19 @@
         }
       ],
       "searched": "2026-11-13"
+    },
+    {
+      "sentiment": "negative",
+      "text": "The official GGUF files declare the dollar sign as an end token, so llama.cpp may cut an output that contains LaTeX or a dollar sign; found in the file metadata, not measured in generation. The safetensors source declares the right token ([NagaYu, 18.12.2026](https://huggingface.co/tencent/Hy-MT2-7B-GGUF/discussions/6)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF/discussions/6",
+          "site": "huggingface",
+          "date": "2026-12-18",
+          "label": "NagaYu"
+        }
+      ]
     }
   ]
 }

@@ -97,10 +97,10 @@
   },
   "appraisals": {
     "web": {
-      "verdict": "Most praised model on 128 GB Macs",
-      "summary": "Praised on Hacker News; licence not Apache 2.0 or MIT.",
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026: Hacker News comments only, collected while researching other models.",
+      "verdict": "Most praised model on 128 GB Macs; one report of repetition beyond 100,000 tokens",
+      "summary": "Praised on Hacker News; licence not Apache 2.0 or MIT. One user reports repeated tokens above about 100,000 tokens of context, at 3 and 4 bits.",
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026: Hacker News comments only, collected while researching other models. Updated on 26.12.2026: titles of the Hugging Face discussions, a few of them read; Hacker News not searched again.",
       "feedback": "thin"
     }
   },
@@ -156,6 +156,32 @@
         }
       ],
       "searched": "2026-11-15"
+    },
+    {
+      "sentiment": "negative",
+      "text": "Below 4 bits, random and repeated tokens appear above about 100,000 tokens of context ([Duonglv, 02.12.2026](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/discussions/83)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/discussions/83",
+          "site": "huggingface",
+          "date": "2026-12-02",
+          "label": "Duonglv"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "A 4-bit Unsloth build also ends up repeating one character at about 100,000 tokens ([Duonglv, 03.12.2026](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/95)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/95",
+          "site": "huggingface",
+          "date": "2026-12-03",
+          "label": "Duonglv"
+        }
+      ]
     }
   ]
 }

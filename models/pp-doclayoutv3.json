@@ -7,6 +7,12 @@
     {
       "kind": "huggingface",
       "repo": "PaddlePaddle/PP-DocLayoutV3_safetensors"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "PaddlePaddle/PP-DocLayoutV4_safetensors",
+      "role": "info",
+      "note": "successor used by PaddleOCR-VL 1.8 and MinerU 4.5; Apache 2.0, 0.14 GB; handles skewed and deformed pages"
     }
   ],
   "facts": {
@@ -61,9 +67,9 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-15",
-      "scope": "Released 20.01.2026 (weights); window: since 15.05.2026 plus the launch discussions. Hugging Face discussions of both PP-DocLayoutV3 repositories. Reddit not read. **Feedback thin.**",
-      "summary": "Few reports: safetensors fastest of three back-ends on an NVIDIA GPU; some pages, often small images, return no layout at all; nothing on French or German.",
+      "searched": "2026-12-26",
+      "scope": "Released 20.01.2026 (weights); window: since 15.05.2026 plus the launch discussions. Hugging Face discussions of both PP-DocLayoutV3 repositories. Reddit not read. **Feedback thin.** Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
+      "summary": "Few reports: safetensors fastest of three back-ends on an NVIDIA GPU; some pages, often small images, return no layout at all; nothing on French or German. Succeeded by PP-DocLayoutV4 (used by PaddleOCR-VL 1.8 since 03.12.2026).",
       "feedback": "thin",
       "verdict": "Small shared layout module; thin feedback; Mac pipeline support unclear"
     }

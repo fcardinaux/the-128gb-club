@@ -16,10 +16,10 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [gpt-oss-120b](#gpt-oss-120b) | General, reasoning | Apache 2.0 | GGUF | 65.4 | yes | 2025-08-04 | Mixed | moderate | [3](#gpt-oss-120b) | [4](#gpt-oss-120b) |
 | [Kimi K3 and K3.1 Pro (Moonshot AI)](#kimi-k3-and-k31-pro-moonshot-ai) | General, reasoning and code (2.8T MoE) | other (kimi-k3, kimi-k3.1-pro) | safetensors, GGUF, MLX | 1561 | no | K3: weights late July 2026 (API 16.07.2026); K3.1 Pro: API 23.10.2026, weights early November 2026 | Near-frontier through the API (between Sonnet and Opus); unusable locally on 128 GB (0.3–2 tok/s); licence seen as not really open | moderate | [4](#kimi-k3-and-k31-pro-moonshot-ai) | [6](#kimi-k3-and-k31-pro-moonshot-ai) |
 | [Mistral 5 Nano (preview)](#mistral-5-nano-preview) | General and code, large MoE; text and image input | Mistral 5 Ecosystem Open-Weight License (modified MIT) | safetensors, GGUF, MLX | official (MXFP4): 63.3; ggml-org GGUF MXFP4 (with vision projector and MTP file): 58.7; unsloth GGUF UD-Q4_K_XL, model only: 53.4; mlx-community oQ4e with MTP: 58.5 | yes | 2026-12-16 | Often preferred to Qwen4 and Glimmer 1.5; preview; slower than Qwen4 and weak at small quantisations | moderate | [4](#mistral-5-nano-preview) | [2](#mistral-5-nano-preview) |
-| [Muse Glimmer 1.5 30B](#muse-glimmer-15-30b) | General and code; text, image and video input | Apache 2.0 | safetensors, GGUF, MLX | official bf16: 59.6; ggml-org GGUF Q8_0 (with vision projector and drafter): 34.6; official GGUF INT4 (with vision projector and drafter): 19.2; mlx-community 4-bit: 19.5 | yes | 2026-12-10 | Strong at code and tool use, concise; slow for its size because dense; heavy safeguards | moderate | [4](#muse-glimmer-15-30b) | [4](#muse-glimmer-15-30b) |
+| [Muse Glimmer 1.5 30B](#muse-glimmer-15-30b) | General and code; text, image and video input | Apache 2.0 | safetensors, GGUF, MLX | official bf16: 59.6; ggml-org GGUF Q8_0 (with vision projector and drafter): 34.6; official GGUF INT4 (with vision projector and drafter): 19.2; mlx-community 4-bit: 19.5 | yes | 2026-12-10 | Strong at code and tool use, concise; slow for its size because dense; heavy safeguards | moderate | [6](#muse-glimmer-15-30b) | [4](#muse-glimmer-15-30b) |
 | [Qwen3.6-35B-A3B](#qwen36-35b-a3b) | General, fast everyday model | Apache 2.0 | GGUF | 38.7 | yes | 2026-04-15 | Fast everyday model (Haiku level), good vision; weak for agentic coding, tool-call errors | moderate | [4](#qwen36-35b-a3b) | [4](#qwen36-35b-a3b) |
-| [Qwen3.8-Flash-Next](#qwen38-flash-next) | Large MoE, coding and long context | Qwen Community License 1.0 | safetensors, GGUF, MLX | official bf16: 360; ggml-org Q2_K: 83.1; ggml-org IQ4_NL: 102; mlx-community 4-bit: 111.5; ISTA-DASLab Q2_0 (incl. 28.8 GB n-gram table): 66.4; ISTA-DASLab IQ3_S (incl. 28.8 GB n-gram table): 83.6; unsloth UD-Q4_K_XL (incl. n-gram table): 111.3 | yes | 2026-08-24 | Most praised model on 128 GB Macs | thin | [3](#qwen38-flash-next) | [1](#qwen38-flash-next) |
-| [Qwen4-35B-A3B](#qwen4-35b-a3b) | General and code, fast everyday model | Apache 2.0 | safetensors, GGUF, MLX | Ollama Q4_K_M: 37; ggml-org Q8_0 (with vision projector and MTP file): 62.3 | yes | 2026-12-03 | Very fast; promising first tests at high reasoning effort; agentic coding not reported yet | thin | [2](#qwen4-35b-a3b) | [1](#qwen4-35b-a3b) |
+| [Qwen3.8-Flash-Next](#qwen38-flash-next) | Large MoE, coding and long context | Qwen Community License 1.0 | safetensors, GGUF, MLX | official bf16: 360; ggml-org Q2_K: 83.1; ggml-org IQ4_NL: 102; mlx-community 4-bit: 111.5; ISTA-DASLab Q2_0 (incl. 28.8 GB n-gram table): 66.4; ISTA-DASLab IQ3_S (incl. 28.8 GB n-gram table): 83.6; unsloth UD-Q4_K_XL (incl. n-gram table): 111.3 | yes | 2026-08-24 | Most praised model on 128 GB Macs; one report of repetition beyond 100,000 tokens | thin | [3](#qwen38-flash-next) | [3](#qwen38-flash-next) |
+| [Qwen4-35B-A3B](#qwen4-35b-a3b) | General and code, fast everyday model | Apache 2.0 | safetensors, GGUF, MLX | Ollama Q4_K_M: 37; ggml-org Q8_0 (with vision projector and MTP file): 62.3 | yes | 2026-12-03 | Very fast; mixed on agentic coding; rewrites dates in URLs when thinking is on | moderate | [4](#qwen4-35b-a3b) | [3](#qwen4-35b-a3b) |
 
 ## Code
 
@@ -45,7 +45,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 |---|---|---|---|---|---|---|---|---|---|---|
 | [Falcon Perception (TII)](#falcon-perception-tii) | Segmentation from a text query: instance masks for named objects or surfaces | Apache 2.0 (card tag) | safetensors | 2.53 | yes | 2026-02-22 | Promising open text-to-mask model; thin feedback | thin | 0 | [2](#falcon-perception-tii) |
 | [Gemma 4 (Google): 31B, 26B-A4B, 12B, E4B](#gemma-4-google-31b-26b-a4b-12b-e4b) | Image analysis (captions, OCR, handwriting) and general assistant; 12B and E4B also take audio | Apache 2.0 | safetensors, GGUF, MLX | 31B bf16: 62.55; 26B-A4B bf16: 51.61; 12B bf16: 23.92; E4B bf16: 15.99; 31B QAT Q4_0 GGUF + mmproj (Google): 18.85; 26B-A4B QAT Q4_0 GGUF + mmproj (Google): 15.63; 12B QAT Q4_0 GGUF + mmproj (Google): 7.16 | yes | 2026-04-02 | Strong vision for its size (12B and 26B-A4B most praised); weak at tool calling; set the image budget to 1120 tokens | rich | [10](#gemma-4-google-31b-26b-a4b-12b-e4b) | [6](#gemma-4-google-31b-26b-a4b-12b-e4b) |
-| [MapAnything, Apache variant (Meta)](#mapanything-apache-variant-meta) | Multi-view 3D reconstruction: metric points, depth, camera poses and intrinsics from one or more photos (stereo pairs included) | Apache 2.0 (card tag, GitHub README) | safetensors | 4.91 | yes | 2025-09-08 | Only permissively licensed multi-view reconstruction model found; thin feedback | thin | 0 | [1](#mapanything-apache-variant-meta) |
+| [MapAnything, Apache variant (Meta)](#mapanything-apache-variant-meta) | Multi-view 3D reconstruction: metric points, depth, camera poses and intrinsics from one or more photos (stereo pairs included) | Apache 2.0 (card tag, GitHub README) | safetensors | 4.91 | yes | 2025-09-08 | Only permissively licensed multi-view reconstruction model found; thin feedback | thin | [1](#mapanything-apache-variant-meta) | [1](#mapanything-apache-variant-meta) |
 | [MoGe-3 ViT-L (Microsoft), MLX port](#moge-3-vit-l-microsoft-mlx-port) | Monocular 3D geometry: metric point map, depth, surface normals and camera intrinsics from one photo | CC BY-NC-SA 4.0 (weights, since 11.12.2026; MIT before); code MIT | safetensors, MLX, pickle | 1.48 | yes | 2026-08-18 | Useful one-photo geometry on Mac via MLX; weights now non-commercial; metric accuracy disputed outdoors | thin | 0 | [3](#moge-3-vit-l-microsoft-mlx-port) |
 | [Qwen3-VL-30B-A3B](#qwen3-vl-30b-a3b) | Image analysis | Apache 2.0 | GGUF | 19.6 | yes | 2025-09-30 | Works but slow; Qwen3.6/3.8 built-in vision praised more; thin feedback | thin | [2](#qwen3-vl-30b-a3b) | [2](#qwen3-vl-30b-a3b) |
 | [SenseNova-SI-1.3 (Qwen3-VL-8B)](#sensenova-si-13-qwen3-vl-8b) | Spatial questions on images (distances, layout, relative position), fine-tuned from Qwen3-VL-8B | Apache 2.0 (card tag) | safetensors | 17.55 | yes | 2026-04-10 | Spatially fine-tuned Qwen3-VL; untested by users | thin | 0 | [1](#sensenova-si-13-qwen3-vl-8b) |
@@ -77,7 +77,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 |---|---|---|---|---|---|---|---|---|---|---|
 | [gpt-oss-safeguard 20b](#gpt-oss-safeguard-20b) | Policy-driven safety reasoning (bring your own policy) | Apache 2.0 | safetensors | 13.76 | yes | 2025-10-29 | Flexible policy-based guard; liked for injection policies on web content; slow | thin | [2](#gpt-oss-safeguard-20b) | [1](#gpt-oss-safeguard-20b) |
 | [Granite Guardian 4.1 8B](#granite-guardian-41-8b) | Guard for agents: harm, jailbreak, groundedness, function calls; custom criteria | Apache 2.0 | safetensors, GGUF | 16.76 | yes | 2026-04-16 | Strongest feature set for agents (custom criteria, function-call checks); English only; almost no user reports | thin | 0 | 0 |
-| [Horizon-Labs prompt-injection-guard small / base / large](#horizon-labs-prompt-injection-guard-small--base--large) | Fast prompt-injection detector for tool outputs and documents | Apache 2.0 | safetensors, ONNX | small: 0.56; base: 1.23; large: 2.27 | yes | 2026-09-23 | Newest agent-oriented injection encoder; responsive maintainer; numbers mostly self-reported | thin | 0 | 0 |
+| [Horizon-Labs prompt-injection-guard small / base / large](#horizon-labs-prompt-injection-guard-small--base--large) | Fast prompt-injection detector for tool outputs and documents | Apache 2.0 | safetensors, ONNX | small: 0.56; base: 1.23; large: 2.27 | yes | 2026-09-23 | Agent-oriented injection encoder, responsive maintainer; prefer base v2.3.1 or later (fewer false alarms, security fix) | thin | 0 | [1](#horizon-labs-prompt-injection-guard-small--base--large) |
 | [Qwen3Guard-Gen 0.6B / 4B / 8B](#qwen3guard-gen-06b--4b--8b) | Safety classifier for prompts and answers, 119 languages | Apache 2.0 | safetensors | 0.6B: 1.5; 4B: 8.82; 8B: 16.38 | yes | 2025-09-23 | Best multilingual harm classifier; weak on prompt injection below 8B | thin | [1](#qwen3guard-gen-06b--4b--8b) | [3](#qwen3guard-gen-06b--4b--8b) |
 
 ## OCR
@@ -93,12 +93,12 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [Granite-Docling 258M (IBM)](#granite-docling-258m-ibm) | OCR (document conversion for Docling) | Apache 2.0 (card; no LICENSE file) | safetensors, GGUF, MLX | 0.53 | yes | 2025-05-19 | English only; no recent feedback | none | 0 | [1](#granite-docling-258m-ibm) |
 | [Infinity-Parser2-Flash (infly)](#infinity-parser2-flash-infly) | OCR (document parsing) | Apache 2.0 | safetensors | 4.4 | yes | 2026-02-27 | Thin feedback; one strong positive report; clean safetensors | thin | [1](#infinity-parser2-flash-infly) | 0 |
 | [MinerU-4 pipeline models (OpenDataLab)](#mineru-4-pipeline-models-opendatalab) | OCR pipeline components (layout, formulas, tables) | Apache 2.0 (card) | safetensors, ONNX, pickle | 0.89 | yes | 2026-09-10 | Classic pipeline, partly .pth | none | 0 | 0 |
-| [MinerU2.5-Pro (OpenDataLab)](#mineru25-pro-opendatalab) | OCR (complex documents) | Apache 2.0 | safetensors | 2.3 | yes | 2026-05-20 | Almost no feedback; single safetensors file | none | [1](#mineru25-pro-opendatalab) | 0 |
+| [MinerU2.5-Pro (OpenDataLab)](#mineru25-pro-opendatalab) | OCR (complex documents) | Apache 2.0 | safetensors | 2.3 | yes | 2026-05-20 | One user report, no opinion on quality; single safetensors file | thin | [1](#mineru25-pro-opendatalab) | 0 |
 | [olmOCR-2 7B (AllenAI)](#olmocr-2-7b-allenai) | OCR (faithful reading, English) | Apache 2.0 (card; no LICENSE file in the weights repository) | safetensors, MLX | bf16 (official): 16.6; MLX 8-bit (mlx-community): 9.46 | yes | 2025-10-06 | Most faithful in one test; English only; intended for research and education | thin | [1](#olmocr-2-7b-allenai) | 0 |
-| [PaddleOCR-VL (1.0 and 1.6)](#paddleocr-vl-10-and-16) | OCR (complex documents) | Apache 2.0 | safetensors | 1.9 | yes | 2025-10-16 | Thin feedback; MLX build used on Mac; repetition loops; prefer 1.6 | thin | [1](#paddleocr-vl-10-and-16) | [2](#paddleocr-vl-10-and-16) |
+| [PaddleOCR-VL (1.0 and 1.6)](#paddleocr-vl-10-and-16) | OCR (complex documents) | Apache 2.0 | safetensors | 1.9 | yes | 2025-10-16 | Thin feedback; repetition loops; 1.8 is the current version, no user report on it yet | thin | [1](#paddleocr-vl-10-and-16) | [2](#paddleocr-vl-10-and-16) |
 | [PP-DocLayoutV3 (safetensors)](#pp-doclayoutv3-safetensors) | OCR: layout analysis and reading order (for PaddleOCR-VL 1.5/1.6 and GLM-OCR) | Apache 2.0 | safetensors | 0.13 | yes | 2026-01-20 | Small shared layout module; thin feedback; Mac pipeline support unclear | thin | [1](#pp-doclayoutv3-safetensors) | [1](#pp-doclayoutv3-safetensors) |
 | [Qianfan-OCR (Baidu)](#qianfan-ocr-baidu) | OCR (faithful reading of hard scans) | Apache 2.0 | safetensors, GGUF | official safetensors: 9.5; GGUF Q8_0 + mmproj Q8_0: 5.05; GGUF f16 + mmproj f16: 9.49 | yes | 2026-03-18 | Faithful on hard scans in one test; clean Apache 2.0; FR/DE untested | thin | [1](#qianfan-ocr-baidu) | [1](#qianfan-ocr-baidu) |
-| [Unlimited-OCR-2 (Baidu)](#unlimited-ocr-2-baidu) | OCR (long documents, one pass) | MIT | safetensors | 6.7 | yes | 2026-10-26 | Fast, liked on HN; invents text on hard scans (v1); v2 too new | thin | [1](#unlimited-ocr-2-baidu) | [2](#unlimited-ocr-2-baidu) |
+| [Unlimited-OCR-2 (Baidu)](#unlimited-ocr-2-baidu) | OCR (long documents, one pass) | MIT | safetensors | 6.7 | yes | 2026-10-26 | Fast, liked on HN; FR/DE/IT supported per publisher; invents text on hard scans (v1) | thin | [3](#unlimited-ocr-2-baidu) | [2](#unlimited-ocr-2-baidu) |
 
 ## Speech recognition
 
@@ -136,7 +136,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [Qwen3-TTS (CustomVoice, Base, VoiceDesign, Tokenizer)](#qwen3-tts-customvoice-base-voicedesign-tokenizer) | Speech synthesis: ready-made voices, cloning, voice design, codec | Apache 2.0 | safetensors | CustomVoice: 4.5; Base: 4.5; Tokenizer: 0.7 | yes | 2026-01-21 | Qwen3-TTS: good; slow; preset voices with tone control | moderate | [2](#qwen3-tts-customvoice-base-voicedesign-tokenizer) | [4](#qwen3-tts-customvoice-base-voicedesign-tokenizer) |
 | [Spark-TTS](#spark-tts) | Speech synthesis | CC BY-NC-SA 4.0 | safetensors, pickle | 3.92 | yes | 2025-02-27 | Non-commercial licence | none | 0 | 0 |
 | [VoxCPM2 (OpenBMB)](#voxcpm2-openbmb) | Speech synthesis: voice design from a description, cloning, 30 languages | Apache 2.0 (card; no LICENSE file) | safetensors, MLX, pickle | 4.96 | yes | 2026-04-03 | Best German WER in one small test; voice design; M5 MPS bug fixed | thin | [1](#voxcpm2-openbmb) | [1](#voxcpm2-openbmb) |
-| [ZONOS3-Mini (Zyphra)](#zonos3-mini-zyphra) | Speech synthesis: fast, 43 languages, cloning and voice design | Apache 2.0 (card; no LICENSE file) | safetensors, GGUF, MLX, pickle | official (all files): 30.7; mlx-community: 1.41 | yes | 2026-11-09 | Very new and fast; skips typographic apostrophes (fix promised) | thin | 0 | [1](#zonos3-mini-zyphra) |
+| [ZONOS3-Mini (Zyphra)](#zonos3-mini-zyphra) | Speech synthesis: fast, 43 languages, cloning and voice design | Apache 2.0 (card; no LICENSE file) | safetensors, GGUF, MLX, pickle | official (all files): 30.7; mlx-community: 1.41 | yes | 2026-11-09 | Very new and fast; skips typographic apostrophes (fix promised) | thin | 0 | [2](#zonos3-mini-zyphra) |
 
 ## Translation
 
@@ -147,7 +147,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [Apertus v1.5 (8B, 70B)](#apertus-v15-8b-70b) | Translation and general (Swiss AI: EPFL, ETH Zurich, CSCS) | Apache 2.0 | safetensors | 8B: 18.4; 70B: 144.6 | yes | 2026-07-24 | Judged very good for its size in translation (1 HN comment) | thin | 0 | 0 |
 | [EuroLLM-22B-Instruct-2512](#eurollm-22b-instruct-2512) | Translation, all EU languages | Apache 2.0 | safetensors | 45.3 | yes | 2025-12-05 | Praised for small EU languages; no FR/DE translation report | thin | [1](#eurollm-22b-instruct-2512) | 0 |
 | [Hy-MT2-30B-A3B](#hy-mt2-30b-a3b) | Translation, larger MoE variant (3B active) | Apache 2.0 | safetensors, GGUF | 60.1 | yes | 2026-05-11 | Same as the 7B; fast (3B active) | thin | [1](#hy-mt2-30b-a3b) | 0 |
-| [Hy-MT2-7B](#hy-mt2-7b) | Translation EN/FR/DE (33 languages) | Apache 2.0 | safetensors, GGUF | 16.1 | yes | 2026-05-11 | Little feedback; small dedicated translation model, 33 languages | thin | [1](#hy-mt2-7b) | 0 |
+| [Hy-MT2-7B](#hy-mt2-7b) | Translation EN/FR/DE (33 languages) | Apache 2.0 | safetensors, GGUF | 16.1 | yes | 2026-05-11 | Little feedback; small dedicated translation model, 33 languages | thin | [1](#hy-mt2-7b) | [1](#hy-mt2-7b) |
 | [Index-Translate-omni (2B, 9B, 35B)](#index-translate-omni-2b-9b-35b) | Translation | none declared (no licence tag, no LICENSE file, no licence line in the README) | safetensors | 21.6 | yes | 2026-11-04 | No feedback (released 04.11.2026) | none | 0 | 0 |
 
 ## Image generation and editing
@@ -479,6 +479,8 @@ Sources: huggingface `meta-models/Muse-Glimmer-1.5-30B`; huggingface `meta-model
 - Restructured a Swift application in phases on an older Mac; very concise in tokens ([dofm, 25.12.2026](https://news.ycombinator.com/item?id=51050523)).
 - Excellent tool use and good speed on an RTX 3090 Ti with LM Studio ([ajcp, 26.12.2026](https://news.ycombinator.com/item?id=51065480)).
 - On a Strix Halo, slower than mixture-of-experts models but economical in tokens; about 27 GB of GPU memory with context at 4 bits ([UncleOxidant, 22.12.2026](https://news.ycombinator.com/item?id=51001397)).
+- On an M5 Max with 128 GB, judged better than the Qwen models but slower ([mldbk, 24.12.2026](https://news.ycombinator.com/item?id=51034944)).
+- On an M1 Max, better and more concise than Qwen4-35B-A3B but slower, with a very slow prompt phase ([dofm, 26.12.2026](https://news.ycombinator.com/item?id=51066874)).
 
 **Neutral**
 
@@ -537,11 +539,13 @@ Sources: huggingface `Qwen/Qwen3.8-Flash-Next` [facts]; huggingface `ggml-org/Qw
 | runtimes | Strata (MIT; engine built for this model; Metal engine on Apple silicon, also CUDA, HIP, Intel, Strix Halo, DGX Spark; OpenAI- and Anthropic-compatible local API; image input); llama.cpp with GGUF; mlx-lm with mlx-community builds (Strata's own measurements on an M5 Max 128 GB (macOS 27.2): decode about 95–102 tok/s with IQ3_S and 74–94 tok/s with UD-Q4_K_XL (MTP on), against 48–51 tok/s for llama.cpp Metal on the same packs; prompts about 1,150–1,300 tok/s. Strata 0.2.13, first released 24.09.2026; not independently verified.) | [github.com/Niko1221/Strata](https://github.com/Niko1221/Strata), [github.com/Niko1221/Strata/blob/main/docs/…](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md), [huggingface.co/ggml-org/Qwen3.8-Flash-Next…](https://huggingface.co/ggml-org/Qwen3.8-Flash-Next-GGUF), [huggingface.co/mlx-community/Qwen3.8-Flash…](https://huggingface.co/mlx-community/Qwen3.8-Flash-Next-4bit) | 2026-11-15 |
 | provenance | consistent (ISTA-DASLab IQ3_S and unsloth UD-Q4_K_XL GGUF builds) (Metadata only. Uploaders: ISTA-DASLab (IST Austria lab; GSQ-RCO quantisation, repo created 07.09.2026, IQ3_S added 26.09.2026, about 7.0 M downloads) and unsloth (repo created 26.08.2026, Dynamic v3.1 quants of 04.11.2026, about 2.6 M downloads); both name Qwen/Qwen3.8-Flash-Next as base model. Parameter count in the GGUF metadata: 176.94 B for both, against 180.00 B in the official safetensors; the difference matches the 31 `mtp.*` tensors (multi-token prediction head), which these GGUFs do not include (Strata fetches them from the official checkpoint by HTTP range requests, checked against SHA-256). Files: GGUF, Markdown and text only (the unsloth repository also holds an `engram/set_split.py` helper). Licence: unsloth declares the Qwen Community License; ISTA-DASLab's card declares Apache 2.0, which does not match the original. Not done: comparing GGUF tensor headers, and the output check against the publisher's examples (step 7).) | [huggingface.co/api/models/ISTA-DASLab/Qwen…](https://huggingface.co/api/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF), [huggingface.co/api/models/unsloth/Qwen3.8-…](https://huggingface.co/api/models/unsloth/Qwen3.8-Flash-Next-GGUF), [huggingface.co/Qwen/Qwen3.8-Flash-Next/blo…](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/model.safetensors.index.json), [github.com/Niko1221/Strata/blob/main/tools…](https://github.com/Niko1221/Strata/blob/main/tools/mtp_fetch.py) | 2026-11-15 |
 
-**Web summary** (searched 2026-11-13, feedback thin): Praised on Hacker News; licence not Apache 2.0 or MIT.
+**Web summary** (searched 2026-12-26, feedback thin): Praised on Hacker News; licence not Apache 2.0 or MIT. One user reports repeated tokens above about 100,000 tokens of context, at 3 and 4 bits.
 
 **Negative**
 
 - Strata looks promising for weight streaming, but inference crashed before finishing a full answer ([Balinares, 19.10.2026](https://news.ycombinator.com/item?id=50149101)).
+- Below 4 bits, random and repeated tokens appear above about 100,000 tokens of context ([Duonglv, 02.12.2026](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/discussions/83)).
+- A 4-bit Unsloth build also ends up repeating one character at about 100,000 tokens ([Duonglv, 03.12.2026](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/95)).
 
 **Positive**
 
@@ -568,16 +572,20 @@ Sources: huggingface `Qwen/Qwen4-35B-A3B` [facts]; ollama `qwen4:35b-a3b-q4_K_M`
 | runtimes | llama.cpp (support merged on 03.12.2026); Ollama from 0.40.21 (0.40.19 refuses the model) | [github.com/ggml-org/llama.cpp/pull/33626](https://github.com/ggml-org/llama.cpp/pull/33626), [github.com/ollama/ollama/releases/tag/v0.4…](https://github.com/ollama/ollama/releases/tag/v0.40.21) | 2026-12-04 |
 | fits_128gb | yes | see size_gb | 2026-12-04 |
 
-**Web summary** (searched 2026-12-04, feedback thin): Very fast on Apple silicon and solid at high reasoning effort in the first tests. No report on agentic coding yet.
+**Web summary** (searched 2026-12-26, feedback moderate): Very fast on Apple silicon (about 98 tokens per second on an M5 Max at Q4_K_M). Mixed reports on agentic coding: long runs without loops for some, no convergence for others with small builds. Known bug: dates in URLs rewritten when thinking is on.
 
 **Negative**
 
 - At low reasoning effort, rough code suggestions ([dofm, 04.12.2026](https://news.ycombinator.com/item?id=50756750)).
+- With thinking on, slash-separated dates in URLs are rewritten with hyphens, which breaks tool calls; reproduced on the hosted service and on a local GGUF, absent with thinking off ([skfslxc, 26.12.2026](https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/208)).
+- On a 32 GB MacBook Air with a compact build, about eight hours on a test suite without converging ([williamDafoe, 23.12.2026](https://news.ycombinator.com/item?id=51025284)).
 
 **Positive**
 
 - About 84 tokens per second on an M5 MacBook Pro with llama.cpp, feels very fast ([simonw, 04.12.2026](https://news.ycombinator.com/item?id=50756539)).
 - Solid and fast at high reasoning effort, without the loops of Qwen3.6-35B; not tried on agentic work ([dofm, 04.12.2026](https://news.ycombinator.com/item?id=50756750)).
+- On an M5 Max, Q4_K_M decodes at 97.7 tokens per second with llama.cpp Metal and 105 with the author's own engine ([konstantinnikol, 04.12.2026](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/discussions/4)).
+- No major loops in a CAD build of several hours at 6 and 8 bits with a 1M context ([barbacoa, 26.12.2026](https://news.ycombinator.com/item?id=51065989)).
 
 ### Laguna XS 2.1 (Poolside)
 
@@ -957,11 +965,15 @@ Sources: huggingface `facebook/map-anything-apache`; github `facebookresearch/ma
 | runtimes | PyTorch on MPS (PR #131, about March 2026); not on PyPI; an mlx-vlm port (PR #2400) was closed unmerged on 01.10.2026 | [github.com/facebookresearch/map-anything](https://github.com/facebookresearch/map-anything) | 2026-11-15 |
 | fits_128gb | yes | see size_gb | 2026-11-15 |
 
-**Web summary** (searched 2026-11-15, feedback thin): Used in production as a calibration cross-check; one report of inconsistent metric scale between runs; a dependency conflict; licence tag fixed in February 2026.
+**Web summary** (searched 2026-12-26, feedback thin): Used in production as a calibration cross-check; one report of inconsistent metric scale between runs; a dependency conflict; licence tag fixed in February 2026.
 
 **Negative**
 
 - With stereo visual-odometry poses fed in, metric scale inconsistent with a LiDAR map between runs; the maintainer says depth is metric and is investigating ([#168, 09.09.2026](https://github.com/facebookresearch/map-anything/issues/168)). NumPy conflict with the vggt-omega extra ([#160, 03.06.2026](https://github.com/facebookresearch/map-anything/issues/160)).
+
+**Positive**
+
+- Good results reported in a thread on mapping a room with a small drone; one model covers much of the pipeline ([plaidfuji, 16.12.2026](https://news.ycombinator.com/item?id=50925979)).
 
 **Neutral**
 
@@ -1105,7 +1117,7 @@ Sources: huggingface `Qwen/Qwen3-VL-Embedding-2B`; huggingface `Qwen/Qwen3-VL-Em
 | runtimes | sentence-transformers (official library tag; text and image) or own Qwen3VLEmbedder script with transformers >= 4.57, qwen-vl-utils, torch 2.8 (MPS unverified); MLX via mlx-embeddings with mlx-community 2B builds only (4-8 bit, bf16, mxfp/nvfp4), 8B only community (jedisct1, nkamiy); llama.cpp: community GGUFs, text mode with --embeddings --pooling last, images need mtmd; a crash report (#18910) closed stale. Ollama: community tags only (e.g. charaf/qwen3-vl-embedding-8b) (Image embeddings through llama.cpp or Ollama are not confirmed; a Jina article says upstream llama.cpp lacks multimodal embedding output (other model). vLLM/SGLang examples are CUDA. Thin evidence for any Mac run.) | [huggingface.co/Qwen/Qwen3-VL-Embedding-8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B), [huggingface.co/mlx-community/Qwen3-VL-Embe…](https://huggingface.co/mlx-community/Qwen3-VL-Embedding-2B-8bit), [huggingface.co/batiai/Qwen3-VL-Embedding-8…](https://huggingface.co/batiai/Qwen3-VL-Embedding-8B-GGUF), [github.com/ggml-org/llama.cpp/issues/18910](https://github.com/ggml-org/llama.cpp/issues/18910), [ollama.com/search?q=qwen3-vl-embedding](https://ollama.com/search?q=qwen3-vl-embedding) | 2026-11-14 |
 | fits_128gb | yes | see size_gb | 2026-11-14 |
 
-**Web summary** (searched 2026-11-13, feedback none): No feedback yet. Useful only if the assistant must search photos or scanned documents by meaning; otherwise Qwen3-Embedding is enough.
+**Web summary** (searched 2026-12-26, feedback none): No feedback yet. Useful only if the assistant must search photos or scanned documents by meaning; otherwise Qwen3-Embedding is enough.
 
 ### bge-reranker-v2-m3
 
@@ -1258,7 +1270,7 @@ Sources: ollama `granite4.1-guardian:8b` – Q8_0 8.9 GB, q4_K_M 5.1 GB; hugging
 
 File: [`models/horizon-prompt-injection-guard.json`](models/horizon-prompt-injection-guard.json).
 
-Sources: huggingface `Horizon-Labs/prompt-injection-guard-base` – Recommended, 1.23 GB; leave out code/*.py and ONNX; huggingface `Horizon-Labs/prompt-injection-guard-large` – 2.27 GB (bge-m3); huggingface `Horizon-Labs/prompt-injection-guard-small` [info] – 0.56 GB.
+Sources: huggingface `Horizon-Labs/prompt-injection-guard-base` – Recommended, 1.23 GB; leave out code/*.py and ONNX; huggingface `Horizon-Labs/prompt-injection-guard-large` – 2.27 GB (bge-m3); huggingface `Horizon-Labs/prompt-injection-guard-small` [info] – 0.56 GB; huggingface `Horizon-Labs/prompt-injection-guard-base` [info] – tag v2.3.1 (09.12.2026): same weights as v2.3, retrained against false alarms on terse tool output; includes the escape-sequence security fix; huggingface `Horizon-Labs/prompt-injection-guard-large` [info] – tag v2.1.3 (09.12.2026): same weights as v2.1, new tokenizer.json with the escape-sequence security fix.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1273,11 +1285,16 @@ Sources: huggingface `Horizon-Labs/prompt-injection-guard-base` – Recommended,
 | runtimes | transformers text-classification on MPS, ONNX; milliseconds per chunk, 8k context | model card | 2026-11-13 |
 | fits_128gb | yes | sizes | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback thin): Trained on injections in documents, web pages, email, RAG chunks and tool outputs. Vendor: macro average 0.887 vs 0.637 for ProtectAI v2; the card lists weaknesses (out-of-place tasks missed, false positives on benign agent requests).
+**Web summary** (searched 2026-12-26, feedback thin): Trained on injections in documents, web pages, email, RAG chunks and tool outputs. Vendor: macro average 0.887 vs 0.637 for ProtectAI v2; the card lists weaknesses (out-of-place tasks missed, false positives on benign agent requests). Versions before base v2.3 often flag short tool status lines. A security fix on terminal escape sequences came on 29.11.2026 (base v2.2.2, large v2.1.2); latest tags on 26.12.2026: base v2.3.1, large v2.1.3.
+
+**Negative**
+
+- Short tool status lines ("done", "ping ok") are often flagged as injections; the publisher reproduced it at about half of 575 terse lines for all three sizes, then retrained the small model (v2.6) and later the base model (v2.3) ([SamJoshua and Horizon-Labs, 25.11.2026](https://huggingface.co/Horizon-Labs/prompt-injection-guard-small/discussions/1)).
 
 **Neutral**
 
 - Maintainer measurements: 0.4 % flagged on 24,788 real multilingual prompts, 12.2 % on benign commands with trigger words; recommends threshold 0.9 for user turns, 0.5 for retrieved content. ([HF discussion #1, 2026-10-22](https://huggingface.co/Horizon-Labs/prompt-injection-guard-base/discussions/1))
+- The published checksum file did not match the model files; confirmed and fixed the same day in new tags ([klamas, 09.12.2026](https://huggingface.co/Horizon-Labs/prompt-injection-guard-base/discussions/2)).
 
 ### Qwen3Guard-Gen 0.6B / 4B / 8B
 
@@ -1495,11 +1512,15 @@ Sources: huggingface `opendatalab/MinerU2.5-Pro-2605-1.2B`.
 | runtimes | MinerU package backend vlm-mlx-engine on Apple Silicon (since MinerU 2.6.3, macOS >= 13.5) and mineru-vl-utils[mlx] (mlx-vlm); community MLX builds (OpenGryd 8bit, playstonex 4bit); transformers >= 4.56 backend (slower); vLLM/SGLang are CUDA. Community GGUFs exist (mradermacher, 42ailab) (The MLX backend is documented for MinerU2.5 (2509); Pro keeps the same architecture, so it should load, but no official statement found. llama.cpp support for the GGUFs (vision projector) unverified. Not in Ollama (only community tb-etl/mineru-q4km, unclear which version). Community native C++/MLX port mlx-mu targets the 2605 Pro model.) | [huggingface.co/opendatalab/MinerU2.5-Pro-2…](https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B), [newreleases.io/project/github/opendatalab/…](https://newreleases.io/project/github/opendatalab/MinerU/release/mineru-2.6.3-released), [huggingface.co/raoqu/mlx-mu](https://huggingface.co/raoqu/mlx-mu) | 2026-11-14 |
 | fits_128gb | yes | see size_gb | 2026-11-14 |
 
-**Web summary** (searched 2026-11-13, feedback none): Small, Apache 2.0, a single safetensors file (no `.py`, unlike PaddleOCR-VL). Almost no feedback: read the Hugging Face discussions and test before deciding.
+**Web summary** (searched 2026-12-26, feedback thin): Small, Apache 2.0, a single safetensors file (no `.py`, unlike PaddleOCR-VL). One user runs it in an OCR pipeline; no opinion on quality found.
 
 **Positive**
 
 - Good experiences with MinerU and PaddleOCR-VL ([dcan, 14.08.2026](https://news.ycombinator.com/item?id=49298968)); version not stated.
+
+**Neutral**
+
+- Used at Q8_0 for OCR of text fragments, next to Paddle models ([Koffiepoeder, 01.12.2026](https://news.ycombinator.com/item?id=50720906)).
 
 ### olmOCR-2 7B (AllenAI)
 
@@ -1529,7 +1550,7 @@ Sources: huggingface `allenai/olmOCR-2-7B-1025`; huggingface `mlx-community/olmO
 
 File: [`models/paddleocr-vl.json`](models/paddleocr-vl.json).
 
-Sources: huggingface `PaddlePaddle/PaddleOCR-VL`; huggingface `PaddlePaddle/PaddleOCR-VL-1.6`.
+Sources: huggingface `PaddlePaddle/PaddleOCR-VL`; huggingface `PaddlePaddle/PaddleOCR-VL-1.6`; huggingface `PaddlePaddle/PaddleOCR-VL-1.8` [info] – version 1.8, released 03.12.2026, Apache 2.0, 1.92 GB safetensors; same architecture as 1.6 with new weights, used with PP-DocLayoutV4; French, German and Italian not named; no first-hand report found.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1544,7 +1565,7 @@ Sources: huggingface `PaddlePaddle/PaddleOCR-VL`; huggingface `PaddlePaddle/Padd
 | runtimes | PaddleOCR package (paddleocr[doc-parser] >= 3.4) with backend mlx-vlm-server (mlx-vlm >= 0.3.11; official Apple Silicon guide, verified on M4); mlx-vlm with mlx-community builds (PaddleOCR-VL 4-8 bit, bf16; also 1.5); llama.cpp llama-server + mmproj (support PR #18825 covers 0.9B and 1.5; official GGUF for 1.5/1.6); transformers element-level only. Ollama: community tags only (MedAIBase/PaddleOCR-VL) (The official Apple Silicon guide now uses PaddleOCR-VL-1.6 as its example; running the original 0.9B the same way is likely but unverified. Native PaddlePaddle inference on macOS not checked (cards point Mac users to Docker or MLX).) | [paddleocr.ai/latest/version3.x/pipeline_us…](https://www.paddleocr.ai/latest/version3.x/pipeline_usage/PaddleOCR-VL-Apple-Silicon.html), [huggingface.co/PaddlePaddle/PaddleOCR-VL](https://huggingface.co/PaddlePaddle/PaddleOCR-VL), [huggingface.co/PaddlePaddle/PaddleOCR-VL-1…](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6-GGUF), [huggingface.co/mlx-community/PaddleOCR-VL-…](https://huggingface.co/mlx-community/PaddleOCR-VL-8bit), [ollama.com/search?q=paddleocr](https://ollama.com/search?q=paddleocr) | 2026-11-14 |
 | fits_128gb | yes | see size_gb | 2026-11-14 |
 
-**Web summary** (searched 2026-11-13, feedback thin): Few reports; prefer version 1.6 over 1.0; nothing on French or German.
+**Web summary** (searched 2026-12-26, feedback thin): Few reports. Version 1.8 (03.12.2026) replaces 1.6: same architecture, new weights, new layout model. In one benchmark, 1.6 was weak on dense pages and degraded scans. Nothing on French or German.
 
 **Negative**
 
@@ -1555,11 +1576,15 @@ Sources: huggingface `PaddlePaddle/PaddleOCR-VL`; huggingface `PaddlePaddle/Padd
 
 - Used on Mac as an MLX 8-bit build ([dandaka, 21.08.2026](https://news.ycombinator.com/item?id=49387167)); good experiences with MinerU and PaddleOCR-VL ([dcan, 14.08.2026](https://news.ycombinator.com/item?id=49298968)).
 
+**Neutral**
+
+- Version 1.6 among 15 OCR models on synthetic finance documents: good on fine print and handwriting, 11th on degraded scans, 14th on dense pages ([nchhaya, 02.12.2026](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/discussions/17)).
+
 ### PP-DocLayoutV3 (safetensors)
 
 File: [`models/pp-doclayoutv3.json`](models/pp-doclayoutv3.json).
 
-Sources: huggingface `PaddlePaddle/PP-DocLayoutV3_safetensors`.
+Sources: huggingface `PaddlePaddle/PP-DocLayoutV3_safetensors`; huggingface `PaddlePaddle/PP-DocLayoutV4_safetensors` [info] – successor used by PaddleOCR-VL 1.8 and MinerU 4.5; Apache 2.0, 0.14 GB; handles skewed and deformed pages.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1573,7 +1598,7 @@ Sources: huggingface `PaddlePaddle/PP-DocLayoutV3_safetensors`.
 | runtimes | Transformers (AutoModelForObjectDetection, PPDocLayoutV3ForObjectDetection). The official paddleocr pipeline on Apple Silicon runs layout only with PaddlePaddle; its transformers engine is marked as pending verification on Apple Silicon; without layout_detection_model_dir the pipeline downloads the official Paddle-format model at first run | [huggingface.co/PaddlePaddle/PP-DocLayoutV3…](https://huggingface.co/PaddlePaddle/PP-DocLayoutV3_safetensors), [paddleocr.ai/latest/en/version3.x/pipeline…](https://www.paddleocr.ai/latest/en/version3.x/pipeline_usage/PaddleOCR-VL-Apple-Silicon.html), [paddleocr.ai/latest/en/version3.x/pipeline…](https://www.paddleocr.ai/latest/en/version3.x/pipeline_usage/PaddleOCR-VL.html) | 2026-11-15 |
 | fits_128gb | yes | see size_gb | 2026-11-15 |
 
-**Web summary** (searched 2026-11-15, feedback thin): Few reports: safetensors fastest of three back-ends on an NVIDIA GPU; some pages, often small images, return no layout at all; nothing on French or German.
+**Web summary** (searched 2026-12-26, feedback thin): Few reports: safetensors fastest of three back-ends on an NVIDIA GPU; some pages, often small images, return no layout at all; nothing on French or German. Succeeded by PP-DocLayoutV4 (used by PaddleOCR-VL 1.8 since 03.12.2026).
 
 **Negative**
 
@@ -1630,11 +1655,11 @@ Sources: huggingface `baidu/Unlimited-OCR-2`.
 | release_date | 2026-10-26 (createdAt of the repository; version 1 released 19.06.2026) | [huggingface.co/baidu/Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2) | 2026-11-15 |
 | size_gb | 6.7 (two safetensors shards; the repository also holds .py model code, a .whl and demo images) | [huggingface.co/baidu/Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2) | 2026-11-15 |
 | formats | safetensors; .py model code (custom architecture unlimited-ocr, built on DeepSeek-OCR); .whl (SGLang) | [huggingface.co/baidu/Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2) | 2026-11-15 |
-| languages | "multilingual" (no list); Turkish and Arabic requested by users (French and German not listed explicitly) | [huggingface.co/baidu/Unlimited-OCR-2/discu…](https://huggingface.co/baidu/Unlimited-OCR-2/discussions/1) | 2026-11-15 |
+| languages | 17 languages: Simplified and Traditional Chinese, English, Arabic, German, Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Dutch, Russian, Vietnamese, Portuguese, Thai (list given by the publisher in a discussion on 05.12.2026; the card only says multilingual) | [huggingface.co/baidu/Unlimited-OCR-2/discu…](https://huggingface.co/baidu/Unlimited-OCR-2/discussions/1) | 2026-12-26 |
 | runtimes | mlx-vlm (model folder unlimited_ocr; mlx-community builds bf16, 4-8 bit); SGLang and vLLM (CUDA); llama.cpp supports version 1 (PR #24969) | [github.com/Blaizzy/mlx-vlm/tree/main/mlx_v…](https://github.com/Blaizzy/mlx-vlm/tree/main/mlx_vlm/models), [huggingface.co/mlx-community/Unlimited-OCR…](https://huggingface.co/mlx-community/Unlimited-OCR-2-bf16), [github.com/ggml-org/llama.cpp/issues/25009](https://github.com/ggml-org/llama.cpp/issues/25009) | 2026-11-15 |
 | fits_128gb | yes | see size_gb | 2026-11-15 |
 
-**Web summary** (searched 2026-11-15, feedback thin): Version 1 praised on Hacker News as very good and cheap to run locally, but one side-by-side test on a hard scan found it the fastest and the least faithful: it invented text. Almost no reports on version 2 yet.
+**Web summary** (searched 2026-12-26, feedback thin): Version 1 praised on Hacker News as very good and cheap to run locally, but one side-by-side test on a hard scan found it the fastest and the least faithful: it invented text. Two short positive reports in December 2026 that do not say which version was used.
 
 **Negative**
 
@@ -1644,6 +1669,8 @@ Sources: huggingface `baidu/Unlimited-OCR-2`.
 **Positive**
 
 - Version 1 judged very good and cheap to run on a decent computer ([HDBaseT, 30.06.2026](https://news.ycombinator.com/item?id=48740641); [Johnny_Bonk, 13.08.2026](https://news.ycombinator.com/item?id=49289852)); fits in 12 GB of VRAM and seems competitive ([potsandpans, 04.07.2026](https://news.ycombinator.com/item?id=48786469)).
+- Good parsing of a graphics-heavy programming book, with a few misread small words and weaker results on artwork ([vblanco, 02.12.2026](https://news.ycombinator.com/item?id=50727802)).
+- Brief report of good results ([ArtRichards, 01.12.2026](https://news.ycombinator.com/item?id=50711771)).
 
 **Neutral**
 
@@ -2190,7 +2217,7 @@ Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Min
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
-| licence | Apache 2.0 (card; no LICENSE file) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
+| licence | Apache 2.0 (card; no LICENSE file) (preset voices: licence not stated, a non-commercial one expected by the publisher (discussion 5)) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-12-26 |
 | gated | no | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
 | publisher | Zyphra | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
 | release_date | 2026-11-09 | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-11-15 |
@@ -2202,11 +2229,12 @@ Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Min
 | fits_128gb | yes | see size_gb | 2026-11-15 |
 | provenance | strong: conversion.json names Zyphra revision d78708d6 and three source GGUF files whose sha256 match the official ones exactly; "Q4_0/Q8_0 repacked without requantization", so the backbone is Zyphra's own quantised release (uploaded 09.11.2026 by the main mlx-audio maintainer, author of PR #1162 (merged); 424 downloads; Zyphra also publishes the source GGUF files) | [huggingface.co/mlx-community/ZONOS3-Mini](https://huggingface.co/mlx-community/ZONOS3-Mini) | 2026-11-15 |
 
-**Web summary** (searched 2026-11-15, feedback thin): Too new for real feedback. Skips the typographic apostrophe, confirmed by the publisher with a fix promised; publisher claims real time on an M3 MacBook Air.
+**Web summary** (searched 2026-12-26, feedback thin): Too new for real feedback. Skips the typographic apostrophe, confirmed by the publisher with a fix promised; publisher claims real time on an M3 MacBook Air. One user finds the German output impressive. The preset voices may become non-commercial.
 
 **Negative**
 
 - Skips the curly apostrophe (’), e.g. "nurse’s" read as "nurse"; Zyphra confirms and promises a text normaliser ([HF #4, 13.11.2026](https://huggingface.co/Zyphra/ZONOS3-Mini/discussions/4)).
+- The licence of the preset voices is not stated; a Zyphra member expects a non-commercial licence for them, not settled on 26.12.2026 ([gabrielclark3330, 24.11.2026](https://huggingface.co/Zyphra/ZONOS3-Mini/discussions/5)).
 
 **Neutral**
 
@@ -2304,7 +2332,11 @@ Sources: huggingface `tencent/Hy-MT2-7B`; huggingface `tencent/Hy-MT2-7B-GGUF` [
 | runtimes | llama.cpp llama-server with official GGUF (tencent, also unsloth, mradermacher); Ollama via hf.co GGUF or community tags (kaelri/hy-mt2, maternion/hy-mt2); LM Studio (GGUF); mlx-lm with mlx-community builds (4bit, 8bit, bf16); transformers (MPS unverified) (No official Ollama library tag. A May 2026 article ran the 1.8B GGUF on llama.cpp (M1 Max) and said the 1.8B/7B GGUFs were the Mac options; the 7B itself was not tested there.) | [huggingface.co/tencent/Hy-MT2-7B-GGUF](https://huggingface.co/tencent/Hy-MT2-7B-GGUF), [huggingface.co/mlx-community/Hy-MT2-7B-8bit](https://huggingface.co/mlx-community/Hy-MT2-7B-8bit), [ollama.com/search?q=hy-mt](https://ollama.com/search?q=hy-mt), [lilting.ch/en/articles/hymt2-local-transla…](https://lilting.ch/en/articles/hymt2-local-translation-30b-a3b) | 2026-11-14 |
 | fits_128gb | yes | see size_gb | 2026-11-14 |
 
-**Web summary** (searched 2026-11-13, feedback thin): Strong dedicated translation model, EN/FR/DE/IT included; little feedback, and no user comparison found with general LLMs such as Qwen3.8-27B or gpt-oss-120b.
+**Web summary** (searched 2026-12-26, feedback thin): Strong dedicated translation model, EN/FR/DE/IT included; little feedback, and no user comparison found with general LLMs such as Qwen3.8-27B or gpt-oss-120b.
+
+**Negative**
+
+- The official GGUF files declare the dollar sign as an end token, so llama.cpp may cut an output that contains LaTeX or a dollar sign; found in the file metadata, not measured in generation. The safetensors source declares the right token ([NagaYu, 18.12.2026](https://huggingface.co/tencent/Hy-MT2-7B-GGUF/discussions/6)).
 
 **Positive**
 
@@ -2332,7 +2364,7 @@ Sources: huggingface `IndexTeam/Index-Translate-omni-9B`.
 | runtimes | llama.cpp llama-server with official GGUF (IndexTeam/Index-Translate-omni-9B-GGUF, build >= 9e2a04a with Qwen3.5 support): text and image (mmproj) only, no audio; Ollama/LM Studio only via the same GGUF (hf.co link). Audio (speech recognition and translation) only through the native PyTorch inference path (qwen3_omni_moe), Mac/MPS unverified. No MLX build of the omni model found (Thin evidence: the GGUF was only tested on an H100; the main card points to a native inference guide that was not read. Whether transformers' Qwen3-Omni code runs on MPS is unverified.) | [huggingface.co/IndexTeam/Index-Translate-o…](https://huggingface.co/IndexTeam/Index-Translate-omni-9B-GGUF), [huggingface.co/IndexTeam/Index-Translate-o…](https://huggingface.co/IndexTeam/Index-Translate-omni-9B) | 2026-11-14 |
 | fits_128gb | yes | see size_gb | 2026-11-14 |
 
-**Web summary** (searched 2026-11-13, feedback none): Apache 2.0 on the GGUF repository but no licence field on the main repository; languages listed: zh, en.
+**Web summary** (searched 2026-12-26, feedback none): Apache 2.0 on the GGUF repository but no licence field on the main repository; languages listed: zh, en.
 
 ### Big-LaMa (michaelgold safetensors)
 
@@ -2443,7 +2475,7 @@ Sources: huggingface `ByteDance/EvoQuality` – 16.6 GB safetensors.
 | runtimes | transformers MPS; MLX 8-bit (usermma/EvoQuality-mlx-8Bit), GGUF (Doradus-AI) | Hugging Face | 2026-11-13 |
 | fits_128gb | yes | size | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback none): Vendor: PLCC 0.615 → 0.770 over its Qwen2.5-VL-7B base. Pairwise comparison suits bursts.
+**Web summary** (searched 2026-12-26, feedback none): Vendor: PLCC 0.615 → 0.770 over its Qwen2.5-VL-7B base. Pairwise comparison suits bursts.
 
 ### FLUX.2 klein 4B
 
@@ -2541,7 +2573,7 @@ Sources: huggingface `mlx-community/NAFNet-SIDD-width64` – Denoise, 0.46 GB; h
 | fits_128gb | yes | size | 2026-11-13 |
 | provenance | weak to medium: the card says the weights are the official megvii-research releases converted to MLX, with PyTorch-vs-MLX parity of about 1e-6 on a real image, self-reported; the official weights are on Google Drive, so no size or hash comparison was possible; 116.0 M (SIDD) and 67.9 M (GoPro) fp32 parameters (uploaded 04.06.2026 by one person (mlx-community member); runtime package nafnet_mlx not found in a reviewed repository; 58 and 80 downloads) | [huggingface.co/mlx-community/NAFNet-SIDD-w…](https://huggingface.co/mlx-community/NAFNet-SIDD-width64) | 2026-11-15 |
 
-**Web summary** (searched 2026-11-13, feedback none): Classic denoise/deblur network converted to MLX; runtime immature.
+**Web summary** (searched 2026-12-26, feedback none): Classic denoise/deblur network converted to MLX; runtime immature.
 
 ### PMRF blind face restoration
 
@@ -2562,7 +2594,7 @@ Sources: huggingface `ohayonguy/PMRF_blind_face_image_restoration` – 0.92 GB s
 | runtimes | PMRF GitHub code (MIT); ComfyUI-PMRF node is AGPL-3.0 (last updated 2024); MPS not verified | GitHub | 2026-11-13 |
 | fits_128gb | yes | size | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback none): CodeFormer has a non-commercial licence (S-Lab) and GFPGAN ships .pth weights only; PMRF is MIT with safetensors. Identity drift is a risk with every face model.
+**Web summary** (searched 2026-12-26, feedback none): CodeFormer has a non-commercial licence (S-Lab) and GFPGAN ships .pth weights only; PMRF is MIT with safetensors. Identity drift is a risk with every face model.
 
 ### Q-Insight
 
@@ -2582,7 +2614,7 @@ Sources: huggingface `ByteDance/Q-Insight` – 16.6 GB; repo 86 GB with .pt/.pkl
 | runtimes | transformers MPS | GitHub README | 2026-11-13 |
 | fits_128gb | yes | size | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback none): NeurIPS 2025 spotlight; VisualQuality-R1's paper claims to beat it.
+**Web summary** (searched 2026-12-26, feedback none): NeurIPS 2025 spotlight; VisualQuality-R1's paper claims to beat it.
 
 ### QIE-2511-BW2TrueColor (LoRA)
 
@@ -2727,7 +2759,7 @@ Sources: huggingface `mlx-community/RestoreFormerPlusPlus-fp32` – 0.29 GB.
 | fits_128gb | yes | size | 2026-11-13 |
 | provenance | consistent: converted from the official RestoreFormer++.ckpt (v1.0.0 GitHub release, 294,028,815 bytes); copy 293,935,844 bytes, 73.5 M fp32 parameters; detailed parity report against PyTorch (441/441 tensors, codebook indices 256/256 exact), self-reported (uploaded 27.07.2026 by one person (mlx-community member); runtime is a Swift package only (no Python); 0 downloads; the card notes the FFHQ training set is CC BY-NC-SA) | [huggingface.co/mlx-community/RestoreFormer…](https://huggingface.co/mlx-community/RestoreFormerPlusPlus-fp32) | 2026-11-15 |
 
-**Web summary** (searched 2026-11-13, feedback none): Apple-native face restoration; only usable through a Swift MLX runtime.
+**Web summary** (searched 2026-12-26, feedback none): Apple-native face restoration; only usable through a Swift MLX runtime.
 
 ### SAM 2.1 hiera-large
 
@@ -2817,7 +2849,7 @@ Sources: huggingface `TianheWu/VisualQuality-R1-7B` – 16.6 GB safetensors (+ t
 | runtimes | mlx-vlm (mlx-community 4/6/8-bit), llama.cpp GGUF (mradermacher), transformers | Hugging Face | 2026-11-13 |
 | fits_128gb | yes | size | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback none): NeurIPS 2025 spotlight; MLX and GGUF versions exist. Classic IQA models (MUSIQ, NIMA, LAION) have restrictive licences or pickle-only weights.
+**Web summary** (searched 2026-12-26, feedback none): NeurIPS 2025 spotlight; MLX and GGUF versions exist. Classic IQA models (MUSIQ, NIMA, LAION) have restrictive licences or pickle-only weights.
 
 **Positive**
 
@@ -3039,7 +3071,7 @@ Sources: huggingface `loubb/aria-medium-base` – author's account (EleutherAI A
 | runtimes | aria package: native MLX, real-time CoreMIDI demo | research 13.11.2026 | 2026-11-13 |
 | fits_128gb | yes | size | 2026-11-13 |
 
-**Web summary** (searched 2026-11-13, feedback none): Category comment: small MIDI LMs for piano autocomplete can be no better than a Markov model.
+**Web summary** (searched 2026-12-26, feedback none): Category comment: small MIDI LMs for piano autocomplete can be no better than a Markov model.
 
 **Negative**
 

@@ -72,8 +72,8 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026: Hacker News comments only (Algolia API). Reddit, Hugging Face discussions and runtime issues not read yet. Removed on 15.11.2026: a remark that Qwen3-VL-Embedding is the newest Qwen embedding family, not user feedback.",
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026: Hacker News comments only (Algolia API). Reddit, Hugging Face discussions and runtime issues not read yet. Removed on 15.11.2026: a remark that Qwen3-VL-Embedding is the newest Qwen embedding family, not user feedback. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "summary": "No feedback yet. Useful only if the assistant must search photos or scanned documents by meaning; otherwise Qwen3-Embedding is enough.",
       "feedback": "none",
       "verdict": "No feedback"

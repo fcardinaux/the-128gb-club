@@ -62,8 +62,8 @@
     "web": {
       "verdict": "No feedback (released 04.11.2026)",
       "summary": "Apache 2.0 on the GGUF repository but no licence field on the main repository; languages listed: zh, en.",
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026: Hacker News comments (Algolia API). Reddit, Hugging Face discussions and runtime issues not read.",
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026: Hacker News comments (Algolia API). Reddit, Hugging Face discussions and runtime issues not read. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

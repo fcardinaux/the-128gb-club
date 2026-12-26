@@ -61,8 +61,8 @@
     "web": {
       "verdict": "No user reports",
       "summary": "Vendor: PLCC 0.615 → 0.770 over its Qwen2.5-VL-7B base. Pairwise comparison suits bursts.",
-      "searched": "2026-11-13",
-      "scope": "Released 06.2026: all comments. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked.",
+      "searched": "2026-12-26",
+      "scope": "Released 06.2026: all comments. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

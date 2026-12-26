@@ -61,8 +61,8 @@
     "web": {
       "verdict": "No user reports",
       "summary": "NeurIPS 2025 spotlight; VisualQuality-R1's paper claims to beat it.",
-      "searched": "2026-11-13",
-      "scope": "Released 05.2025: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked.",
+      "searched": "2026-12-26",
+      "scope": "Released 05.2025: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

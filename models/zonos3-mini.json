@@ -23,7 +23,8 @@
     "licence": {
       "value": "Apache 2.0 (card; no LICENSE file)",
       "source": "https://huggingface.co/Zyphra/ZONOS3-Mini",
-      "checked": "2026-11-15"
+      "checked": "2026-12-26",
+      "note": "preset voices: licence not stated, a non-commercial one expected by the publisher (discussion 5)"
     },
     "gated": {
       "value": false,
@@ -83,9 +84,9 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-15",
-      "scope": "Released 09.11.2026 (six days before the search): all comments since release. Hacker News (none), Hugging Face discussions, mlx-audio issues (none). Reddit unreadable. **Feedback very thin.**",
-      "summary": "Too new for real feedback. Skips the typographic apostrophe, confirmed by the publisher with a fix promised; publisher claims real time on an M3 MacBook Air.",
+      "searched": "2026-12-26",
+      "scope": "Released 09.11.2026 (six days before the search): all comments since release. Hacker News (none), Hugging Face discussions, mlx-audio issues (none). Reddit unreadable. **Feedback very thin.** Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
+      "summary": "Too new for real feedback. Skips the typographic apostrophe, confirmed by the publisher with a fix promised; publisher claims real time on an M3 MacBook Air. One user finds the German output impressive. The preset voices may become non-commercial.",
       "feedback": "thin",
       "verdict": "Very new and fast; skips typographic apostrophes (fix promised)"
     }
@@ -120,6 +121,19 @@
           "site": "huggingface",
           "date": "2026-11-11",
           "label": "HF #1"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "The licence of the preset voices is not stated; a Zyphra member expects a non-commercial licence for them, not settled on 26.12.2026 ([gabrielclark3330, 24.11.2026](https://huggingface.co/Zyphra/ZONOS3-Mini/discussions/5)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/Zyphra/ZONOS3-Mini/discussions/5",
+          "site": "huggingface",
+          "date": "2026-11-24",
+          "label": "gabrielclark3330"
         }
       ]
     }

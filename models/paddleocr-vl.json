@@ -11,6 +11,12 @@
     {
       "kind": "huggingface",
       "repo": "PaddlePaddle/PaddleOCR-VL-1.6"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "PaddlePaddle/PaddleOCR-VL-1.8",
+      "role": "info",
+      "note": "version 1.8, released 03.12.2026, Apache 2.0, 1.92 GB safetensors; same architecture as 1.6 with new weights, used with PP-DocLayoutV4; French, German and Italian not named; no first-hand report found"
     }
   ],
   "facts": {
@@ -70,11 +76,11 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-13",
-      "scope": "Searched on 13.11.2026. Sources: Hacker News comments, Hugging Face discussions, issues of Ollama, QwenLM, resemble-ai/chatterbox and mlx-audio (now `Neywa-Labs/mlx-audio`). **Reddit could not be read.** Items from before 13.05.2026 that are not launch discussions are marked \"older\". 1.0 released 16.10.2025, 1.6 released 27.05.2026. **Feedback thin.**",
-      "summary": "Few reports; prefer version 1.6 over 1.0; nothing on French or German.",
+      "searched": "2026-12-26",
+      "scope": "Searched on 13.11.2026. Sources: Hacker News comments, Hugging Face discussions, issues of Ollama, QwenLM, resemble-ai/chatterbox and mlx-audio (now `Neywa-Labs/mlx-audio`). **Reddit could not be read.** Items from before 13.05.2026 that are not launch discussions are marked \"older\". 1.0 released 16.10.2025, 1.6 released 27.05.2026. **Feedback thin.** Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
+      "summary": "Few reports. Version 1.8 (03.12.2026) replaces 1.6: same architecture, new weights, new layout model. In one benchmark, 1.6 was weak on dense pages and degraded scans. Nothing on French or German.",
       "feedback": "thin",
-      "verdict": "Thin feedback; MLX build used on Mac; repetition loops; prefer 1.6"
+      "verdict": "Thin feedback; repetition loops; 1.8 is the current version, no user report on it yet"
     }
   },
   "comments": [
@@ -120,6 +126,19 @@
           "site": "hacker-news",
           "date": "2026-08-14",
           "label": "dcan"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Version 1.6 among 15 OCR models on synthetic finance documents: good on fine print and handwriting, 11th on degraded scans, 14th on dense pages ([nchhaya, 02.12.2026](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/discussions/17)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6/discussions/17",
+          "site": "huggingface",
+          "date": "2026-12-02",
+          "label": "nchhaya"
         }
       ]
     }

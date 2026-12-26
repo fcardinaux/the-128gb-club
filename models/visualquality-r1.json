@@ -67,8 +67,8 @@
     "web": {
       "verdict": "Most mature VLM quality scorer; no user reports",
       "summary": "NeurIPS 2025 spotlight; MLX and GGUF versions exist. Classic IQA models (MUSIQ, NIMA, LAION) have restrictive licences or pickle-only weights.",
-      "searched": "2026-11-13",
-      "scope": "Released 05.2025: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked.",
+      "searched": "2026-12-26",
+      "scope": "Released 05.2025: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

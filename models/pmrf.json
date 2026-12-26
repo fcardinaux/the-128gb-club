@@ -66,8 +66,8 @@
     "web": {
       "verdict": "No feedback; permissive alternative to CodeFormer",
       "summary": "CodeFormer has a non-commercial licence (S-Lab) and GFPGAN ships .pth weights only; PMRF is MIT with safetensors. Identity drift is a risk with every face model.",
-      "searched": "2026-11-13",
-      "scope": "Released 10.2024: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked.",
+      "searched": "2026-12-26",
+      "scope": "Released 10.2024: last 6 months. Hacker News comments, Hugging Face discussions, GitHub issues; Reddit blocked. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

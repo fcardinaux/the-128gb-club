@@ -72,8 +72,8 @@
     "web": {
       "verdict": "No user reports",
       "summary": "Category comment: small MIDI LMs for piano autocomplete can be no better than a Markov model.",
-      "searched": "2026-11-13",
-      "scope": "Hacker News comments, Hugging Face discussions; Reddit not read.",
+      "searched": "2026-12-26",
+      "scope": "Hacker News comments, Hugging Face discussions; Reddit not read. Searched again on 26.12.2026 (Hacker News comments, Hugging Face discussion titles): nothing new.",
       "feedback": "none"
     }
   },

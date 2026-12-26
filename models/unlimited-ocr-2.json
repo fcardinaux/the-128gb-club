@@ -43,10 +43,10 @@
       "checked": "2026-11-15"
     },
     "languages": {
-      "value": "\"multilingual\" (no list); Turkish and Arabic requested by users",
+      "value": "17 languages: Simplified and Traditional Chinese, English, Arabic, German, Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Dutch, Russian, Vietnamese, Portuguese, Thai",
       "source": "https://huggingface.co/baidu/Unlimited-OCR-2/discussions/1",
-      "checked": "2026-11-15",
-      "note": "French and German not listed explicitly"
+      "checked": "2026-12-26",
+      "note": "list given by the publisher in a discussion on 05.12.2026; the card only says multilingual"
     },
     "runtimes": {
       "value": "mlx-vlm (model folder unlimited_ocr; mlx-community builds bf16, 4-8 bit); SGLang and vLLM (CUDA); llama.cpp supports version 1 (PR #24969)",
@@ -61,11 +61,11 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-11-15",
-      "scope": "Version 2 released 26.10.2026, version 1 on 19.06.2026: all comments since version 1. Hacker News comments, Hugging Face discussions of both versions, llama.cpp, Ollama and mlx-vlm issues. Reddit not found. **Feedback thin for version 2.**",
-      "summary": "Version 1 praised on Hacker News as very good and cheap to run locally, but one side-by-side test on a hard scan found it the fastest and the least faithful: it invented text. Almost no reports on version 2 yet.",
+      "searched": "2026-12-26",
+      "scope": "Version 2 released 26.10.2026, version 1 on 19.06.2026: all comments since version 1. Hacker News comments, Hugging Face discussions of both versions, llama.cpp, Ollama and mlx-vlm issues. Reddit not found. **Feedback thin for version 2.** Updated on 26.12.2026: Hacker News comments and Hugging Face discussions since the previous search; Reddit not read.",
+      "summary": "Version 1 praised on Hacker News as very good and cheap to run locally, but one side-by-side test on a hard scan found it the fastest and the least faithful: it invented text. Two short positive reports in December 2026 that do not say which version was used.",
       "feedback": "thin",
-      "verdict": "Fast, liked on HN; invents text on hard scans (v1); v2 too new"
+      "verdict": "Fast, liked on HN; FR/DE/IT supported per publisher; invents text on hard scans (v1)"
     }
   },
   "comments": [
@@ -136,6 +136,32 @@
           "site": "huggingface",
           "date": "2026-10-27",
           "label": "HF #1"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Good parsing of a graphics-heavy programming book, with a few misread small words and weaker results on artwork ([vblanco, 02.12.2026](https://news.ycombinator.com/item?id=50727802)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50727802",
+          "site": "hacker-news",
+          "date": "2026-12-02",
+          "label": "vblanco"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Brief report of good results ([ArtRichards, 01.12.2026](https://news.ycombinator.com/item?id=50711771)).",
+      "searched": "2026-12-26",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50711771",
+          "site": "hacker-news",
+          "date": "2026-12-01",
+          "label": "ArtRichards"
         }
       ]
     }
