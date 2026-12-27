@@ -296,7 +296,7 @@ def format_used(rec: dict, man: dict[str, dict]) -> str:
             label = "MLX (Ollama)" if re.search(r"mlx|nvfp4|mxfp", entry["ollama"]) else "GGUF (Ollama)"
         elif not repo:
             continue
-        elif "gguf" in repo or any("gguf" in f.lower() for f in entry.get("fichiers", [])):
+        elif "gguf" in repo or any("gguf" in f.lower() and f != "*.gguf" for f in entry.get("fichiers", [])):
             label = "GGUF"
         elif "mlx" in repo:
             label = "MLX"

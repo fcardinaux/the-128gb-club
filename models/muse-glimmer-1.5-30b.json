@@ -22,6 +22,12 @@
       "kind": "huggingface",
       "repo": "mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
       "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-assistant",
+      "role": "info",
+      "note": "official DFlash-2 drafter (bf16, 5.5 GB, Apache 2.0)"
     }
   ],
   "facts": {
