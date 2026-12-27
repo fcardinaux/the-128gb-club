@@ -37,6 +37,7 @@ The translation columns are left empty when the English term is used as is in th
 | Prompt | The text given to a model. | invite, prompt | Prompt, Eingabeaufforderung | prompt |
 | Reasoning model | A model that "thinks" (writes intermediate steps) before answering. | modèle de raisonnement | Reasoning-Modell | modello di ragionamento |
 | Speculative decoding | A small "draft" model proposes tokens that the big model checks; faster, same result. | décodage spéculatif | spekulatives Dekodieren | decodifica speculativa |
+| DFlash-2 | A kind of draft model for speculative decoding that proposes a whole block of tokens at once. | | | |
 | System prompt | Standing instructions given to the model before the conversation. | prompt système | Systemprompt | prompt di sistema |
 | Token | The unit of text a model reads and writes (a word piece). About 0.75 English words. | jeton | Token | token |
 | Tokenizer | Converts text into tokens and back. | tokeniseur | Tokenizer | tokenizzatore |
@@ -133,6 +134,12 @@ The translation columns are left empty when the English term is used as is in th
 | FluidSynth | Plays MIDI with a SoundFont. | | | |
 | Goose | Open-source agent that runs on your machine and uses MCP tools. | | | |
 | Hermes Agent | Open-source personal assistant agent; hermes-webui is a web interface for it. | | | |
+| OpenClaw | Open-source personal assistant agent connected to chat channels (WhatsApp, Telegram, Slack…). | | | |
+| opencode | Open-source coding agent: terminal, desktop and mobile. | | | |
+| DeepSeek Harness (`dsh`) | Open-source coding agent of DeepSeek, built from plugins, used in the browser; developer preview. | | | |
+| Grok Build (`grok`) | Coding agent of SpaceXAI for the terminal, source code published. | | | |
+| Agent harness | The program around a model that turns it into an agent: it reads files, runs commands, calls tools and asks for approval. | harnais d'agent | Agenten-Harness | harness per agenti |
+| ACP (Agent Client Protocol) | Common protocol between a code editor and a coding agent. | | | |
 | Homebrew (`brew`) | Package manager for macOS. | | | |
 | Hugging Face Hub | The site and service that hosts most open models. | | | |
 | `huggingface_hub` | Python library to read and download from the Hub (`model_info`, `snapshot_download`). | | | |
