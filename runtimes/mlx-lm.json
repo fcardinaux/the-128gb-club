@@ -1,0 +1,49 @@
+{
+  "id": "mlx-lm",
+  "kind": "runtime",
+  "name": "mlx-lm",
+  "use": "Python package: generate, quantise and fine-tune with MLX",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT (copyright Apple Inc.)"
+  },
+  "version": {
+    "text": "0.32.2",
+    "date": "2026-10-16"
+  },
+  "platforms": {
+    "tags": [
+      "macOS"
+    ],
+    "text": "Apple silicon"
+  },
+  "formats": {
+    "tags": [
+      "MLX"
+    ],
+    "text": "MLX; converts Hugging Face models"
+  },
+  "maintainers": "`ml-explore`; a maintainer wrote on 10.09.2026 that a new team was being built and that development would be \"slow for a long while\" ([discussion](https://github.com/ml-explore/mlx-lm/discussions/1411))",
+  "funding": "Not found",
+  "data": "Models from Hugging Face when named. Uploads only with `--upload-repo`. Telemetry and automatic update: not found",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/ml-explore/mlx-lm"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/ml-explore/mlx-lm/releases"
+    },
+    {
+      "label": "licence",
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/LICENSE"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/ml-explore/mlx-lm/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

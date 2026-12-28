@@ -1,0 +1,71 @@
+{
+  "id": "grok-build",
+  "kind": "agent",
+  "name": "Grok Build",
+  "command": "grok",
+  "use": "Coding agent: terminal, scripts, and editors through the Agent Client Protocol",
+  "uses": [
+    "coding"
+  ],
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0; some third-party code under its own licences"
+  },
+  "version": {
+    "text": "Version not found (no release on GitHub); last commit seen 29.09.2026",
+    "date": null
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux, Windows"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama"
+    ],
+    "text": "Ollama, OpenAI-compatible endpoints; llama.cpp and LM Studio not named. Browser sign-in at first launch; whether a local model alone avoids it: not found"
+  },
+  "maintainers": "SpaceXAI (`xai-org`); outside contributions not accepted",
+  "funding": "Not found",
+  "data": "Check for updates at launch (`auto_update`). Remote settings and model catalogue at startup, on by default (`remote_fetch = false` stops them). Usage data and session traces can be sent; default not found, except \"off\" for enterprise installs (`telemetry`, `trace_upload`). Feedback command on by default",
+  "advisories": "None published; reports through HackerOne. Its documentation: \"Sandbox mode is off by default\"",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/xai-org/grok-build"
+    },
+    {
+      "label": "overview",
+      "url": "https://docs.grok.com/build/overview"
+    },
+    {
+      "label": "custom models",
+      "url": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/11-custom-models.md"
+    },
+    {
+      "label": "configuration",
+      "url": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/05-configuration.md"
+    },
+    {
+      "label": "settings reference",
+      "url": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/26-config-reference.md"
+    },
+    {
+      "label": "sandbox",
+      "url": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/18-sandbox.md"
+    },
+    {
+      "label": "sign-in",
+      "url": "https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/02-authentication.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/xai-org/grok-build/security/advisories"
+    }
+  ],
+  "checked": "2026-12-28"
+}

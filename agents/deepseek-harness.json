@@ -1,0 +1,65 @@
+{
+  "id": "deepseek-harness",
+  "kind": "agent",
+  "name": "DeepSeek Harness",
+  "command": "dsh",
+  "use": "Coding agent built from plugins: reads and edits files, runs commands, delegates work; web interface in the browser, desktop app",
+  "uses": [
+    "coding"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "0.4.0-rc.1 (pre-release; no stable release found)",
+    "date": "2026-12-26"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux and Windows named in the release notes; Node.js for the web interface"
+  },
+  "local_models": {
+    "tags": [],
+    "text": "Any self-hosted server speaking the OpenAI, Anthropic or Gemini protocol; Ollama, llama.cpp and LM Studio not named in the pages read"
+  },
+  "maintainers": "DeepSeek",
+  "funding": "Not found",
+  "data": "On by default: usage events (device identifier, version, system, processor, memory; prompts and responses excluded, says its documentation), with no setting in the interface; and, with DeepSeek's own API, session logs and environment details (can be turned off in the settings). Whole sessions only after written feedback. `DSH_TELEMETRY_MODE=DISABLED` stops the usage events and the feedback uploads. Update check: not found",
+  "advisories": "None published; no security policy. Its safety notice: \"experimental developer-preview software\", no security audit, \"must not be treated as secure or production-ready\"",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases"
+    },
+    {
+      "label": "safety notice",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md"
+    },
+    {
+      "label": "providers",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/providers.md"
+    },
+    {
+      "label": "usage data",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/client/product-analytics/README.md"
+    },
+    {
+      "label": "feedback",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/feedback/README.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/security/advisories"
+    }
+  ],
+  "checked": "2026-12-28"
+}

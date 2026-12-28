@@ -22,7 +22,7 @@ What "fits" means is defined in [`research-method.md`](research-method.md#memory
 | **Model attic** | One record per model: licence, size, formats, publisher, release date, runtimes, plus short summaries of user feedback with links (Hacker News, Hugging Face discussions, runtime GitHub issues; Reddit when it can be read). A small tool checks the records and renders [`model-comparison.md`](model-comparison.md). | 111 models |
 | **[Glossary](glossary.md)** | Terms, software and organisations met along the way, with French, German and Italian translations. | ≈ 190 terms |
 | **Taxonomies** | Overviews of [image](taxonomies/image-tools.md), [music](taxonomies/music-tools.md), [speech and voice](taxonomies/speech-tools.md), [document](taxonomies/document-tools.md), [vision and 3D](taxonomies/vision-3d-tools.md), [retrieval and RAG](taxonomies/retrieval-tools.md), [code](taxonomies/code-tools.md), [video](taxonomies/video-tools.md) and [time-series](taxonomies/time-series-tools.md) tools: what each kind of model does, and the main open candidates. | 9 |
-| **[Runtimes](runtimes.md)** and **[agents](agents.md)** | Two tables of facts: licence, version, platforms, formats, maintainers, funding, what the software downloads or sends, published security advisories. | 7 runtimes, 6 agents |
+| **[Runtimes](runtimes.md)** and **[agents](agents.md)** | One record per tool (`runtimes/*.json`, `agents/*.json`), rendered as two tables of facts: licence, version, platforms, formats, maintainers, funding, what the software downloads or sends, published security advisories. | 7 runtimes, 8 agents |
 | **[Research method](research-method.md)** | How facts and user feedback are gathered: sources, recency window, rules for summaries. | – |
 
 ## Using the tool
@@ -34,6 +34,8 @@ uv run tools/model_compare.py validate        # check every models/*.json agains
 uv run tools/model_compare.py render          # regenerate model-comparison.md
 uv run tools/model_compare.py show qwen3.8-27b
 uv run tools/model_compare.py refresh ID      # update facts from the Hugging Face API (metadata only)
+uv run tools/software_table.py validate       # check runtimes/*.json and agents/*.json against tools/software.schema.json
+uv run tools/software_table.py render         # regenerate runtimes.md, agents.md and software.json
 ```
 
 `--private FILE` merges your own overlay (selection, decisions, pinned revisions) over the public records and writes the full view next to that file; see `uv run tools/model_compare.py --help`.

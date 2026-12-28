@@ -1,0 +1,68 @@
+{
+  "id": "goose",
+  "kind": "agent",
+  "name": "Goose",
+  "use": "General agent, also for code: desktop and command line",
+  "uses": [
+    "general",
+    "coding"
+  ],
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "1.64.0",
+    "date": "2026-12-17"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux, Windows"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "text": "Ollama, LM Studio, Docker Model Runner, OpenAI-compatible endpoints; llama.cpp not listed"
+  },
+  "maintainers": "Agentic AI Foundation (Linux Foundation); founded by Block",
+  "funding": "Not found",
+  "data": "Model catalogue from models.dev. Anonymous usage data only if the user agrees; conversations and code not included. Updates started by the user, except the Snap version",
+  "advisories": "4, all high. Latest, 26.11.2026 (three the same day), e.g. [GHSA-422j-768j-jmgx](https://github.com/aaif-goose/goose/security/advisories/GHSA-422j-768j-jmgx) (shell commands through recipe parameters)",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/aaif-goose/goose"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/aaif-goose/goose/releases"
+    },
+    {
+      "label": "providers",
+      "url": "https://goose-docs.ai/docs/getting-started/providers"
+    },
+    {
+      "label": "usage data",
+      "url": "https://goose-docs.ai/docs/guides/usage-data"
+    },
+    {
+      "label": "updates",
+      "url": "https://goose-docs.ai/docs/guides/updating-goose"
+    },
+    {
+      "label": "governance",
+      "url": "https://github.com/aaif-goose/goose/blob/main/GOVERNANCE.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/aaif-goose/goose/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

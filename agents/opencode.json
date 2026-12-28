@@ -1,0 +1,66 @@
+{
+  "id": "opencode",
+  "kind": "agent",
+  "name": "opencode",
+  "use": "Coding agent: terminal, desktop and mobile",
+  "uses": [
+    "coding"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "2.6.7",
+    "date": "2026-12-22"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "text": "macOS, Linux, Windows; iPhone and Android"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama",
+      "LM Studio",
+      "vLLM"
+    ],
+    "text": "Ollama, LM Studio, vLLM, OpenAI-compatible endpoints; llama.cpp not named"
+  },
+  "maintainers": "Anomaly (`anomalyco`)",
+  "funding": "Not found",
+  "data": "Model catalogue from models.dev. Update check, with notice by default (`update`: `disable`, `notify` or `auto`). May send crash reports, designed not to include prompts or files. Session sharing: documentation page not found",
+  "advisories": "4: 1 critical, 3 high. Critical: [GHSA-c83v-7274-4vgp](https://github.com/anomalyco/opencode/security/advisories/GHSA-c83v-7274-4vgp), 12.01.2026 (commands run by a malicious website). Latest: [GHSA-6rrh-crf8-pfvx](https://github.com/anomalyco/opencode/security/advisories/GHSA-6rrh-crf8-pfvx), high, 12.12.2026 (remote code execution)",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/anomalyco/opencode/releases"
+    },
+    {
+      "label": "providers",
+      "url": "https://opencode.ai/docs/providers"
+    },
+    {
+      "label": "configuration",
+      "url": "https://opencode.ai/docs/config"
+    },
+    {
+      "label": "privacy",
+      "url": "https://opencode.ai/legal/privacy-policy"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/anomalyco/opencode/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hermes-agent",
+  "kind": "agent",
+  "name": "Hermes Agent",
+  "use": "Personal assistant with memory, skills, scheduled tasks and subagents; terminal, desktop and messaging",
+  "uses": [
+    "assistant"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "1.1.1",
+    "date": "2026-12-24"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Android"
+    ],
+    "text": "macOS, Linux, Windows; Android (Termux); mobile apps"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama",
+      "llama.cpp",
+      "LM Studio"
+    ],
+    "text": "Ollama, llama.cpp, LM Studio, any OpenAI-compatible endpoint; at least 64,000 tokens of context"
+  },
+  "maintainers": "Nous Research",
+  "funding": "Not found; Nous Research sells a subscription (Nous Portal)",
+  "data": "Skills from its Skills Hub. Update by command (`hermes update`). General telemetry: not found; requests to Nous Portal carry a client and version tag",
+  "advisories": "4: 3 high, 1 moderate. Latest: [GHSA-jhq9-2fj9-wjvq](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-jhq9-2fj9-wjvq), high, 16.12.2026 (file overwrite through the dashboard)",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/NousResearch/hermes-agent/releases"
+    },
+    {
+      "label": "providers",
+      "url": "https://hermesagent.com/docs/integrations/providers"
+    },
+    {
+      "label": "security",
+      "url": "https://hermesagent.com/docs/user-guide/security"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/NousResearch/hermes-agent/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

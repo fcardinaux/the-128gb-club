@@ -1,0 +1,60 @@
+{
+  "id": "pi-roam",
+  "kind": "agent",
+  "name": "Pi Roam",
+  "use": "Workspace for agents shared by several people: a server on the user's machine, opened in a desktop app or a browser; coding agent by default, extended with plugins. Built on the same base as Pi; does not replace it",
+  "uses": [
+    "coding"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "1.12.0 (public alpha since 21.12.2026)",
+    "date": "2026-12-25"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS app; Windows experimental; Linux through the browser"
+  },
+  "local_models": {
+    "tags": [],
+    "text": "Not found: its documentation only mentions the model providers the owner signed in to"
+  },
+  "maintainers": "Earendil",
+  "funding": "25 million dollar seed round, announced on 21.12.2026, led by USV, Accel and Balderton ([announcement](https://earendil.com/posts/announcing-roam-and-seed/)); sells a service, Radius",
+  "data": "Conversations, documents and credentials stay on the host machine, says its publisher. The server listens on 127.0.0.1 by default. Remote access through Radius is optional and needs an account; Radius then relays every request to the server, says the design document. End-to-end encryption: not found. Plugins from npm, git or a folder. Telemetry and update check: not found",
+  "advisories": "None names Pi Roam; same repository as Pi, 4 advisories in all. Its publisher: \"We don't ship sandboxing yet. Agents run with full access to the machines they work on\"",
+  "sources": [
+    {
+      "label": "source code",
+      "url": "https://github.com/earendil-works/pi/tree/main/apps/roam"
+    },
+    {
+      "label": "announcement",
+      "url": "https://earendil.com/posts/pi-roam/"
+    },
+    {
+      "label": "documentation",
+      "url": "https://docs.earendil.com/pi/latest/roam"
+    },
+    {
+      "label": "Radius Roaming",
+      "url": "https://radius.earendil.com/roaming"
+    },
+    {
+      "label": "sharing design",
+      "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/radius-sharing.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/earendil-works/pi/security/advisories"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "lm-studio",
+  "kind": "runtime",
+  "name": "LM Studio",
+  "use": "Desktop app to download and run models; its agent is called Bionic",
+  "licence": {
+    "class": "other",
+    "text": "Proprietary (personal and internal business use)"
+  },
+  "version": {
+    "text": "Bionic 1.2.9",
+    "date": "2026-12-24"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS 14 or later (Apple silicon), Windows (x64, ARM), Linux (x64, ARM64)"
+  },
+  "formats": {
+    "tags": [
+      "GGUF",
+      "MLX"
+    ],
+    "text": "GGUF, MLX"
+  },
+  "maintainers": "Element Labs, Inc.",
+  "funding": "Not found",
+  "data": "Models; anonymised model search queries; update checks (app version, build, operating system, IP address). The policy says there is no telemetry. Cloud features only if bought and used",
+  "advisories": "Not checked (no public GitHub repository for the app)",
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://lmstudio.ai/"
+    },
+    {
+      "label": "changelog",
+      "url": "https://lmstudio.ai/changelog"
+    },
+    {
+      "label": "privacy",
+      "url": "https://lmstudio.ai/app-privacy"
+    },
+    {
+      "label": "terms",
+      "url": "https://lmstudio.ai/terms"
+    },
+    {
+      "label": "requirements",
+      "url": "https://lmstudio.ai/docs/app/system-requirements"
+    }
+  ],
+  "checked": "2026-12-27"
+}

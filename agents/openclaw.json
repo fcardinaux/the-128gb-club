@@ -1,0 +1,68 @@
+{
+  "id": "openclaw",
+  "kind": "agent",
+  "name": "OpenClaw",
+  "use": "Personal assistant connected to chat channels (WhatsApp, Telegram, Slack, iMessage and others)",
+  "uses": [
+    "assistant"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "2026.12.21",
+    "date": "2026-12-25"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "text": "macOS, Linux, Windows; apps for iOS and Android"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama",
+      "llama.cpp",
+      "LM Studio",
+      "vLLM",
+      "SGLang"
+    ],
+    "text": "Ollama, llama.cpp, LM Studio, vLLM, SGLang"
+  },
+  "maintainers": "OpenClaw Foundation (non-profit); created by Peter Steinberger",
+  "funding": "Donors, including Amazon, OpenAI, Red Hat and the University of Michigan",
+  "data": "Skills and plugins from ClawHub. On by default: daily update check (version, system, Node version, processor type), installation count, update results. Off by default: feature statistics. Everything can be turned off",
+  "advisories": "More than 700 (73 pages of 10; no total shown). Latest: [GHSA-pw3x-g8v8-fvj2](https://github.com/openclaw/openclaw/security/advisories/GHSA-pw3x-g8v8-fvj2), high, 19.11.2026 (approval skipped for restricted agents). Only the first page was read",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "label": "telemetry",
+      "url": "https://docs.openclaw.ai/gateway/telemetry"
+    },
+    {
+      "label": "security",
+      "url": "https://docs.openclaw.ai/gateway/security"
+    },
+    {
+      "label": "providers",
+      "url": "https://docs.openclaw.ai/providers"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/openclaw/openclaw/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

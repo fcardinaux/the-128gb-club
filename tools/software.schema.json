@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "software.schema.json",
+  "title": "Software record",
+  "description": "One runtime or one agent: facts read in its official pages. One file per tool in runtimes/ or agents/. Texts may contain Markdown links and `code`; tags are what a reader can filter on.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "name", "use", "licence", "version", "platforms", "maintainers", "funding", "data", "advisories", "sources", "checked"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$", "description": "Same as the file name without .json" },
+    "kind": { "enum": ["runtime", "agent"] },
+    "name": { "type": "string", "minLength": 1 },
+    "command": { "type": "string", "description": "Command name, when it differs from the name" },
+    "use": { "$ref": "#/$defs/text", "description": "What it is for" },
+    "uses": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["coding", "assistant", "general"] },
+      "description": "Agents only: kinds of use stated by the project"
+    },
+    "licence": {
+      "type": "object", "additionalProperties": false, "required": ["class", "text"],
+      "properties": { "class": { "enum": ["Apache 2.0", "MIT", "other"] }, "text": { "$ref": "#/$defs/text" } }
+    },
+    "version": {
+      "type": "object", "additionalProperties": false, "required": ["text", "date"],
+      "properties": {
+        "text": { "$ref": "#/$defs/text" },
+        "date": { "anyOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }], "description": "Release date of that version; null when there is no release" }
+      }
+    },
+    "platforms": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["macOS", "Linux", "Windows", "Android", "iOS"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "formats": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Runtimes only: model formats it reads",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["GGUF", "MLX", "safetensors"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "local_models": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Agents only: local runtimes named in its documentation (tags empty when none is named)",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["Ollama", "llama.cpp", "LM Studio", "vLLM", "SGLang"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "maintainers": { "$ref": "#/$defs/text" },
+    "funding": { "$ref": "#/$defs/text" },
+    "data": { "$ref": "#/$defs/text", "description": "What it downloads or sends" },
+    "advisories": { "$ref": "#/$defs/text", "description": "Published security advisories" },
+    "speeds": {
+      "type": "array",
+      "description": "Runtimes only: speeds claimed by the authors, not checked independently",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["model", "result", "source"],
+        "properties": { "model": { "$ref": "#/$defs/text" }, "result": { "$ref": "#/$defs/text" }, "source": { "$ref": "#/$defs/link" } }
+      }
+    },
+    "sources": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/link" } },
+    "checked": { "$ref": "#/$defs/date", "description": "Day the official pages were read" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "runtime" } } },
+      "then": { "required": ["formats"], "properties": { "uses": false, "local_models": false } },
+      "else": { "required": ["uses", "local_models"], "properties": { "formats": false, "speeds": false } }
+    }
+  ],
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "link": {
+      "type": "object", "additionalProperties": false, "required": ["label", "url"],
+      "properties": { "label": { "$ref": "#/$defs/text" }, "url": { "type": "string", "pattern": "^https?://" } }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "omlx",
+  "kind": "runtime",
+  "name": "oMLX",
+  "use": "Inference server and menu bar app; OpenAI- and Anthropic-compatible APIs; cache in memory and on SSD",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "0.8.9",
+    "date": "2026-12-23"
+  },
+  "platforms": {
+    "tags": [
+      "macOS"
+    ],
+    "text": "macOS 15 or later (Apple silicon)"
+  },
+  "formats": {
+    "tags": [
+      "GGUF",
+      "MLX"
+    ],
+    "text": "MLX; GGUF through an external engine (Splash)"
+  },
+  "maintainers": "`jundot` and contributors",
+  "funding": "Not found",
+  "data": "Models from Hugging Face, from its admin page. The app updates itself; the Homebrew version does not. Usage history on by default, kept on the machine: \"No telemetry is sent\"",
+  "advisories": "5, all published on 18.12.2026: 4 high, 1 moderate; all fixed in 0.8.6 or earlier. Example: [GHSA-fg8r-qhxx-w47c](https://github.com/jundot/omlx/security/advisories/GHSA-fg8r-qhxx-w47c), any web page could claim the first admin key of a default server",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/jundot/omlx/releases"
+    },
+    {
+      "label": "usage data",
+      "url": "https://github.com/jundot/omlx/blob/main/docs/usage-analytics.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/jundot/omlx/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "pi",
+  "kind": "agent",
+  "name": "Pi",
+  "command": "pi",
+  "use": "Coding agent for the terminal, kept small and extended with packages; its parts also serve to build other agents",
+  "uses": [
+    "coding"
+  ],
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "1.12.0",
+    "date": "2026-12-25"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Android"
+    ],
+    "text": "macOS, Linux, Windows; Android (Termux)"
+  },
+  "local_models": {
+    "tags": [
+      "Ollama",
+      "llama.cpp",
+      "LM Studio",
+      "vLLM",
+      "SGLang"
+    ],
+    "text": "llama.cpp (router server) built in; Ollama, LM Studio, vLLM, SGLang and other compatible servers through `models.json`"
+  },
+  "maintainers": "Earendil; created by Mario Zechner",
+  "funding": "25 million dollar seed round, announced on 21.12.2026, led by USV, Accel and Balderton ([announcement](https://earendil.com/posts/announcing-roam-and-seed/)); sells a service, Radius",
+  "data": "Version check at startup (`PI_SKIP_VERSION_CHECK` stops it) and model catalogue from pi.dev; `PI_OFFLINE` stops both. Installation reporting removed in 1.7.0; analytics off by default (`enableAnalytics`). Packages from npm, git or a folder. `/share` sends the session to Radius when signed in, otherwise to a GitHub gist",
+  "advisories": "4, all of 08.06.2026: 1 high, 1 moderate, 2 low. High: [GHSA-jfgx-wxx8-mp94](https://github.com/earendil-works/pi/security/advisories/GHSA-jfgx-wxx8-mp94) (privilege escalation on shared Linux machines). Its documentation: no approval asked before each tool call, and no sandbox, by design",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/earendil-works/pi"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/earendil-works/pi/releases"
+    },
+    {
+      "label": "models",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/models.md"
+    },
+    {
+      "label": "llama.cpp",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/llama-cpp.md"
+    },
+    {
+      "label": "settings",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/settings.md"
+    },
+    {
+      "label": "environment variables",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/environment-variables.md"
+    },
+    {
+      "label": "packages",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/packages.md"
+    },
+    {
+      "label": "security",
+      "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/security.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/earendil-works/pi/security/advisories"
+    }
+  ],
+  "checked": "2026-12-29"
+}

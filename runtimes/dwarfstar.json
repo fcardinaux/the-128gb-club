@@ -1,0 +1,65 @@
+{
+  "id": "dwarfstar",
+  "kind": "runtime",
+  "name": "DwarfStar",
+  "command": "ds4",
+  "use": "Small engine for a short list of models: DeepSeek V4 and V4.1 Flash, GLM-5.3, Mistral 5 Nano, Qwen4-35B-A3B; \"not a general GGUF runner\"",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "No release and no tag",
+    "date": null
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux"
+    ],
+    "text": "Metal (64 GB or more), CUDA (DGX Spark and others), ROCm (Strix Halo)"
+  },
+  "formats": {
+    "tags": [
+      "GGUF"
+    ],
+    "text": "GGUF, only the project's own files"
+  },
+  "maintainers": "antirez (Salvatore Sanfilippo)",
+  "funding": "Not found",
+  "data": "Its script downloads models from Hugging Face and checks SHA-256 for the files it knows. Telemetry: not found",
+  "advisories": "None; no security policy",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "label": "download script",
+      "url": "https://github.com/antirez/ds4/blob/main/download_model.sh"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/antirez/ds4/security/advisories"
+    }
+  ],
+  "checked": "2026-12-27",
+  "speeds": [
+    {
+      "model": "Qwen4-35B-A3B, Q4, 8,192-token prompt",
+      "result": "Prompt 1,832; generation 69.2 (79.3 with MTP)",
+      "source": {
+        "label": "README",
+        "url": "https://github.com/antirez/ds4"
+      }
+    },
+    {
+      "model": "DeepSeek V4 Flash, Q2, 128 GB, context of 2,048 tokens",
+      "result": "Prompt 790; generation 39.4",
+      "source": {
+        "label": "PERFORMANCE.md",
+        "url": "https://github.com/antirez/ds4/blob/main/docs/PERFORMANCE.md"
+      }
+    }
+  ]
+}

@@ -138,6 +138,8 @@ The translation columns are left empty when the English term is used as is in th
 | opencode | Open-source coding agent: terminal, desktop and mobile. | | | |
 | DeepSeek Harness (`dsh`) | Open-source coding agent of DeepSeek, built from plugins, used in the browser; developer preview. | | | |
 | Grok Build (`grok`) | Coding agent of SpaceXAI for the terminal, source code published. | | | |
+| Pi (`pi`) | Open-source coding agent of Earendil for the terminal, small and extensible. | | | |
+| Pi Roam | Shared workspace for agents, of Earendil, in a desktop app or a browser; public alpha. | | | |
 | Agent harness | The program around a model that turns it into an agent: it reads files, runs commands, calls tools and asks for approval. | harnais d'agent | Agenten-Harness | harness per agenti |
 | ACP (Agent Client Protocol) | Common protocol between a code editor and a coding agent. | | | |
 | Homebrew (`brew`) | Package manager for macOS. | | | |

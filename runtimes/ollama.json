@@ -1,0 +1,65 @@
+{
+  "id": "ollama",
+  "kind": "runtime",
+  "name": "Ollama",
+  "use": "Runs and serves models behind a local API; own model library",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "0.40.26",
+    "date": "2026-12-24"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Windows, Linux, Docker"
+  },
+  "formats": {
+    "tags": [
+      "GGUF",
+      "MLX",
+      "safetensors"
+    ],
+    "text": "GGUF; imports safetensors; has an MLX runtime"
+  },
+  "maintainers": "Ollama Inc.",
+  "funding": "Not found",
+  "data": "Models from its library. Automatic update downloads on macOS and Windows. \"Limited device and usage metadata (such as app version and request counts)\" may be collected; prompts are not, when run locally. Optional cloud models, which can be turned off (`OLLAMA_NO_CLOUD=1`)",
+  "advisories": "None. The security policy asks for private reports on GitHub",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/ollama/ollama/releases"
+    },
+    {
+      "label": "FAQ",
+      "url": "https://docs.ollama.com/faq"
+    },
+    {
+      "label": "import",
+      "url": "https://docs.ollama.com/import"
+    },
+    {
+      "label": "privacy",
+      "url": "https://ollama.com/privacy"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/ollama/ollama/security/advisories"
+    },
+    {
+      "label": "policy",
+      "url": "https://github.com/ollama/ollama/blob/main/SECURITY.md"
+    }
+  ],
+  "checked": "2026-12-27"
+}

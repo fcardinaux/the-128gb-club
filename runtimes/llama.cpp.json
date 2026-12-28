@@ -1,0 +1,53 @@
+{
+  "id": "llama.cpp",
+  "kind": "runtime",
+  "name": "llama.cpp",
+  "use": "C/C++ inference engine: command line and `llama-server` (OpenAI-compatible API)",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT"
+  },
+  "version": {
+    "text": "Build b13729 (marked pre-release)",
+    "date": "2026-12-27"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "text": "macOS (Apple silicon), Linux, Windows, Android, iOS; Metal, CUDA, ROCm, Vulkan, SYCL and others"
+  },
+  "formats": {
+    "tags": [
+      "GGUF"
+    ],
+    "text": "GGUF; script to convert Hugging Face models"
+  },
+  "maintainers": "`ggml-org`",
+  "funding": "Not found",
+  "data": "Models from Hugging Face when asked (`-hf`). Telemetry and automatic update: not found",
+  "advisories": "13: 2 critical, 6 high, 4 moderate, 1 low. Latest: [GHSA-j8rj-fmpv-wcxw](https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-j8rj-fmpv-wcxw), critical, 26.03.2026 (RPC backend). The security policy advises against the RPC backend and `llama-server` on an untrusted network; private disclosure is disabled \"until further notice\"",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/ggml-org/llama.cpp/security/advisories"
+    },
+    {
+      "label": "policy",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/SECURITY.md"
+    }
+  ],
+  "checked": "2026-12-27"
+}
