@@ -157,6 +157,7 @@ The translation columns are left empty when the English term is used as is in th
 | mlx-vlm | MLX library for vision language models and some vision models on Apple Silicon. | | | |
 | MuseScore, LilyPond | Music notation software (scores). | | | |
 | music21 | Python library to analyse and convert music (MIDI, MusicXML). | | | |
+| NeuralSplice | Open-source layer (Apache 2.0) placed in front of other runtimes: one address, shared prompt cache, speculative decoding. | | | |
 | ntfy | Push notification service. | | | |
 | oMLX | Open-source inference server and menu bar app for MLX models on Apple silicon; keeps its cache in memory and on the SSD. | | | |
 | Ollama | Easy runtime for LLMs, built on llama.cpp; has its own model library and storage (`blobs`). | | | |

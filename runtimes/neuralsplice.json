@@ -1,0 +1,82 @@
+{
+  "id": "neuralsplice",
+  "kind": "runtime",
+  "name": "NeuralSplice",
+  "command": "splice",
+  "use": "Layer in front of other runtimes, not an engine: one OpenAI-compatible address, prompt cache kept between requests, speculative decoding; optional, experimental controller on the Apple Neural Engine",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "1.1.0",
+    "date": "2026-12-21"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS (Apple silicon, M1 to M6), Linux (x86_64, ARM64), Windows 11 (NVIDIA). Engines with a live test, by its own matrix: llama.cpp, omarchy-mlx, mlx-serve, vLLM, SGLang; experimental: Ollama, Strata and others; oMLX, MLX and mlx-lm in progress"
+  },
+  "formats": {
+    "tags": [
+      "GGUF"
+    ],
+    "text": "GGUF and `.strata`; otherwise those of the engine behind it"
+  },
+  "maintainers": "`joshuaswarren` (556 of the 585 commits listed by GitHub on 29.12.2026); repository created on 13.12.2026",
+  "funding": "Sponsorship and hardware donations asked for on the author's site",
+  "data": "Can install engines on request (`splice engines install`, `--auto-install`) and a background service (`splice install`); optional links to other machines. Telemetry: not found. The README says \"zero engine changes\"; the compatibility document asks for a patched copy of llama.cpp for serving",
+  "advisories": "None. Private reports accepted through GitHub",
+  "speeds": [
+    {
+      "model": "Qwen4-35B-A3B Compact Q4, one RTX 3090, context of about 245K, code, warm cache (third-party test quoted by the project, commit `3ed1dbe6`)",
+      "result": "Generation 256.7, against 112.5 without speculative decoding and 175.8 for another setup with MTP. Follow-up prompt: 1.13 s with the cache, 93.84 s without",
+      "source": {
+        "label": "benchmarks",
+        "url": "https://github.com/joshuaswarren/neuralsplice/blob/main/docs/BENCHMARKS.md"
+      }
+    },
+    {
+      "model": "Same model and card, later test by the same person (27.12.2026, commit `b7d047b6`)",
+      "result": "Code: 1.28 times plain decoding; short prompts: about 6% slower. The 240K run of the other mode was interrupted",
+      "source": {
+        "label": "third-party report",
+        "url": "https://gist.github.com/wjarka/2b59912554fb0513dc6a6a2a01677413"
+      }
+    },
+    {
+      "model": "Apple M6 and M1 Ultra; model and conditions not found",
+      "result": "Generation 260.3 (M6) and 160.3 (M1 Ultra), given as 2.16 and 1.81 times plain MLX",
+      "source": {
+        "label": "release 1.0.0",
+        "url": "https://github.com/joshuaswarren/neuralsplice/releases/tag/v1.0.0"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/joshuaswarren/neuralsplice"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/joshuaswarren/neuralsplice/releases"
+    },
+    {
+      "label": "engine compatibility",
+      "url": "https://github.com/joshuaswarren/neuralsplice/blob/main/docs/engine-compatibility.md"
+    },
+    {
+      "label": "benchmarks",
+      "url": "https://github.com/joshuaswarren/neuralsplice/blob/main/docs/BENCHMARKS.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/joshuaswarren/neuralsplice/security/advisories"
+    }
+  ],
+  "checked": "2026-12-29"
+}
