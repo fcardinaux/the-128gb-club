@@ -15,6 +15,7 @@ Created on 13 November 2026. How the model records of this repository are resear
    | More than 12 months | Comments from the last 6 months only (is it still used, has it been replaced?) |
 
 4. **Record the comments in `models/<model>.json`**, one file per model (format: `tools/model.schema.json`): each comment **summarised in our own words** (no quotes), with its sentiment, link, author and date, (a comment without a source link is not recorded: `validate` refuses it, and leads seen only through a mirror or a summary site are not comments), and the overall summary in `appraisals.web`. Comments written in another language are summarised in English, keeping the link to the original. Add new comments to the existing file with the search date; put a one-line verdict in `appraisals.web.verdict`, then run `uv run tools/model_compare.py validate` and `render`.
+   Also fill in `inputs` and `outputs` (text, image, video, audio…): what the released files accept and produce according to the publisher's card or code, not the pipeline tag alone when it is in doubt. `text` as input means free text from the user, not a fixed OCR prompt; `audio` covers a recording or a reference voice.
 5. **Report the evidence honestly**: link each comment used, give its date, and say so when there is little or no feedback. Vendor benchmarks and SEO "best LLM for X" pages are leads, not evidence.
 
 ## Memory target

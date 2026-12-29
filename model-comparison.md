@@ -229,6 +229,8 @@ File: [`models/deepseek-v4-flash-0731.json`](models/deepseek-v4-flash-0731.json)
 
 Sources: huggingface `deepseek-ai/DeepSeek-V4-Flash-0731` [facts] – official weights, 167 GB, too large; huggingface `antirez/deepseek-v4-gguf` – 2-bit, 86.7 GB, plus MTP file 3.8 GB, for DwarfStar; huggingface `antirez/deepseek-v4-gguf` – mixed 2/4-bit, 97.6 GB, for DwarfStar; huggingface `unsloth/DeepSeek-V4-Flash-0731-GGUF` – UD-IQ2_M, 90.9 GB, for llama.cpp.
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT | [huggingface.co/api/models/deepseek-ai/Deep…](https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Flash-0731) | 2026-11-13 |
@@ -263,6 +265,8 @@ Sources: huggingface `deepseek-ai/DeepSeek-V4-Flash-0731` [facts] – official w
 File: [`models/deepseek-v4.1-flash-1017.json`](models/deepseek-v4.1-flash-1017.json).
 
 Sources: huggingface `deepseek-ai/DeepSeek-V4.1-Flash-1017` [facts] – official weights, 510 GB (FP8/FP4/I8), plus .py files; huggingface `antirez/deepseek-v4.1-flash-gguf` – IQ2_XXS-Q2_K, 366 GB (152 GiB weights + 189 GiB Engram tables), for DwarfStar with SSD streaming; huggingface `unsloth/DeepSeek-V4.1-Flash-1017-GGUF` – UD-IQ1_S, 233 GB (122 GB weights + 111 GB Engram file with extension .gguf_file), for llama.cpp; huggingface `ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF` [info] – IQ1_M 121 GB / IQ2_XXS 138 GB, plus 111 GB Engram file; llama.cpp >= b11870; huggingface `deepseek-ai/DeepSeek-V4.1-Flash` [info] – V4.1-Flash of 10.09.2026; 1017 is a minor update of it; huggingface `deepseek-ai/DeepSeek-V4.1-Flash-1214` [facts] – update of 12.12.2026, 510 GB; huggingface `ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF` [info] – Coder: 192 of 384 experts per layer kept, IQ2_XXS, 72.1 GB + 110.6 GB Engram file; huggingface `ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF` [info] – 1214, all experts: IQ1_S 103.8 GB, IQ1_M 121.0 GB, IQ2_XXS 138.8 GB, plus 110.6 GB Engram file.
+
+Input: text, image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -303,6 +307,8 @@ File: [`models/glm-5.3-flash.json`](models/glm-5.3-flash.json).
 
 Sources: huggingface `zai-org/GLM-5.3-Flash` [facts] – official, 328 GB; a 1–2-bit GGUF (e.g. unsloth) would be needed.
 
+Input: text, image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT | [huggingface.co/api/models/zai-org/GLM-5.3-…](https://huggingface.co/api/models/zai-org/GLM-5.3-Flash) | 2026-11-13 |
@@ -334,6 +340,8 @@ Sources: huggingface `zai-org/GLM-5.3-Flash` [facts] – official, 328 GB; a 1�
 File: [`models/gpt-oss-120b.json`](models/gpt-oss-120b.json).
 
 Sources: ollama `gpt-oss:120b`.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -367,6 +375,8 @@ Sources: ollama `gpt-oss:120b`.
 File: [`models/inkling-2-mini.json`](models/inkling-2-mini.json).
 
 Sources: huggingface `thinkingmachines/Inkling-2-Mini`; huggingface `ggml-org/Inkling-2-Mini-GGUF` [info]; huggingface `mlx-community/Inkling-2-Mini-oQ4e-mtp` [info]; huggingface `Ash-Eriga/Inkling-2-Mini-Thinkingless` [info] – third-party variant of 26.12.2026: five layers edited without training to shorten the reasoning; figures from its author only, one seed, final files not tested again.
+
+Input: text, image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -406,6 +416,8 @@ Sources: huggingface `thinkingmachines/Inkling-2-Mini`; huggingface `ggml-org/In
 File: [`models/kimi-k3.json`](models/kimi-k3.json).
 
 Sources: huggingface `moonshotai/Kimi-K3` [facts] – Official weights, safetensors, 1,560.9 GB; huggingface `moonshotai/Kimi-K3.1-Pro` [facts] – Official weights, safetensors, 1,561.3 GB; no plain 'K3.1', only Pro (Highspeed variant API only); huggingface `unsloth/Kimi-K3-GGUF` [info] – GGUF from UD-Q1_0 (466.4 GB) to UD-Q8_K_XL (1,561.2 GB); huggingface `KarLexAI/Kimi-K3.1-Pro-GGUF` [info] – GGUF IQ1_S (592.7 GB) to IQ2_XXS (709.9 GB); huggingface `mlx-community/Kimi-K3-mlx-reap160-2bit` [info] – Pruned experts (REAP), 2-bit MLX, 181.2 GB: still too large.
+
+Input: text, image, video. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -452,6 +464,8 @@ Sources: huggingface `moonshotai/Kimi-K3` [facts] – Official weights, safetens
 File: [`models/mistral-5-nano.json`](models/mistral-5-nano.json).
 
 Sources: huggingface `mistralai/NemoChonk-Nano-95B-A7B-Preview`; huggingface `ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF` [info]; huggingface `unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF` [info]; huggingface `mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp` [info].
+
+Input: text, image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -501,6 +515,8 @@ File: [`models/muse-glimmer-1.5-30b.json`](models/muse-glimmer-1.5-30b.json).
 
 Sources: huggingface `meta-models/Muse-Glimmer-1.5-30B`; huggingface `meta-models/Muse-Glimmer-1.5-30B-GGUF` [info]; huggingface `ggml-org/Muse-Glimmer-1.5-30B-GGUF` [info]; huggingface `mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit` [info]; huggingface `meta-models/Muse-Glimmer-1.5-30B-assistant` [info] – official DFlash-2 drafter (bf16, 5.5 GB, Apache 2.0).
 
+Input: text, image, video. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (A separate usage policy (`USAGE_POLICY.md`) also claims to apply to users: no use under 18, no removal of the safety measures, no unlicensed legal, medical or financial practice, among others.) | [huggingface.co/meta-models/Muse-Glimmer-1.…](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | 2026-12-26 |
@@ -542,6 +558,8 @@ File: [`models/qwen3.6-35b-a3b.json`](models/qwen3.6-35b-a3b.json).
 
 Sources: ollama `qwen3.6:35b-a3b-q8_0`.
 
+Input: text, image, video. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [ollama.com/library/qwen3.6](https://ollama.com/library/qwen3.6) | 2026-11-12 |
@@ -576,6 +594,8 @@ File: [`models/qwen3.8-flash-next.json`](models/qwen3.8-flash-next.json).
 
 Sources: huggingface `Qwen/Qwen3.8-Flash-Next` [facts]; huggingface `ggml-org/Qwen3.8-Flash-Next-GGUF` [facts]; huggingface `mlx-community/Qwen3.8-Flash-Next-4bit` [facts]; huggingface `ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF` [facts]; huggingface `unsloth/Qwen3.8-Flash-Next-GGUF` [facts].
 
+Input: text, image, video. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Qwen Community License 1.0 | [huggingface.co/Qwen/Qwen3.8-Flash-Next/blo…](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE) | 2026-11-15 |
@@ -608,6 +628,8 @@ Sources: huggingface `Qwen/Qwen3.8-Flash-Next` [facts]; huggingface `ggml-org/Qw
 File: [`models/qwen4-35b-a3b.json`](models/qwen4-35b-a3b.json).
 
 Sources: huggingface `Qwen/Qwen4-35B-A3B` [facts]; ollama `qwen4:35b-a3b-q4_K_M`; huggingface `ggml-org/Qwen4-35B-A3B-GGUF`; huggingface `harness-hub/Qwen4-35B-A3B-opencode-adapted` [info] – third-party LoRA adapter for opencode (28 MB, Apache 2.0, 21.12.2026); by its publisher's own tests, same accuracy as the base model within the margin of error, with fewer output tokens (24 to 34% on SWE-bench Pro).
+
+Input: text, image, video. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -643,6 +665,8 @@ File: [`models/laguna-xs-2.1.json`](models/laguna-xs-2.1.json).
 
 Sources: huggingface `poolside/Laguna-XS-2.1` [facts]; huggingface `poolside/Laguna-XS-2.1-GGUF` [facts]; huggingface `poolside/Laguna-XS-2.1-INT4` [facts].
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | OpenMDW 1.1 | [huggingface.co/poolside/Laguna-XS-2.1](https://huggingface.co/poolside/Laguna-XS-2.1) | 2026-11-15 |
@@ -664,6 +688,8 @@ Sources: huggingface `poolside/Laguna-XS-2.1` [facts]; huggingface `poolside/Lag
 File: [`models/laguna-xs.2.json`](models/laguna-xs.2.json).
 
 Sources: huggingface `poolside/Laguna-XS.2`.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -696,6 +722,8 @@ File: [`models/mellum2-base.json`](models/mellum2-base.json).
 
 Sources: huggingface `JetBrains/Mellum2-12B-A2.5B-Base` – 24.3 GB safetensors; GGUF only from third parties.
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -725,6 +753,8 @@ Sources: huggingface `JetBrains/Mellum2-12B-A2.5B-Base` – 24.3 GB safetensors;
 File: [`models/qwen2.5-coder-base.json`](models/qwen2.5-coder-base.json).
 
 Sources: huggingface `ggml-org/Qwen2.5-Coder-7B-Q8_0-GGUF` – Recommended, 8.1 GB; huggingface `ggml-org/Qwen2.5-Coder-1.5B-Q8_0-GGUF` – 1.65 GB; huggingface `ggml-org/Qwen2.5-Coder-0.5B-Q8_0-GGUF` – 0.53 GB, draft model for the 7B; huggingface `Qwen/Qwen2.5-Coder-7B` [facts] – Official base, 15.23 GB safetensors; ollama `qwen2.5-coder:7b-base` – Also 1.5b-base, 0.5b-base.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -761,6 +791,8 @@ File: [`models/qwen3-coder-next.json`](models/qwen3-coder-next.json).
 
 Sources: ollama `qwen3-coder-next`.
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [ollama.com/library/qwen3-coder-next](https://ollama.com/library/qwen3-coder-next) | 2026-11-12 |
@@ -792,6 +824,8 @@ Sources: ollama `qwen3-coder-next`.
 File: [`models/qwen3.8-27b.json`](models/qwen3.8-27b.json).
 
 Sources: ollama `qwen3.8:27b`.
+
+Input: text, image, video. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -827,6 +861,8 @@ File: [`models/sweep-next-edit.json`](models/sweep-next-edit.json).
 
 Sources: huggingface `sweepai/sweep-next-edit-1.5B` – GGUF only, 1.54 GB; leave out run_model.py; huggingface `sweepai/sweep-next-edit-v2-7B` [info] – 15.23 GB + inference.py; no usage reports.
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -856,6 +892,8 @@ Sources: huggingface `sweepai/sweep-next-edit-1.5B` – GGUF only, 1.54 GB; leav
 File: [`models/tinfield-1.json`](models/tinfield-1.json).
 
 Sources: huggingface `badtheorylabs/Tinfield-1` [facts]; huggingface `badtheorylabs/Tinfield-1-Compact-GGUF` [facts]; huggingface `badtheorylabs/Tinfield-1-Mini-GGUF` [facts]; huggingface `badtheorylabs/Tinfield-1-Q4_K_XL-GGUF` [facts]; huggingface `Qwen/Qwen3.8-Flash-Next` [info] – base model.
+
+Input: text, image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -890,6 +928,8 @@ Sources: huggingface `badtheorylabs/Tinfield-1` [facts]; huggingface `badtheoryl
 File: [`models/zeta-2.json`](models/zeta-2.json).
 
 Sources: huggingface `zed-industries/zeta-2.1` – 16.5 GB, fine-tune of Seed-Coder-8B-Base.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -927,6 +967,8 @@ File: [`models/falcon-perception.json`](models/falcon-perception.json).
 
 Sources: huggingface `tiiuae/Falcon-Perception`; github `tiiuae/Falcon-Perception` [info].
 
+Input: text, image. Output: mask.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card tag) (no LICENSE file in the Hugging Face repository) | [huggingface.co/tiiuae/Falcon-Perception](https://huggingface.co/tiiuae/Falcon-Perception) | 2026-11-15 |
@@ -955,6 +997,8 @@ Sources: huggingface `tiiuae/Falcon-Perception`; github `tiiuae/Falcon-Perceptio
 File: [`models/gemma-4.json`](models/gemma-4.json).
 
 Sources: huggingface `google/gemma-4-31B-it` [facts]; huggingface `google/gemma-4-26B-A4B-it` [facts]; huggingface `google/gemma-4-12B-it` [facts]; huggingface `google/gemma-4-E4B-it` [facts]; huggingface `google/gemma-4-31B-it-qat-q4_0-gguf` [facts]; huggingface `google/gemma-4-26B-A4B-it-qat-q4_0-gguf` [facts]; huggingface `google/gemma-4-12B-it-qat-q4_0-gguf` [facts].
+
+Input: text, image, video, audio. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1004,6 +1048,8 @@ File: [`models/map-anything-apache.json`](models/map-anything-apache.json).
 
 Sources: huggingface `facebook/map-anything-apache`; github `facebookresearch/map-anything` [info].
 
+Input: image. Output: 3d.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card tag, GitHub README) (no LICENSE file; the tag was wrong until 04.02.2026 (GitHub #139). The non-Apache variants are CC BY-NC 4.0) | [huggingface.co/facebook/map-anything-apache](https://huggingface.co/facebook/map-anything-apache) | 2026-11-15 |
@@ -1036,6 +1082,8 @@ File: [`models/moge-3.json`](models/moge-3.json).
 
 Sources: huggingface `mlx-community/moge-3-vitl-mlx-fp32`; huggingface `Ruicheng/moge-3-vitl` [facts] – .pt only; github `microsoft/MoGe` [info]; huggingface `OzzyGT/MoGe_2_ViTL` [info] – MoGe-2 ViT-L (without the normal head) as fp16 safetensors, MIT with LICENSE and NOTICE; converted from Ruicheng/moge-2-vitl revision 39c4d5e9; 326.2 M parameters, 652,471,190 bytes, half of the official 1,305,030,700-byte fp32 model.pt (consistent); uploader is a Hugging Face diffusers team member; 42 downloads; checked 15.11.2026; huggingface `microsoft/moge-3-vitl` [facts] – official repository since 11.12.2026, .pt only; Ruicheng/moge-3-vitl no longer holds the weights.
 
+Input: image. Output: 3d.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | CC BY-NC-SA 4.0 (weights, since 11.12.2026; MIT before); code MIT (Non-commercial. The MLX port, converted before the change, still shows MIT; the maintainer declines to say which licence applies to earlier copies and offers no commercial licence (microsoft/MoGe issue 183)) | [huggingface.co/microsoft/moge-3-vitl](https://huggingface.co/microsoft/moge-3-vitl), [github.com/microsoft/MoGe/commit/085eb036a…](https://github.com/microsoft/MoGe/commit/085eb036a49278290eb3d00e8d0d7b53b0fce8dc) | 2026-12-26 |
@@ -1066,6 +1114,8 @@ Sources: huggingface `mlx-community/moge-3-vitl-mlx-fp32`; huggingface `Ruicheng
 File: [`models/qwen3-vl-30b-a3b.json`](models/qwen3-vl-30b-a3b.json).
 
 Sources: ollama `qwen3-vl:30b`.
+
+Input: text, image, video. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1098,6 +1148,8 @@ File: [`models/sensenova-si-1.3.json`](models/sensenova-si-1.3.json).
 
 Sources: huggingface `sensenova/SenseNova-SI-1.3-Qwen3-VL-8B`; github `OpenSenseNova/SenseNova-SI` [info].
 
+Input: text, image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card tag) (no LICENSE file; base Qwen3-VL-8B is Apache 2.0) | [huggingface.co/sensenova/SenseNova-SI-1.3-…](https://huggingface.co/sensenova/SenseNova-SI-1.3-Qwen3-VL-8B) | 2026-11-15 |
@@ -1125,6 +1177,8 @@ Sources: huggingface `sensenova/SenseNova-SI-1.3-Qwen3-VL-8B`; github `OpenSense
 File: [`models/qwen3-embedding.json`](models/qwen3-embedding.json).
 
 Sources: ollama `qwen3-embedding`.
+
+Input: text. Output: vector.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1154,6 +1208,8 @@ File: [`models/qwen3-vl-embedding.json`](models/qwen3-vl-embedding.json).
 
 Sources: huggingface `Qwen/Qwen3-VL-Embedding-2B`; huggingface `Qwen/Qwen3-VL-Embedding-8B`.
 
+Input: text, image, video. Output: vector.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/api/models/Qwen/Qwen3-VL-Em…](https://huggingface.co/api/models/Qwen/Qwen3-VL-Embedding-2B) | 2026-11-13 |
@@ -1174,6 +1230,8 @@ Sources: huggingface `Qwen/Qwen3-VL-Embedding-2B`; huggingface `Qwen/Qwen3-VL-Em
 File: [`models/bge-reranker-v2-m3.json`](models/bge-reranker-v2-m3.json).
 
 Sources: huggingface `BAAI/bge-reranker-v2-m3` – 2.27 GB.
+
+Input: text. Output: score.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1199,6 +1257,8 @@ Sources: huggingface `BAAI/bge-reranker-v2-m3` – 2.27 GB.
 File: [`models/qwen3-reranker.json`](models/qwen3-reranker.json).
 
 Sources: huggingface `Qwen/Qwen3-Reranker-4B` – Recommended, 8.04 GB; huggingface `Qwen/Qwen3-Reranker-0.6B` – 1.19 GB; huggingface `ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF` – Official GGUF with classifier head, 0.64 GB; huggingface `Qwen/Qwen3-Reranker-8B` [info] – 16.38 GB, scores about the same as the 4B; huggingface `Voodisss/Qwen3-Reranker-4B-GGUF-llama_cpp` [info] – Community GGUF that keeps the classifier head (llama.cpp #25447).
+
+Input: text. Output: score.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1237,6 +1297,8 @@ File: [`models/qwen3-vl-reranker.json`](models/qwen3-vl-reranker.json).
 
 Sources: huggingface `Qwen/Qwen3-VL-Reranker-2B` – 4.26 GB; plus scripts/qwen3_vl_reranker.py (Python helper); huggingface `Qwen/Qwen3-VL-Reranker-8B` [info] – 17.53 GB.
 
+Input: text, image, video. Output: score.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -1266,6 +1328,8 @@ Sources: huggingface `Qwen/Qwen3-VL-Reranker-2B` – 4.26 GB; plus scripts/qwen3
 File: [`models/gpt-oss-safeguard.json`](models/gpt-oss-safeguard.json).
 
 Sources: ollama `gpt-oss-safeguard:20b` – 14 GB; 120b: 65 GB; huggingface `openai/gpt-oss-safeguard-20b` [facts] – 13.76 GB MXFP4.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1297,6 +1361,8 @@ File: [`models/granite-guardian-4.1.json`](models/granite-guardian-4.1.json).
 
 Sources: ollama `granite4.1-guardian:8b` – Q8_0 8.9 GB, q4_K_M 5.1 GB; huggingface `ibm-granite/granite-guardian-4.1-8b` [facts] – 16.76 GB safetensors.
 
+Input: text. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -1321,6 +1387,8 @@ Sources: ollama `granite4.1-guardian:8b` – Q8_0 8.9 GB, q4_K_M 5.1 GB; hugging
 File: [`models/horizon-prompt-injection-guard.json`](models/horizon-prompt-injection-guard.json).
 
 Sources: huggingface `Horizon-Labs/prompt-injection-guard-base` – Recommended, 1.23 GB; leave out code/*.py and ONNX; huggingface `Horizon-Labs/prompt-injection-guard-large` – 2.27 GB (bge-m3); huggingface `Horizon-Labs/prompt-injection-guard-small` [info] – 0.56 GB; huggingface `Horizon-Labs/prompt-injection-guard-base` [info] – tag v2.3.1 (09.12.2026): same weights as v2.3, retrained against false alarms on terse tool output; includes the escape-sequence security fix; huggingface `Horizon-Labs/prompt-injection-guard-large` [info] – tag v2.1.3 (09.12.2026): same weights as v2.1, new tokenizer.json with the escape-sequence security fix.
+
+Input: text. Output: score.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1351,6 +1419,8 @@ Sources: huggingface `Horizon-Labs/prompt-injection-guard-base` – Recommended,
 File: [`models/qwen3guard-gen.json`](models/qwen3guard-gen.json).
 
 Sources: huggingface `Qwen/Qwen3Guard-Gen-8B` – Recommended, 16.38 GB; huggingface `Qwen/Qwen3Guard-Gen-4B` – 8.82 GB; huggingface `Qwen/Qwen3Guard-Gen-0.6B` – 1.50 GB; huggingface `Qwen/Qwen3Guard-Stream-4B` [info] – Streaming variant: needs custom Python code.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1383,6 +1453,8 @@ File: [`models/chandra-ocr-2.json`](models/chandra-ocr-2.json).
 
 Sources: huggingface `datalab-to/chandra-ocr-2` [facts].
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | OpenRAIL | [huggingface.co/datalab-to/chandra-ocr-2](https://huggingface.co/datalab-to/chandra-ocr-2) | 2026-11-15 |
@@ -1405,6 +1477,8 @@ File: [`models/deepseek-ocr-2.json`](models/deepseek-ocr-2.json).
 
 Sources: huggingface `deepseek-ai/DeepSeek-OCR-2`.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (LICENSE.txt) | [huggingface.co/deepseek-ai/DeepSeek-OCR-2](https://huggingface.co/deepseek-ai/DeepSeek-OCR-2) | 2026-11-15 |
@@ -1426,6 +1500,8 @@ Sources: huggingface `deepseek-ai/DeepSeek-OCR-2`.
 File: [`models/dots-ocr.json`](models/dots-ocr.json).
 
 Sources: huggingface `dots-studio/dots.ocr`; huggingface `dots-studio/dots.mocr`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1450,6 +1526,8 @@ Sources: huggingface `dots-studio/dots.ocr`; huggingface `dots-studio/dots.mocr`
 File: [`models/glm-ocr.json`](models/glm-ocr.json).
 
 Sources: ollama `glm-ocr`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1484,6 +1562,8 @@ File: [`models/granite-docling.json`](models/granite-docling.json).
 
 Sources: huggingface `ibm-granite/granite-docling-258M`.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card; no LICENSE file) | [huggingface.co/ibm-granite/granite-docling…](https://huggingface.co/ibm-granite/granite-docling-258M) | 2026-11-15 |
@@ -1504,6 +1584,8 @@ Sources: huggingface `ibm-granite/granite-docling-258M`.
 File: [`models/infinity-parser2-flash.json`](models/infinity-parser2-flash.json).
 
 Sources: huggingface `infly/Infinity-Parser2-Flash`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1533,6 +1615,8 @@ File: [`models/mineru-4-pipeline.json`](models/mineru-4-pipeline.json).
 
 Sources: huggingface `opendatalab/MinerU-4_models_torch`.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card) | [huggingface.co/opendatalab/MinerU-4_models…](https://huggingface.co/opendatalab/MinerU-4_models_torch) | 2026-11-15 |
@@ -1548,6 +1632,8 @@ Sources: huggingface `opendatalab/MinerU-4_models_torch`.
 File: [`models/mineru2.5-pro.json`](models/mineru2.5-pro.json).
 
 Sources: huggingface `opendatalab/MinerU2.5-Pro-2605-1.2B`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1578,6 +1664,8 @@ File: [`models/olmocr-2.json`](models/olmocr-2.json).
 
 Sources: huggingface `allenai/olmOCR-2-7B-1025`; huggingface `mlx-community/olmOCR-2-7B-1025-mlx-8bit`.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card; no LICENSE file in the weights repository) (The licence is stated twice in the card (metadata and a 'License and use' section) and the olmOCR code on GitHub has an Apache 2.0 LICENSE file; base model Qwen2.5-VL-7B-Instruct is Apache 2.0. The card adds: "intended for research and educational use in accordance with Ai2's Responsible Use Guidelines" (https://allenai.org/responsible-use). Apache 2.0 itself sets no such limit; the sentence states the publisher's intent.) | [huggingface.co/allenai/olmOCR-2-7B-1025](https://huggingface.co/allenai/olmOCR-2-7B-1025), [github.com/allenai/olmocr/blob/main/LICENSE](https://github.com/allenai/olmocr/blob/main/LICENSE) | 2026-11-15 |
@@ -1601,6 +1689,8 @@ Sources: huggingface `allenai/olmOCR-2-7B-1025`; huggingface `mlx-community/olmO
 File: [`models/paddleocr-vl.json`](models/paddleocr-vl.json).
 
 Sources: huggingface `PaddlePaddle/PaddleOCR-VL`; huggingface `PaddlePaddle/PaddleOCR-VL-1.6`; huggingface `PaddlePaddle/PaddleOCR-VL-1.8` [info] – version 1.8, released 03.12.2026, Apache 2.0, 1.92 GB safetensors; same architecture as 1.6 with new weights, used with PP-DocLayoutV4; French, German and Italian not named; no first-hand report found.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1636,6 +1726,8 @@ File: [`models/pp-doclayoutv3.json`](models/pp-doclayoutv3.json).
 
 Sources: huggingface `PaddlePaddle/PP-DocLayoutV3_safetensors`; huggingface `PaddlePaddle/PP-DocLayoutV4_safetensors` [info] – successor used by PaddleOCR-VL 1.8 and MinerU 4.5; Apache 2.0, 0.14 GB; handles skewed and deformed pages.
 
+Input: image. Output: mask.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/PaddlePaddle/PP-DocLayoutV3…](https://huggingface.co/PaddlePaddle/PP-DocLayoutV3_safetensors) | 2026-11-15 |
@@ -1663,6 +1755,8 @@ Sources: huggingface `PaddlePaddle/PP-DocLayoutV3_safetensors`; huggingface `Pad
 File: [`models/qianfan-ocr.json`](models/qianfan-ocr.json).
 
 Sources: huggingface `baidu/Qianfan-OCR`; huggingface `ggml-org/Qianfan-OCR-GGUF`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1696,6 +1790,8 @@ Sources: huggingface `baidu/Qianfan-OCR`; huggingface `ggml-org/Qianfan-OCR-GGUF
 File: [`models/unlimited-ocr-2.json`](models/unlimited-ocr-2.json).
 
 Sources: huggingface `baidu/Unlimited-OCR-2`.
+
+Input: image. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1732,6 +1828,8 @@ File: [`models/qwen3-asr-1.7b.json`](models/qwen3-asr-1.7b.json).
 
 Sources: huggingface `Qwen/Qwen3-ASR-1.7B`.
 
+Input: audio. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/Qwen/Qwen3-ASR-1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | 2026-11-12 |
@@ -1764,6 +1862,8 @@ File: [`models/qwen3-forcedaligner-0.6b.json`](models/qwen3-forcedaligner-0.6b.j
 
 Sources: huggingface `Qwen/Qwen3-ForcedAligner-0.6B`.
 
+Input: text, audio. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B](https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B) | 2026-11-12 |
@@ -1792,6 +1892,8 @@ Sources: huggingface `Qwen/Qwen3-ForcedAligner-0.6B`.
 File: [`models/vibevoice-asr.json`](models/vibevoice-asr.json).
 
 Sources: huggingface `microsoft/VibeVoice-ASR`.
+
+Input: audio. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1824,6 +1926,8 @@ Sources: huggingface `microsoft/VibeVoice-ASR`.
 File: [`models/voxtral-mini-4b-realtime.json`](models/voxtral-mini-4b-realtime.json).
 
 Sources: huggingface `mistralai/Voxtral-Mini-4B-Realtime-2602`.
+
+Input: audio. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1858,6 +1962,8 @@ File: [`models/whisper-large-v3-turbo.json`](models/whisper-large-v3-turbo.json)
 
 Sources: huggingface `openai/whisper-large-v3-turbo`.
 
+Input: audio. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT | [huggingface.co/openai/whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) | 2026-11-12 |
@@ -1888,6 +1994,8 @@ File: [`models/audio8-tts.json`](models/audio8-tts.json).
 
 Sources: huggingface `Edge0/Audio8-TTS-Realistic-Air`.
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (LICENSE and NOTICE files) | [huggingface.co/Edge0/Audio8-TTS-Realistic-Air](https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air) | 2026-11-15 |
@@ -1905,6 +2013,8 @@ Sources: huggingface `Edge0/Audio8-TTS-Realistic-Air`.
 File: [`models/chatterbox-multilingual.json`](models/chatterbox-multilingual.json).
 
 Sources: huggingface `ResembleAI/chatterbox`.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -1936,6 +2046,8 @@ File: [`models/confucius4-tts.json`](models/confucius4-tts.json).
 
 Sources: huggingface `netease-youdao/Confucius4-TTS`.
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card) | [huggingface.co/netease-youdao/Confucius4-TTS](https://huggingface.co/netease-youdao/Confucius4-TTS) | 2026-11-15 |
@@ -1954,6 +2066,8 @@ File: [`models/dia2.json`](models/dia2.json).
 
 Sources: huggingface `nari-labs/Dia2-2B`.
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/nari-labs/Dia2-2B](https://huggingface.co/nari-labs/Dia2-2B) | 2026-11-15 |
@@ -1971,6 +2085,8 @@ File: [`models/f5-tts.json`](models/f5-tts.json).
 
 Sources: huggingface `SWivid/F5-TTS` [facts]; huggingface `SWivid/E2-TTS` [facts].
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | weights CC BY-NC 4.0 (F5-TTS and E2-TTS) | [huggingface.co/SWivid/F5-TTS](https://huggingface.co/SWivid/F5-TTS) | 2026-11-15 |
@@ -1986,6 +2102,8 @@ Sources: huggingface `SWivid/F5-TTS` [facts]; huggingface `SWivid/E2-TTS` [facts
 File: [`models/fish-audio-s2-pro.json`](models/fish-audio-s2-pro.json).
 
 Sources: huggingface `fishaudio/s2-pro` [facts].
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2009,6 +2127,8 @@ File: [`models/higgs-audio.json`](models/higgs-audio.json).
 
 Sources: huggingface `bosonai/higgs-tts-2-3b-base` [facts]; huggingface `bosonai/higgs-tts-3-4b` [facts].
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Boson Higgs Audio 2 Community License, based on the Llama 3 licence (v2); Boson Higgs TTS 3 research and non-commercial licence (TTS 3) | [huggingface.co/bosonai/higgs-tts-2-3b-base…](https://huggingface.co/bosonai/higgs-tts-2-3b-base/blob/main/LICENSE) | 2026-11-15 |
@@ -2025,6 +2145,8 @@ File: [`models/indextts2.json`](models/indextts2.json).
 
 Sources: huggingface `IndexTeam/IndexTTS-2` [facts]; huggingface `IndexTeam/IndexTTS-2.5` [facts].
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | bilibili Model Use License Agreement (LICENSE.txt; licence "other" on IndexTTS-2.5) | [huggingface.co/IndexTeam/IndexTTS-2/blob/m…](https://huggingface.co/IndexTeam/IndexTTS-2/blob/main/LICENSE.txt) | 2026-11-15 |
@@ -2040,6 +2162,8 @@ Sources: huggingface `IndexTeam/IndexTTS-2` [facts]; huggingface `IndexTeam/Inde
 File: [`models/kokoro-82m.json`](models/kokoro-82m.json).
 
 Sources: huggingface `hexgrad/Kokoro-82M`.
+
+Input: text. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2058,6 +2182,8 @@ Sources: huggingface `hexgrad/Kokoro-82M`.
 File: [`models/kugelaudio-0-open.json`](models/kugelaudio-0-open.json).
 
 Sources: huggingface `kugelaudio/kugelaudio-0-open`.
+
+Input: text. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2085,6 +2211,8 @@ File: [`models/kyutai-tts.json`](models/kyutai-tts.json).
 
 Sources: huggingface `kyutai/tts-1.6b-en_fr` [facts]; huggingface `kyutai/pocket-tts` [facts].
 
+Input: text. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | CC BY 4.0; pocket-tts also gated | [huggingface.co/kyutai/tts-1.6b-en_fr](https://huggingface.co/kyutai/tts-1.6b-en_fr) | 2026-11-15 |
@@ -2101,6 +2229,8 @@ Sources: huggingface `kyutai/tts-1.6b-en_fr` [facts]; huggingface `kyutai/pocket
 File: [`models/ming-3.0-tts.json`](models/ming-3.0-tts.json).
 
 Sources: huggingface `inclusionAI/Ming-3.0-tts-0.5B`.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2119,6 +2249,8 @@ Sources: huggingface `inclusionAI/Ming-3.0-tts-0.5B`.
 File: [`models/moss-tts-v1.5.json`](models/moss-tts-v1.5.json).
 
 Sources: huggingface `OpenMOSS-Team/MOSS-TTS-v1.5`.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2149,6 +2281,8 @@ File: [`models/omnivoice.json`](models/omnivoice.json).
 
 Sources: huggingface `k2-fsa/OmniVoice` [facts].
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | no licence tag on the card; README says CC BY-NC for the pretrained model (Apache 2.0 for the code); audio_tokenizer/LICENSE is the Boson Higgs Audio 2 Community License | [huggingface.co/k2-fsa/OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) | 2026-11-15 |
@@ -2165,6 +2299,8 @@ File: [`models/orpheus-tts.json`](models/orpheus-tts.json).
 
 Sources: huggingface `canopylabs/orpheus-3b-0.1-ft` [facts]; huggingface `canopylabs/3b-fr-ft-research_release` [facts]; huggingface `canopylabs/3b-de-ft-research_release` [facts].
 
+Input: text. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | tagged Apache 2.0, but fine-tuned from Llama 3.2 3B Instruct (Llama 3.2 licence); gated | [huggingface.co/canopylabs/orpheus-3b-0.1-ft](https://huggingface.co/canopylabs/orpheus-3b-0.1-ft) | 2026-11-15 |
@@ -2180,6 +2316,8 @@ Sources: huggingface `canopylabs/orpheus-3b-0.1-ft` [facts]; huggingface `canopy
 File: [`models/qwen3-tts.json`](models/qwen3-tts.json).
 
 Sources: huggingface `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice`; huggingface `Qwen/Qwen3-TTS-12Hz-1.7B-Base`; huggingface `Qwen/Qwen3-TTS-Tokenizer-12Hz`; huggingface `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign`.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2214,6 +2352,8 @@ File: [`models/spark-tts.json`](models/spark-tts.json).
 
 Sources: huggingface `SparkAudio/Spark-TTS-0.5B` [facts].
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | CC BY-NC-SA 4.0 | [huggingface.co/SparkAudio/Spark-TTS-0.5B](https://huggingface.co/SparkAudio/Spark-TTS-0.5B) | 2026-11-15 |
@@ -2229,6 +2369,8 @@ Sources: huggingface `SparkAudio/Spark-TTS-0.5B` [facts].
 File: [`models/voxcpm2.json`](models/voxcpm2.json).
 
 Sources: huggingface `openbmb/VoxCPM2`; huggingface `mlx-community/VoxCPM2-bf16`.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2265,6 +2407,8 @@ File: [`models/zonos3-mini.json`](models/zonos3-mini.json).
 
 Sources: huggingface `Zyphra/ZONOS3-Mini`; huggingface `mlx-community/ZONOS3-Mini`; huggingface `Zyphra/ZONOS3-Mini-transformers` [info] – official safetensors for Transformers (PyTorch), 27 voices included, since 16.11.2026.
 
+Input: text, audio. Output: audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card; no LICENSE file) (preset voices: licence not stated, a non-commercial one expected by the publisher (discussion 5)) | [huggingface.co/Zyphra/ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini) | 2026-12-26 |
@@ -2296,6 +2440,8 @@ File: [`models/apertus-v1.5.json`](models/apertus-v1.5.json).
 
 Sources: huggingface `swiss-ai/Apertus-v1.5-8B` [facts]; huggingface `swiss-ai/Apertus-v1.5-70B` [facts].
 
+Input: text, image, audio. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/swiss-ai/Apertus-v1.5-8B](https://huggingface.co/swiss-ai/Apertus-v1.5-8B) | 2026-11-15 |
@@ -2313,6 +2459,8 @@ Sources: huggingface `swiss-ai/Apertus-v1.5-8B` [facts]; huggingface `swiss-ai/A
 File: [`models/eurollm-22b-instruct-2512.json`](models/eurollm-22b-instruct-2512.json).
 
 Sources: huggingface `utter-project/EuroLLM-22B-Instruct-2512`.
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2338,6 +2486,8 @@ Sources: huggingface `utter-project/EuroLLM-22B-Instruct-2512`.
 File: [`models/hy-mt2-30b-a3b.json`](models/hy-mt2-30b-a3b.json).
 
 Sources: huggingface `tencent/Hy-MT2-30B-A3B`; huggingface `tencent/Hy-MT2-30B-A3B-GGUF` [info].
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2368,6 +2518,8 @@ Sources: huggingface `tencent/Hy-MT2-30B-A3B`; huggingface `tencent/Hy-MT2-30B-A
 File: [`models/hy-mt2-7b.json`](models/hy-mt2-7b.json).
 
 Sources: huggingface `tencent/Hy-MT2-7B`; huggingface `tencent/Hy-MT2-7B-GGUF` [info].
+
+Input: text. Output: text.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2402,6 +2554,8 @@ File: [`models/index-translate-omni.json`](models/index-translate-omni.json).
 
 Sources: huggingface `IndexTeam/Index-Translate-omni-9B`.
 
+Input: text, image, audio. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | none declared (no licence tag, no LICENSE file, no licence line in the README) | [huggingface.co/IndexTeam/Index-Translate-o…](https://huggingface.co/IndexTeam/Index-Translate-omni-9B) | 2026-11-15 |
@@ -2421,6 +2575,8 @@ Sources: huggingface `IndexTeam/Index-Translate-omni-9B`.
 File: [`models/big-lama.json`](models/big-lama.json).
 
 Sources: huggingface `michaelgold/big-lama` – 0.20 GB, converted from Sanster's TorchScript .pt, generator weights only; github `advimman/lama` [facts] – Upstream, Apache 2.0, .ckpt/.pt.
+
+Input: image. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2447,6 +2603,8 @@ Sources: huggingface `michaelgold/big-lama` – 0.20 GB, converted from Sanster'
 File: [`models/birefnet.json`](models/birefnet.json).
 
 Sources: huggingface `Comfy-Org/BiRefNet` – birefnet.safetensors 0.44 GB + lucida.safetensors 0.89 GB, no .py; huggingface `ZhengPeng7/BiRefNet` [facts] – Official repo, needs .py (trust_remote_code).
+
+Input: image. Output: mask.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2482,6 +2640,8 @@ File: [`models/boogu-image-0.1.json`](models/boogu-image-0.1.json).
 
 Sources: huggingface `Boogu/Boogu-Image-0.1-Edit` – Edit variant; huggingface `Boogu/Boogu-Image-0.1-Edit-Turbo` – faster variant; huggingface `Boogu/Boogu-Image-0.1-Turbo` [info]; huggingface `Boogu/Boogu-Image-0.1-Base` [info].
 
+Input: text, image. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/api/models/Boogu/Boogu-Imag…](https://huggingface.co/api/models/Boogu/Boogu-Image-0.1-Edit) | 2026-11-13 |
@@ -2513,6 +2673,8 @@ File: [`models/evoquality.json`](models/evoquality.json).
 
 Sources: huggingface `ByteDance/EvoQuality` – 16.6 GB safetensors.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -2532,6 +2694,8 @@ Sources: huggingface `ByteDance/EvoQuality` – 16.6 GB safetensors.
 File: [`models/flux.2-klein-4b.json`](models/flux.2-klein-4b.json).
 
 Sources: huggingface `black-forest-labs/FLUX.2-klein-4B`.
+
+Input: text, image. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2565,6 +2729,8 @@ File: [`models/ideogram-4.json`](models/ideogram-4.json).
 
 Sources: huggingface `ideogram-ai/ideogram-4-fp8` [facts]; huggingface `ideogram-ai/ideogram-4-nf4` [facts].
 
+Input: text. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Ideogram 4 non-commercial licence | [huggingface.co/ideogram-ai/ideogram-4-fp8/…](https://huggingface.co/ideogram-ai/ideogram-4-fp8/blob/main/LICENSE.md) | 2026-11-15 |
@@ -2586,6 +2752,8 @@ Sources: huggingface `ideogram-ai/ideogram-4-fp8` [facts]; huggingface `ideogram
 File: [`models/krea-2.json`](models/krea-2.json).
 
 Sources: huggingface `krea/Krea-2-Turbo` [facts]; huggingface `krea/Krea-2-Raw` [facts].
+
+Input: text. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2609,6 +2777,8 @@ File: [`models/nafnet-mlx.json`](models/nafnet-mlx.json).
 
 Sources: huggingface `mlx-community/NAFNet-SIDD-width64` – Denoise, 0.46 GB; huggingface `mlx-community/NAFNet-GoPro-width64` – Deblur, 0.27 GB.
 
+Input: image. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT | Hugging Face API | 2026-11-13 |
@@ -2631,6 +2801,8 @@ File: [`models/pmrf.json`](models/pmrf.json).
 
 Sources: huggingface `ohayonguy/PMRF_blind_face_image_restoration` – 0.92 GB safetensors, no .py.
 
+Input: image. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT | Hugging Face API | 2026-11-13 |
@@ -2652,6 +2824,8 @@ File: [`models/q-insight.json`](models/q-insight.json).
 
 Sources: huggingface `ByteDance/Q-Insight` – 16.6 GB; repo 86 GB with .pt/.pkl/.bin.
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -2671,6 +2845,8 @@ Sources: huggingface `ByteDance/Q-Insight` – 16.6 GB; repo 86 GB with .pt/.pkl
 File: [`models/qie-bw2truecolor.json`](models/qie-bw2truecolor.json).
 
 Sources: huggingface `prithivMLmods/QIE-2511-BW2TrueColor` – Repo 1.18 GB with training checkpoints in ckpts/.
+
+Input: text, image. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2699,6 +2875,8 @@ Sources: huggingface `prithivMLmods/QIE-2511-BW2TrueColor` – Repo 1.18 GB with
 File: [`models/qwen-image-2512.json`](models/qwen-image-2512.json).
 
 Sources: huggingface `Qwen/Qwen-Image-2512`.
+
+Input: text. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2732,6 +2910,8 @@ File: [`models/qwen-image-edit-2511.json`](models/qwen-image-edit-2511.json).
 
 Sources: huggingface `Qwen/Qwen-Image-Edit-2511`.
 
+Input: text, image. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/Qwen/Qwen-Image-Edit-2511](https://huggingface.co/Qwen/Qwen-Image-Edit-2511) | 2026-11-12 |
@@ -2762,6 +2942,8 @@ Sources: huggingface `Qwen/Qwen-Image-Edit-2511`.
 File: [`models/qie-object-remover.json`](models/qie-object-remover.json).
 
 Sources: huggingface `prithivMLmods/Qwen-Image-Edit-2511-Object-Remover` – 0.24 GB.
+
+Input: text, image. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2795,6 +2977,8 @@ File: [`models/restoreformer-mlx.json`](models/restoreformer-mlx.json).
 
 Sources: huggingface `mlx-community/RestoreFormerPlusPlus-fp32` – 0.29 GB.
 
+Input: image. Output: image.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -2816,6 +3000,8 @@ Sources: huggingface `mlx-community/RestoreFormerPlusPlus-fp32` – 0.29 GB.
 File: [`models/sam2.1.json`](models/sam2.1.json).
 
 Sources: huggingface `facebook/sam2.1-hiera-large` – 0.90 GB safetensors; leave out the .pt; huggingface `Kijai/sam2-safetensors` [info] – For kijai's ComfyUI node, 3.9 GB for all variants.
+
+Input: image, video. Output: mask.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2850,6 +3036,8 @@ Sources: huggingface `facebook/sam2.1-hiera-large` – 0.90 GB safetensors; leav
 File: [`models/seedvr2.json`](models/seedvr2.json).
 
 Sources: huggingface `numz/SeedVR2_comfyUI` – Repo 60.1 GB; the 3B fp16 (6.78), 7B fp16 (16.48) and VAE (0.5) files make ≈ 23.8 GB; the repo mflux uses; huggingface `ByteDance-Seed/SeedVR2-7B` [facts] – Official, .pth only; huggingface `Comfy-Org/SeedVR2` [info] – For ComfyUI's native node, 113 GB in all.
+
+Input: image, video. Output: image, video.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2886,6 +3074,8 @@ File: [`models/visualquality-r1.json`](models/visualquality-r1.json).
 
 Sources: huggingface `TianheWu/VisualQuality-R1-7B` – 16.6 GB safetensors (+ training_args.bin, a pickle file).
 
+Input: image. Output: text.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | MIT (GitHub says Apache 2.0; both allowed) | Hugging Face API | 2026-11-13 |
@@ -2910,6 +3100,8 @@ Sources: huggingface `TianheWu/VisualQuality-R1-7B` – 16.6 GB safetensors (+ t
 File: [`models/z-image-turbo.json`](models/z-image-turbo.json).
 
 Sources: huggingface `Tongyi-MAI/Z-Image-Turbo`.
+
+Input: text. Output: image.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2943,6 +3135,8 @@ File: [`models/ltx-2.3.json`](models/ltx-2.3.json).
 
 Sources: huggingface `Lightricks/LTX-2.3` [facts]; huggingface `Lightricks/LTX-2.3-fp8` [facts].
 
+Input: text, image, video, audio. Output: video, audio.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | LTX-2 Community License Agreement | [huggingface.co/Lightricks/LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3) | 2026-11-15 |
@@ -2964,6 +3158,8 @@ Sources: huggingface `Lightricks/LTX-2.3` [facts]; huggingface `Lightricks/LTX-2
 File: [`models/wan2.2-i2v-a14b.json`](models/wan2.2-i2v-a14b.json).
 
 Sources: huggingface `Wan-AI/Wan2.2-I2V-A14B-Diffusers`.
+
+Input: text, image. Output: video.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -2992,6 +3188,8 @@ File: [`models/wan2.2-t2v-a14b.json`](models/wan2.2-t2v-a14b.json).
 
 Sources: huggingface `Wan-AI/Wan2.2-T2V-A14B-Diffusers`.
 
+Input: text. Output: video.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | [huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diff…](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers) | 2026-11-12 |
@@ -3019,6 +3217,8 @@ Sources: huggingface `Wan-AI/Wan2.2-T2V-A14B-Diffusers`.
 File: [`models/wan2.2-ti2v-5b.json`](models/wan2.2-ti2v-5b.json).
 
 Sources: huggingface `Wan-AI/Wan2.2-TI2V-5B-Diffusers`.
+
+Input: text, image. Output: video.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -3049,6 +3249,8 @@ Sources: huggingface `Wan-AI/Wan2.2-TI2V-5B-Diffusers`.
 File: [`models/ace-step-1.5.json`](models/ace-step-1.5.json).
 
 Sources: huggingface `Comfy-Org/ACE-Step-1.5` – safetensors files; repo 63 GB in all; huggingface `ACE-Step/Ace-Step1.5` [facts] – Official, MIT; also needs silence_latent.pt and Python code.
+
+Input: text, audio. Output: audio.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -3083,6 +3285,8 @@ File: [`models/anticipatory-music-transformer.json`](models/anticipatory-music-t
 
 Sources: huggingface `stanford-crfm/music-large-800k`; github `jthickstun/anticipation` [facts] – anticipation package, Apache 2.0.
 
+Input: midi. Output: midi.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -3108,6 +3312,8 @@ File: [`models/aria.json`](models/aria.json).
 
 Sources: huggingface `loubb/aria-medium-base` – author's account (EleutherAI Aria); github `EleutherAI/aria` [facts] – aria package, Apache 2.0, native MLX.
 
+Input: midi. Output: midi.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 | Hugging Face API | 2026-11-13 |
@@ -3132,6 +3338,8 @@ Sources: huggingface `loubb/aria-medium-base` – author's account (EleutherAI A
 File: [`models/maia.json`](models/maia.json).
 
 Sources: huggingface `shermansiu/maia2-rapid` – Third-party safetensors conversion, 93 MB; source checkpoint hash equals the official one in CSSLab/maia2 model.py; original/model.pt is a pickle file; huggingface `shermansiu/maia2-blitz` – Same, blitz version, 93 MB; github `CSSLab/maia2` [facts] – Official code and model, MIT; .pt on Google Drive; huggingface `UofTCSSLab/Maia3-79M` [info] – Maia-3, AGPLv3 (card text), .pt only, 316 MB; also Maia3-23M (51a0145a8178, 92 MB) and Maia3-5M (b6559de2398d, 21 MB). Exception needed; github `CSSLab/maia3` [info] – AGPL-3.0 code, UCI executables maia3-5m/23m/79m.
+
+Input: other. Output: other.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -3175,6 +3383,8 @@ File: [`models/chronos-2.json`](models/chronos-2.json).
 
 Sources: huggingface `amazon/chronos-2`.
 
+Input: series. Output: series.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 (card tag and GitHub repository; no LICENSE file in the weights repository) | [huggingface.co/amazon/chronos-2](https://huggingface.co/amazon/chronos-2), [github.com/amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | 2026-11-15 |
@@ -3205,6 +3415,8 @@ File: [`models/granite-patchtst-fm-r2.json`](models/granite-patchtst-fm-r2.json)
 
 Sources: huggingface `ibm-granite/granite-timeseries-patchtst-fm-r2`.
 
+Input: series. Output: series.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | Apache 2.0 or OpenMDW-1.0, at the user's choice (LICENSE file) | [huggingface.co/ibm-granite/granite-timeser…](https://huggingface.co/ibm-granite/granite-timeseries-patchtst-fm-r2) | 2026-11-15 |
@@ -3221,6 +3433,8 @@ File: [`models/moirai.json`](models/moirai.json).
 
 Sources: huggingface `Salesforce/moirai-2.0-R-small`.
 
+Input: series. Output: series.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | CC BY-NC 4.0 | [huggingface.co/Salesforce/moirai-2.0-R-small](https://huggingface.co/Salesforce/moirai-2.0-R-small) | 2026-11-15 |
@@ -3236,6 +3450,8 @@ Sources: huggingface `Salesforce/moirai-2.0-R-small`.
 File: [`models/t0-gamma.json`](models/t0-gamma.json).
 
 Sources: huggingface `theforecastingcompany/t0-gamma`.
+
+Input: series. Output: series.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -3270,6 +3486,8 @@ File: [`models/timesfm.json`](models/timesfm.json).
 
 Sources: huggingface `google/timesfm-2.5-200m-pytorch`; huggingface `google/timesfm-3.0-pytorch`.
 
+Input: series. Output: series.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | 2.5: Apache 2.0 (card; no LICENSE file); 3.0: TimesFM Non-Commercial v1.0 (LICENSE file) | [huggingface.co/google/timesfm-2.5-200m-pyt…](https://huggingface.co/google/timesfm-2.5-200m-pytorch) | 2026-11-15 |
@@ -3290,6 +3508,8 @@ File: [`models/timestral.json`](models/timestral.json).
 
 Sources: huggingface `mistralai/Timestral-209M`.
 
+Input: series. Output: series.
+
 | Fact | Value | Source | Checked |
 |---|---|---|---|
 | licence | "Modified MIT" (LICENSE file): no rights for a user whose organisation has revenue above $20M per month; GitHub code Apache 2.0 | [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | 2026-11-15 |
@@ -3309,6 +3529,8 @@ Sources: huggingface `mistralai/Timestral-209M`.
 File: [`models/tirex-2.json`](models/tirex-2.json).
 
 Sources: huggingface `NX-AI/TiRex-2`.
+
+Input: series. Output: series.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|
@@ -3338,6 +3560,8 @@ Sources: huggingface `NX-AI/TiRex-2`.
 File: [`models/toto-2.json`](models/toto-2.json).
 
 Sources: huggingface `Datadog/Toto-2.0-313m`.
+
+Input: series. Output: series.
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|

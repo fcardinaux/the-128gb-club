@@ -20,11 +20,12 @@ The translation columns are left empty when the English term is used as is in th
 | Distillation | Training a small model to imitate a big one. | distillation | Destillation | distillazione |
 | Fine-tune | A model trained further from another one, for a task or a language. | affinage, modèle affiné | Feinabstimmung, feinabgestimmtes Modell | fine-tuning, modello affinato |
 | Hallucination | A confident but false answer. | hallucination | Halluzination | allucinazione |
+| Image-text-to-text | Hugging Face label for a model that takes images and text and answers in text (questions on a photo, a chart, a screenshot). Reading text in an image (OCR) is only one of its uses. | image et texte vers texte | Bild und Text zu Text | da immagine e testo a testo |
 | Inference | Running a model to get an answer (as opposed to training it). | inférence | Inferenz | inferenza |
 | Instruct model | A model tuned to follow instructions and chat. | modèle instruct | Instruct-Modell | modello instruct |
 | KV cache | Memory used to keep the context during generation; grows with the context length. | cache KV | KV-Cache | cache KV |
 | LLM (large language model) | A model that reads and writes text. | grand modèle de langage | großes Sprachmodell | modello linguistico di grandi dimensioni |
-| LoRA | A small add-on file that adapts a base model (often used for image models). | | | |
+| LoRA | A small add-on file that adapts a base model (often used for image models); also called an adapter. | adaptateur LoRA | LoRA-Adapter | adattatore LoRA |
 | MCP (Model Context Protocol) | Standard format to connect tools and data sources to agents. | | | |
 | Model | A trained neural network: its architecture plus its weights. | modèle | Modell | modello |
 | MoE (mixture of experts) | Only a few "experts" are active per token, e.g. 35B-A3B = 35B total, 3B active. Fast for its size, but all of it must fit in memory. | mélange d'experts | Mixture of Experts | miscela di esperti |

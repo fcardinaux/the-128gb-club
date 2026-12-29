@@ -461,6 +461,8 @@ def details(r: dict, models_rel: str = "models", private: bool = False) -> list[
         srcs.append(t)
     if srcs:
         lines += ["", "Sources: " + "; ".join(srcs) + "."]
+    if r.get("inputs"):
+        lines += ["", f"Input: {', '.join(r['inputs'])}. Output: {', '.join(r['outputs'])}."]
     if r["facts"]:
         lines += ["", "| Fact | Value | Source | Checked |", "|---|---|---|---|"]
         for k, f in r["facts"].items():
