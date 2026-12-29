@@ -6,7 +6,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 
 ## General language models
 
-10 models.
+11 models.
 
 | Model | Usage | Licence | Formats | Size (GB) | Fits 128 GB | Released | Web verdict | Feedback | Positive | Negative |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Facts are verifiable: each one has its source and the date it was checked, in th
 | [DeepSeek V4.1-Flash (1017, 1214)](#deepseek-v41-flash-1017-1214) | General and code, very large MoE; on 128 GB, pruned Coder build or 1-bit, with the Engram tables on the SSD | MIT | safetensors, GGUF, MLX | official safetensors (1017 and 1214): 510.3; antirez IQ2_XXS-Q2_K (1017 and 1214): 365.7; unsloth UD-IQ1_S (1017): 233; ISTA-DASLab IQ1_S (1214): 214.4; ISTA-DASLab Coder IQ2_XXS (1017, pruned): 182.7 | yes | 2026-10-17 | Praised as much better than V4, mostly through APIs; on 128 GB, a code-only pruned build fits, the full model only at 1 bit or by SSD streaming | thin | [2](#deepseek-v41-flash-1017-1214) | [1](#deepseek-v41-flash-1017-1214) |
 | [GLM-5.3-Flash](#glm-53-flash) | General and code, large MoE (1–2-bit) | MIT | safetensors | 328.4 (official repo) | no | 2026-08-25 | Close to Sonnet as an API model; locally 93–109 GB, tighter than DeepSeek; thin local feedback | thin | [4](#glm-53-flash) | [1](#glm-53-flash) |
 | [gpt-oss-120b](#gpt-oss-120b) | General, reasoning | Apache 2.0 | GGUF | 65.4 | yes | 2025-08-04 | Mixed | moderate | [3](#gpt-oss-120b) | [4](#gpt-oss-120b) |
+| [Inkling 2 Mini](#inkling-2-mini) | General, code and agents; text and image input | Apache 2.0 | safetensors, GGUF, MLX | official (NVFP4 and MXFP8): 20.2; ggml-org GGUF NVFP4 (with vision projector Q8_0): 18; ggml-org GGUF Q8_0 (with vision projector BF16): 28.5; mlx-community oQ4e with MTP: 16.9 | yes | 2026-11-20 | Small and fast, image input; reasoning loops and tool-call problems reported, weaker outside English | moderate | [3](#inkling-2-mini) | [4](#inkling-2-mini) |
 | [Kimi K3 and K3.1 Pro (Moonshot AI)](#kimi-k3-and-k31-pro-moonshot-ai) | General, reasoning and code (2.8T MoE) | other (kimi-k3, kimi-k3.1-pro) | safetensors, GGUF, MLX | 1561 | no | K3: weights late July 2026 (API 16.07.2026); K3.1 Pro: API 23.10.2026, weights early November 2026 | Near-frontier through the API (between Sonnet and Opus); unusable locally on 128 GB (0.3–2 tok/s); licence seen as not really open | moderate | [4](#kimi-k3-and-k31-pro-moonshot-ai) | [6](#kimi-k3-and-k31-pro-moonshot-ai) |
 | [Mistral 5 Nano (preview)](#mistral-5-nano-preview) | General and code, large MoE; text and image input | Mistral 5 Ecosystem Open-Weight License (modified MIT) | safetensors, GGUF, MLX | official (MXFP4): 63.3; ggml-org GGUF MXFP4 (with vision projector and MTP file): 58.7; unsloth GGUF UD-Q4_K_XL, model only: 53.4; mlx-community oQ4e with MTP: 58.5 | yes | 2026-12-16 | Often preferred to Qwen4 and Glimmer 1.5; preview; can loop in long agent sessions; slower than Qwen4 | moderate | [8](#mistral-5-nano-preview) | [6](#mistral-5-nano-preview) |
 | [Muse Glimmer 1.5 30B](#muse-glimmer-15-30b) | General and code; text, image and video input | Apache 2.0 | safetensors, GGUF, MLX | official bf16: 59.6; ggml-org GGUF Q8_0 (with vision projector and drafter): 34.6; official GGUF INT4 (with vision projector and drafter): 19.2; mlx-community 4-bit: 19.5 | yes | 2026-12-10 | Strong at code and tool use, concise; slow for its size because dense; heavy safeguards | moderate | [6](#muse-glimmer-15-30b) | [4](#muse-glimmer-15-30b) |
@@ -361,6 +362,45 @@ Sources: ollama `gpt-oss:120b`.
 - Answered a simple reasoning question correctly, like other models ([epihelix, 25.09.2026](https://news.ycombinator.com/item?id=49840038)).
 - Still chosen by a maker of 128 GB local-AI boxes as the larger model for harder tasks ([moezee1, 28.09.2026](https://news.ycombinator.com/item?id=49873613)).
 
+### Inkling 2 Mini
+
+File: [`models/inkling-2-mini.json`](models/inkling-2-mini.json).
+
+Sources: huggingface `thinkingmachines/Inkling-2-Mini`; huggingface `ggml-org/Inkling-2-Mini-GGUF` [info]; huggingface `mlx-community/Inkling-2-Mini-oQ4e-mtp` [info]; huggingface `Ash-Eriga/Inkling-2-Mini-Thinkingless` [info] – third-party variant of 26.12.2026: five layers edited without training to shorten the reasoning; figures from its author only, one seed, final files not tested again.
+
+| Fact | Value | Source | Checked |
+|---|---|---|---|
+| licence | Apache 2.0 (The card also links an acceptable use policy of the publisher (not read).) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| gated | no | [huggingface.co/api/models/thinkingmachines…](https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| publisher | Thinking Machines Lab | [huggingface.co/thinkingmachines](https://huggingface.co/thinkingmachines) | 2026-12-29 |
+| release_date | 2026-11-20 (Date given by the card; repository created on 2026-11-17.) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| parameters_total_b | 26.4 | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| parameters_active_b | 3.4 (The 12 middle layers run three times: 5.4B effective per token, says the card.) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| size_gb | official (NVFP4 and MXFP8): 20.2; ggml-org GGUF NVFP4 (with vision projector Q8_0): 18; ggml-org GGUF Q8_0 (with vision projector BF16): 28.5; mlx-community oQ4e with MTP: 16.9 | Hugging Face API, file sizes | 2026-12-29 |
+| formats | safetensors (official, NVFP4 and MXFP8); GGUF (ggml-org, unsloth); MLX (mlx-community, lmstudio-community) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini), [huggingface.co/ggml-org/Inkling-2-Mini-GGUF](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF), [huggingface.co/mlx-community/Inkling-2-Min…](https://huggingface.co/mlx-community/Inkling-2-Mini-oQ4e-mtp) | 2026-12-29 |
+| languages | English; "general multilingual support", no list (The card says that quality can be lower outside English. No user report found on French, German or Italian; one negative report on Turkish.) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| runtimes | llama.cpp; Ollama and Exo (named by the publisher for Apple silicon); Transformers; vLLM; SGLang; MLX conversions exist (The publisher says that support for looped models in local runtimes is new, and that speed varies.) | [huggingface.co/thinkingmachines/Inkling-2-…](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 2026-12-29 |
+| fits_128gb | yes | see size_gb | 2026-12-29 |
+
+**Web summary** (searched 2026-12-29, feedback moderate): Light and fast for its abilities, with mixed opinions on quality: some users keep it as their everyday small model, others place it behind Qwen4-35B-A3B. Main complaints: reasoning loops, tool calls written as plain text, and weaker answers outside English. The publisher itself mentions the loops and advises limits on output tokens and agent turns.
+
+**Negative**
+
+- Well behind Qwen4-35B-A3B on a machine with 12 GB of GPU memory and 128 GB of RAM ([Al-Khwarizmi, 27.12.2026](https://news.ycombinator.com/item?id=51072508)).
+- Falls into endless loops, as Qwen4-35B-A3B did; not suitable for unattended work ([unknownunknown6, 25.12.2026](https://news.ycombinator.com/item?id=51046254)).
+- Tool calls written as plain text and reasoning loops, on three engines, with an RTX 5090 ([simpleengraver, 27.11.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/64)).
+- Good reasoning in English, but struggles in other languages (example: Turkish) ([Kamil21322, 05.12.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/95)).
+
+**Positive**
+
+- Runs it on a Radeon RX 7900 XTX and is very satisfied ([pixelatedindex, 27.12.2026](https://news.ycombinator.com/item?id=51074816)).
+- Very fast on a Mac with the Splash engine; adds that MLX brings little on older M1 and M2 Pro or Max chips ([dofm, 24.12.2026](https://news.ycombinator.com/item?id=51042498)).
+- With their own optimisations, uses the whole 1M context on an M4 Max 64 GB ([flelay, 01.12.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/81)).
+
+**Neutral**
+
+- Tested many quantisations on a Strix Halo 128 GB, an M1 Max 64 GB and an RTX 5060 Ti: the MXFP4 build gives the same quality on all of them and fits in 16 GB ([hoodllm, 27.11.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/66)).
+
 ### Kimi K3 and K3.1 Pro (Moonshot AI)
 
 File: [`models/kimi-k3.json`](models/kimi-k3.json).
@@ -567,7 +607,7 @@ Sources: huggingface `Qwen/Qwen3.8-Flash-Next` [facts]; huggingface `ggml-org/Qw
 
 File: [`models/qwen4-35b-a3b.json`](models/qwen4-35b-a3b.json).
 
-Sources: huggingface `Qwen/Qwen4-35B-A3B` [facts]; ollama `qwen4:35b-a3b-q4_K_M`; huggingface `ggml-org/Qwen4-35B-A3B-GGUF`.
+Sources: huggingface `Qwen/Qwen4-35B-A3B` [facts]; ollama `qwen4:35b-a3b-q4_K_M`; huggingface `ggml-org/Qwen4-35B-A3B-GGUF`; huggingface `harness-hub/Qwen4-35B-A3B-opencode-adapted` [info] – third-party LoRA adapter for opencode (28 MB, Apache 2.0, 21.12.2026); by its publisher's own tests, same accuracy as the base model within the margin of error, with fewer output tokens (24 to 34% on SWE-bench Pro).
 
 | Fact | Value | Source | Checked |
 |---|---|---|---|

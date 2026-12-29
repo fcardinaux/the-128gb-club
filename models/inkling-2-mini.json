@@ -1,0 +1,221 @@
+{
+  "id": "inkling-2-mini",
+  "name": "Inkling 2 Mini",
+  "category": "llm",
+  "usage": "General, code and agents; text and image input",
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "ggml-org/Inkling-2-Mini-GGUF",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "mlx-community/Inkling-2-Mini-oQ4e-mtp",
+      "role": "info"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "Ash-Eriga/Inkling-2-Mini-Thinkingless",
+      "role": "info",
+      "note": "third-party variant of 26.12.2026: five layers edited without training to shorten the reasoning; figures from its author only, one seed, final files not tested again"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "Apache 2.0",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29",
+      "note": "The card also links an acceptable use policy of the publisher (not read)."
+    },
+    "gated": {
+      "value": false,
+      "source": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29"
+    },
+    "publisher": {
+      "value": "Thinking Machines Lab",
+      "source": "https://huggingface.co/thinkingmachines",
+      "checked": "2026-12-29"
+    },
+    "release_date": {
+      "value": "2026-11-20",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29",
+      "note": "Date given by the card; repository created on 2026-11-17."
+    },
+    "parameters_total_b": {
+      "value": 26.4,
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29"
+    },
+    "parameters_active_b": {
+      "value": 3.4,
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29",
+      "note": "The 12 middle layers run three times: 5.4B effective per token, says the card."
+    },
+    "size_gb": {
+      "value": {
+        "official (NVFP4 and MXFP8)": 20.2,
+        "ggml-org GGUF NVFP4 (with vision projector Q8_0)": 18.0,
+        "ggml-org GGUF Q8_0 (with vision projector BF16)": 28.5,
+        "mlx-community oQ4e with MTP": 16.9
+      },
+      "source": "Hugging Face API, file sizes",
+      "checked": "2026-12-29"
+    },
+    "formats": {
+      "value": "safetensors (official, NVFP4 and MXFP8); GGUF (ggml-org, unsloth); MLX (mlx-community, lmstudio-community)",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini, https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF, https://huggingface.co/mlx-community/Inkling-2-Mini-oQ4e-mtp",
+      "checked": "2026-12-29"
+    },
+    "languages": {
+      "value": "English; \"general multilingual support\", no list",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29",
+      "note": "The card says that quality can be lower outside English. No user report found on French, German or Italian; one negative report on Turkish."
+    },
+    "runtimes": {
+      "value": "llama.cpp; Ollama and Exo (named by the publisher for Apple silicon); Transformers; vLLM; SGLang; MLX conversions exist",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked": "2026-12-29",
+      "note": "The publisher says that support for looped models in local runtimes is new, and that speed varies."
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2026-12-29"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2026-12-29",
+      "scope": "Released in November 2026; comments since the release. Sources: Hacker News (two searches, end of the results not read), five of the 112 Hugging Face discussions. **Reddit not read**.",
+      "summary": "Light and fast for its abilities, with mixed opinions on quality: some users keep it as their everyday small model, others place it behind Qwen4-35B-A3B. Main complaints: reasoning loops, tool calls written as plain text, and weaker answers outside English. The publisher itself mentions the loops and advises limits on output tokens and agent turns.",
+      "feedback": "moderate",
+      "verdict": "Small and fast, image input; reasoning loops and tool-call problems reported, weaker outside English"
+    },
+    "speed": [
+      {
+        "machine": "M3 Max 48 GB",
+        "runtime": "mlx-swift port",
+        "quantisation": "NVFP4 and MXFP8",
+        "value": "65.7 tok/s (author of the port)",
+        "measured_by": "web",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/98",
+        "date": "2026-12-06"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "Runs it on a Radeon RX 7900 XTX and is very satisfied ([pixelatedindex, 27.12.2026](https://news.ycombinator.com/item?id=51074816)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51074816",
+          "site": "hacker-news",
+          "date": "2026-12-27",
+          "label": "pixelatedindex"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "Very fast on a Mac with the Splash engine; adds that MLX brings little on older M1 and M2 Pro or Max chips ([dofm, 24.12.2026](https://news.ycombinator.com/item?id=51042498)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51042498",
+          "site": "hacker-news",
+          "date": "2026-12-24",
+          "label": "dofm"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "With their own optimisations, uses the whole 1M context on an M4 Max 64 GB ([flelay, 01.12.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/81)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/81",
+          "site": "huggingface",
+          "date": "2026-12-01",
+          "label": "flelay"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Tested many quantisations on a Strix Halo 128 GB, an M1 Max 64 GB and an RTX 5060 Ti: the MXFP4 build gives the same quality on all of them and fits in 16 GB ([hoodllm, 27.11.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/66)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/66",
+          "site": "huggingface",
+          "date": "2026-11-27",
+          "label": "hoodllm"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Well behind Qwen4-35B-A3B on a machine with 12 GB of GPU memory and 128 GB of RAM ([Al-Khwarizmi, 27.12.2026](https://news.ycombinator.com/item?id=51072508)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51072508",
+          "site": "hacker-news",
+          "date": "2026-12-27",
+          "label": "Al-Khwarizmi"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Falls into endless loops, as Qwen4-35B-A3B did; not suitable for unattended work ([unknownunknown6, 25.12.2026](https://news.ycombinator.com/item?id=51046254)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51046254",
+          "site": "hacker-news",
+          "date": "2026-12-25",
+          "label": "unknownunknown6"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Tool calls written as plain text and reasoning loops, on three engines, with an RTX 5090 ([simpleengraver, 27.11.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/64)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/64",
+          "site": "huggingface",
+          "date": "2026-11-27",
+          "label": "simpleengraver"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Good reasoning in English, but struggles in other languages (example: Turkish) ([Kamil21322, 05.12.2026](https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/95)).",
+      "searched": "2026-12-29",
+      "refs": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/discussions/95",
+          "site": "huggingface",
+          "date": "2026-12-05",
+          "label": "Kamil21322"
+        }
+      ]
+    }
+  ]
+}

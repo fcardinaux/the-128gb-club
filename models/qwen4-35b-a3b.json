@@ -16,6 +16,12 @@
     {
       "kind": "huggingface",
       "repo": "ggml-org/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "harness-hub/Qwen4-35B-A3B-opencode-adapted",
+      "role": "info",
+      "note": "third-party LoRA adapter for opencode (28 MB, Apache 2.0, 21.12.2026); by its publisher's own tests, same accuracy as the base model within the margin of error, with fewer output tokens (24 to 34% on SWE-bench Pro)"
     }
   ],
   "facts": {
