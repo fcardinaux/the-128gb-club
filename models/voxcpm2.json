@@ -3,6 +3,13 @@
   "name": "VoxCPM2 (OpenBMB)",
   "category": "tts",
   "usage": "Speech synthesis: voice design from a description, cloning, 30 languages",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "VisualQuality-R1-7B",
   "category": "image",
   "usage": "Image quality scoring (VLM), pick the best shots",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

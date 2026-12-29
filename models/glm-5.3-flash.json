@@ -3,6 +3,13 @@
   "name": "GLM-5.3-Flash",
   "category": "llm",
   "usage": "General and code, large MoE (1–2-bit)",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "Kyutai TTS 1.6B en_fr and pocket-tts",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

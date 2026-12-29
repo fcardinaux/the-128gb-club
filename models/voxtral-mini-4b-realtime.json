@@ -3,6 +3,12 @@
   "name": "Voxtral Mini 4B Realtime (2602)",
   "category": "asr",
   "usage": "Real-time transcription",
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

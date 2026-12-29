@@ -3,6 +3,12 @@
   "name": "MoGe-3 ViT-L (Microsoft), MLX port",
   "category": "vision",
   "usage": "Monocular 3D geometry: metric point map, depth, surface normals and camera intrinsics from one photo",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "3d"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "GLM-OCR",
   "category": "ocr",
   "usage": "OCR",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

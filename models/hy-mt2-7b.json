@@ -3,6 +3,12 @@
   "name": "Hy-MT2-7B",
   "category": "translation",
   "usage": "Translation EN/FR/DE (33 languages)",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

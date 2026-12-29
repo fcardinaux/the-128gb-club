@@ -3,6 +3,12 @@
   "name": "Maia chess (Maia-2, Maia-3)",
   "category": "chess",
   "usage": "Human-like chess engine: predicts the move a player of a given rating would play; sparring partner, training",
+  "inputs": [
+    "other"
+  ],
+  "outputs": [
+    "other"
+  ],
   "sources": [
     {
       "kind": "huggingface",

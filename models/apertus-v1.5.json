@@ -3,6 +3,14 @@
   "name": "Apertus v1.5 (8B, 70B)",
   "category": "translation",
   "usage": "Translation and general (Swiss AI: EPFL, ETH Zurich, CSCS)",
+  "inputs": [
+    "text",
+    "image",
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

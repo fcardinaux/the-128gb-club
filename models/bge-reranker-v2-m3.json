@@ -3,6 +3,12 @@
   "name": "bge-reranker-v2-m3",
   "category": "reranker",
   "usage": "Small multilingual cross-encoder reranker",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "score"
+  ],
   "sources": [
     {
       "kind": "huggingface",

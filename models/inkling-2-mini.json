@@ -3,6 +3,13 @@
   "name": "Inkling 2 Mini",
   "category": "llm",
   "usage": "General, code and agents; text and image input",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

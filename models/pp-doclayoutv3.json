@@ -3,6 +3,12 @@
   "name": "PP-DocLayoutV3 (safetensors)",
   "category": "ocr",
   "usage": "OCR: layout analysis and reading order (for PaddleOCR-VL 1.5/1.6 and GLM-OCR)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "mask"
+  ],
   "sources": [
     {
       "kind": "huggingface",

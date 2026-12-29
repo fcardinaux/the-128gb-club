@@ -3,6 +3,12 @@
   "name": "Anticipatory Music Transformer (large, 780M)",
   "category": "music",
   "usage": "Symbolic composition: accompaniment to a given melody, infilling, multi-instrument MIDI",
+  "inputs": [
+    "midi"
+  ],
+  "outputs": [
+    "midi"
+  ],
   "sources": [
     {
       "kind": "huggingface",

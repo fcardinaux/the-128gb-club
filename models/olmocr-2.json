@@ -3,6 +3,12 @@
   "name": "olmOCR-2 7B (AllenAI)",
   "category": "ocr",
   "usage": "OCR (faithful reading, English)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

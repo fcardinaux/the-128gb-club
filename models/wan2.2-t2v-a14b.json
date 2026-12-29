@@ -3,6 +3,12 @@
   "name": "Wan 2.2 T2V-A14B",
   "category": "video",
   "usage": "Quality video from text",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "video"
+  ],
   "sources": [
     {
       "kind": "huggingface",

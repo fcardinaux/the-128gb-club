@@ -3,6 +3,13 @@
   "name": "QIE-2511-BW2TrueColor (LoRA)",
   "category": "image",
   "usage": "Colourisation of black-and-white photos (LoRA for Qwen-Image-Edit-2511)",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

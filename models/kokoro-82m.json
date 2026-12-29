@@ -3,6 +3,12 @@
   "name": "Kokoro 82M",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

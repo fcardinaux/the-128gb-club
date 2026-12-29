@@ -3,6 +3,12 @@
   "name": "Qwen3-ASR-1.7B",
   "category": "asr",
   "usage": "Transcription (files, voice notes)",
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

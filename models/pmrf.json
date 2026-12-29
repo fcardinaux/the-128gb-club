@@ -3,6 +3,12 @@
   "name": "PMRF blind face restoration",
   "category": "image",
   "usage": "Face restoration for old or degraded photos",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

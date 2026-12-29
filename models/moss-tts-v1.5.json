@@ -3,6 +3,13 @@
   "name": "MOSS-TTS v1.5 (OpenMOSS)",
   "category": "tts",
   "usage": "Speech synthesis: quality, long form, zero-shot cloning, 31 languages",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

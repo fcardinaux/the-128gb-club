@@ -3,6 +3,13 @@
   "name": "FLUX.2 klein 4B",
   "category": "image",
   "usage": "Lightweight image",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

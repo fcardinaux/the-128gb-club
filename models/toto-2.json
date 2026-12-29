@@ -3,6 +3,12 @@
   "name": "Toto 2.0 (Datadog)",
   "category": "timeseries",
   "usage": "Time-series forecasting",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,13 @@
   "name": "Chatterbox Multilingual",
   "category": "tts",
   "usage": "Expressive speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

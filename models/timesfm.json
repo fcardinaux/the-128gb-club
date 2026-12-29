@@ -3,6 +3,12 @@
   "name": "TimesFM 2.5 and 3.0 (Google)",
   "category": "timeseries",
   "usage": "Time-series forecasting",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

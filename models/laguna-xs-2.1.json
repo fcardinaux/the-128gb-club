@@ -3,6 +3,12 @@
   "name": "Laguna XS 2.1 (Poolside)",
   "category": "code",
   "usage": "Fast code",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

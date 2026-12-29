@@ -3,6 +3,13 @@
   "name": "SenseNova-SI-1.3 (Qwen3-VL-8B)",
   "category": "vision",
   "usage": "Spatial questions on images (distances, layout, relative position), fine-tuned from Qwen3-VL-8B",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

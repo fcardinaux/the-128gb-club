@@ -3,6 +3,13 @@
   "name": "Wan 2.2 TI2V-5B",
   "category": "video",
   "usage": "Fast video",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "video"
+  ],
   "sources": [
     {
       "kind": "huggingface",

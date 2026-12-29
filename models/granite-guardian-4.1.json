@@ -3,6 +3,12 @@
   "name": "Granite Guardian 4.1 8B",
   "category": "guard",
   "usage": "Guard for agents: harm, jailbreak, groundedness, function calls; custom criteria",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

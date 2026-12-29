@@ -3,6 +3,14 @@
   "name": "Index-Translate-omni (2B, 9B, 35B)",
   "category": "translation",
   "usage": "Translation",
+  "inputs": [
+    "text",
+    "image",
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

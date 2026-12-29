@@ -3,6 +3,13 @@
   "name": "ACE-Step 1.5 XL (Comfy-Org repack)",
   "category": "music",
   "usage": "Full songs with vocals and lyrics (50+ languages, FR/DE included), covers, repaint, add a track, extract stems, continue",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

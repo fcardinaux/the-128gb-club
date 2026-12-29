@@ -3,6 +3,12 @@
   "name": "Chronos-2 (Amazon)",
   "category": "timeseries",
   "usage": "Time-series forecasting: pandas input, covariates, quantiles",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

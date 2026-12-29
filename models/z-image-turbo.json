@@ -3,6 +3,12 @@
   "name": "Z-Image Turbo",
   "category": "image",
   "usage": "Fast image",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,13 @@
   "name": "Tinfield 1",
   "category": "code",
   "usage": "Agentic coding and terminal work; fine-tune of Qwen3.8-Flash-Next",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

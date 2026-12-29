@@ -3,6 +3,12 @@
   "name": "Zeta 2 / 2.1 (Zed)",
   "category": "code",
   "usage": "Next-edit prediction in Zed, self-hosted",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

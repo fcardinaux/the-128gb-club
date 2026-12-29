@@ -3,6 +3,13 @@
   "name": "Boogu-Image 0.1 (Turbo, Edit, Base)",
   "category": "image",
   "usage": "Image generation and editing",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "gpt-oss-safeguard 20b",
   "category": "guard",
   "usage": "Policy-driven safety reasoning (bring your own policy)",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

@@ -3,6 +3,13 @@
   "name": "Confucius4-TTS (NetEase Youdao)",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

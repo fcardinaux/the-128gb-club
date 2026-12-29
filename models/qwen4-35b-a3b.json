@@ -3,6 +3,14 @@
   "name": "Qwen4-35B-A3B",
   "category": "llm",
   "usage": "General and code, fast everyday model",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

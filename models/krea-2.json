@@ -3,6 +3,12 @@
   "name": "Krea 2",
   "category": "image",
   "usage": "Image generation",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

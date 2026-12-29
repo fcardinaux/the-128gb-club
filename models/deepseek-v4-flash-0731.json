@@ -3,6 +3,12 @@
   "name": "DeepSeek V4-Flash-0731",
   "category": "llm",
   "usage": "General and code, large MoE (2-bit)",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

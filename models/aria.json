@@ -3,6 +3,12 @@
   "name": "Aria medium (EleutherAI, piano)",
   "category": "music",
   "usage": "Expressive solo-piano continuation of own MIDI; real-time MLX demo",
+  "inputs": [
+    "midi"
+  ],
+  "outputs": [
+    "midi"
+  ],
   "sources": [
     {
       "kind": "huggingface",

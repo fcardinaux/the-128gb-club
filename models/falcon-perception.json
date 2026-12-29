@@ -3,6 +3,13 @@
   "name": "Falcon Perception (TII)",
   "category": "vision",
   "usage": "Segmentation from a text query: instance masks for named objects or surfaces",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "mask"
+  ],
   "sources": [
     {
       "kind": "huggingface",

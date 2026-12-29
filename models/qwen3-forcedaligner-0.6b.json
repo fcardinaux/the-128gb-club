@@ -3,6 +3,13 @@
   "name": "Qwen3-ForcedAligner-0.6B",
   "category": "asr",
   "usage": "Transcription: word-level timestamps",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

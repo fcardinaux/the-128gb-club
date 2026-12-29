@@ -3,6 +3,12 @@
   "name": "Timestral 5M–209M (Mistral)",
   "category": "timeseries",
   "usage": "Time-series forecasting",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

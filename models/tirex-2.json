@@ -3,6 +3,12 @@
   "name": "TiRex-2 (NX-AI)",
   "category": "timeseries",
   "usage": "Time-series forecasting: light, covariates, Mac CPU and MPS",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

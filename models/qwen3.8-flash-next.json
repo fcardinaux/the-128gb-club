@@ -3,6 +3,14 @@
   "name": "Qwen3.8-Flash-Next",
   "category": "llm",
   "usage": "Large MoE, coding and long context",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

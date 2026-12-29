@@ -3,6 +3,12 @@
   "name": "Mellum2-12B-A2.5B-Base",
   "category": "code",
   "usage": "Code completion (FIM), fast MoE",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "Qwen2.5-Coder base 0.5B / 1.5B / 7B (FIM)",
   "category": "code",
   "usage": "Code autocompletion (fill-in-the-middle) in the editor",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

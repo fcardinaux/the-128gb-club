@@ -3,6 +3,13 @@
   "name": "Higgs Audio v2 and TTS 3 (Boson)",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

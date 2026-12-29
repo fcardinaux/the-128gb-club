@@ -3,6 +3,12 @@
   "name": "EvoQuality",
   "category": "image",
   "usage": "Image quality scoring (VLM), 1–5 score and pairwise comparison",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

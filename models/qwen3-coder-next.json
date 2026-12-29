@@ -3,6 +3,12 @@
   "name": "Qwen3-Coder-Next",
   "category": "code",
   "usage": "Code, large projects",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

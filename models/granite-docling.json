@@ -3,6 +3,12 @@
   "name": "Granite-Docling 258M (IBM)",
   "category": "ocr",
   "usage": "OCR (document conversion for Docling)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

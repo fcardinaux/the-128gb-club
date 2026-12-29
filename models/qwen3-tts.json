@@ -3,6 +3,13 @@
   "name": "Qwen3-TTS (CustomVoice, Base, VoiceDesign, Tokenizer)",
   "category": "tts",
   "usage": "Speech synthesis: ready-made voices, cloning, voice design, codec",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

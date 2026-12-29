@@ -3,6 +3,14 @@
   "name": "Qwen3-VL-Reranker 2B / 8B",
   "category": "reranker",
   "usage": "Multimodal reranker (text, images, screenshots, video)",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "score"
+  ],
   "sources": [
     {
       "kind": "huggingface",

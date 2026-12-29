@@ -3,6 +3,12 @@
   "name": "Hy-MT2-30B-A3B",
   "category": "translation",
   "usage": "Translation, larger MoE variant (3B active)",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

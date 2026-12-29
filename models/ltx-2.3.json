@@ -3,6 +3,16 @@
   "name": "LTX 2.3 (Lightricks)",
   "category": "video",
   "usage": "Fast video with sound",
+  "inputs": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "outputs": [
+    "video",
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

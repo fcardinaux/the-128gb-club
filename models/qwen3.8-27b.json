@@ -3,6 +3,14 @@
   "name": "Qwen3.8-27B",
   "category": "code",
   "usage": "General and code, dense 27B",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

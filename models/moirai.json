@@ -3,6 +3,12 @@
   "name": "Moirai 1.x, 2.0, MoE and Agent (Salesforce)",
   "category": "timeseries",
   "usage": "Time-series forecasting",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

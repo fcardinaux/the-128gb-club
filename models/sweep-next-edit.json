@@ -3,6 +3,12 @@
   "name": "sweep-next-edit 1.5B",
   "category": "code",
   "usage": "Next-edit prediction in the editor",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

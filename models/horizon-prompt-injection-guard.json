@@ -3,6 +3,12 @@
   "name": "Horizon-Labs prompt-injection-guard small / base / large",
   "category": "guard",
   "usage": "Fast prompt-injection detector for tool outputs and documents",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "score"
+  ],
   "sources": [
     {
       "kind": "huggingface",

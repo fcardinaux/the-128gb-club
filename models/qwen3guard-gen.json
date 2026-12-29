@@ -3,6 +3,12 @@
   "name": "Qwen3Guard-Gen 0.6B / 4B / 8B",
   "category": "guard",
   "usage": "Safety classifier for prompts and answers, 119 languages",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

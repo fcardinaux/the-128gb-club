@@ -3,6 +3,12 @@
   "name": "Granite TimeSeries PatchTST-FM r2 (IBM)",
   "category": "timeseries",
   "usage": "Time-series forecasting",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

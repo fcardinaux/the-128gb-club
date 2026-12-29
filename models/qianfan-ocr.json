@@ -3,6 +3,12 @@
   "name": "Qianfan-OCR (Baidu)",
   "category": "ocr",
   "usage": "OCR (faithful reading of hard scans)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

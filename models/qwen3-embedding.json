@@ -3,6 +3,12 @@
   "name": "Qwen3-Embedding",
   "category": "embeddings",
   "usage": "Text embeddings (search, retrieval, memory for assistants)",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "vector"
+  ],
   "sources": [
     {
       "kind": "ollama",

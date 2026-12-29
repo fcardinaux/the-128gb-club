@@ -3,6 +3,14 @@
   "name": "Qwen3-VL-30B-A3B",
   "category": "vision",
   "usage": "Image analysis",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

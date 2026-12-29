@@ -3,6 +3,12 @@
   "name": "BiRefNet (Comfy-Org repack, with Lucida v7)",
   "category": "image",
   "usage": "Background removal with a clean alpha mask",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "mask"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -9,6 +9,8 @@
     "id",
     "name",
     "category",
+    "inputs",
+    "outputs",
     "sources",
     "facts",
     "appraisals",
@@ -45,6 +47,44 @@
     "usage": {
       "type": "string",
       "description": "What it is for, in a few words"
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "midi",
+          "series",
+          "other"
+        ]
+      },
+      "description": "Kinds of input the released models accept, any version of the record. `text`: free text from the user (not a fixed OCR prompt); `audio`: a recording or a reference voice; `series`: time series"
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "midi",
+          "series",
+          "mask",
+          "3d",
+          "vector",
+          "score",
+          "other"
+        ]
+      },
+      "description": "Kinds of output. `mask`: masks or boxes on an image; `vector`: embeddings; `score`: relevance or class score"
     },
     "sources": {
       "type": "array",

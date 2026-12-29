@@ -3,6 +3,12 @@
   "name": "EuroLLM-22B-Instruct-2512",
   "category": "translation",
   "usage": "Translation, all EU languages",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

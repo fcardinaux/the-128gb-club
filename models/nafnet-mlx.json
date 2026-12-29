@@ -3,6 +3,12 @@
   "name": "NAFNet MLX (SIDD denoise, GoPro deblur)",
   "category": "image",
   "usage": "Photo denoising and deblurring",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

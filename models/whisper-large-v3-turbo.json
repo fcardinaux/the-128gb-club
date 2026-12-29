@@ -3,6 +3,12 @@
   "name": "Whisper large-v3-turbo",
   "category": "asr",
   "usage": "Transcription, widest runtime support",
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

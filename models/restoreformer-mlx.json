@@ -3,6 +3,12 @@
   "name": "RestoreFormer++ MLX",
   "category": "image",
   "usage": "Face restoration, Apple-native",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

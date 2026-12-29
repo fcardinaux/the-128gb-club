@@ -3,6 +3,12 @@
   "name": "dots.ocr and dots.mocr (rednote)",
   "category": "ocr",
   "usage": "OCR (document parsing)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,13 @@
   "name": "Fish Audio S2 Pro",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

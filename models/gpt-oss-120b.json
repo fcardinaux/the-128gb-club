@@ -3,6 +3,12 @@
   "name": "gpt-oss-120b",
   "category": "llm",
   "usage": "General, reasoning",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "ollama",

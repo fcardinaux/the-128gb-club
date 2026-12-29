@@ -3,6 +3,13 @@
   "name": "OmniVoice (k2-fsa)",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

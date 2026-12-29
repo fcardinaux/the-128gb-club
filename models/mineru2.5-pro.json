@@ -3,6 +3,12 @@
   "name": "MinerU2.5-Pro (OpenDataLab)",
   "category": "ocr",
   "usage": "OCR (complex documents)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

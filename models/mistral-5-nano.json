@@ -3,6 +3,13 @@
   "name": "Mistral 5 Nano (preview)",
   "category": "llm",
   "usage": "General and code, large MoE; text and image input",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

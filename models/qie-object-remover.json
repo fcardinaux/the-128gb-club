@@ -3,6 +3,13 @@
   "name": "Qwen-Image-Edit-2511-Object-Remover (LoRA)",
   "category": "image",
   "usage": "Object removal by prompt, realistic (composite back with a mask)",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

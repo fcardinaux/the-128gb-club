@@ -3,6 +3,13 @@
   "name": "Ming-3.0-tts 0.5B (inclusionAI)",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

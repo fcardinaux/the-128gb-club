@@ -3,6 +3,12 @@
   "name": "DeepSeek-OCR 2",
   "category": "ocr",
   "usage": "OCR",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

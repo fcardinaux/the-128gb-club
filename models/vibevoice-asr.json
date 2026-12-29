@@ -3,6 +3,12 @@
   "name": "VibeVoice-ASR",
   "category": "asr",
   "usage": "Meeting transcription with speakers",
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

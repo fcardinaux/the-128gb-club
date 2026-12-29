@@ -3,6 +3,12 @@
   "name": "PaddleOCR-VL (1.0 and 1.6)",
   "category": "ocr",
   "usage": "OCR (complex documents)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

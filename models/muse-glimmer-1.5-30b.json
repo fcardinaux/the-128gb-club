@@ -3,6 +3,14 @@
   "name": "Muse Glimmer 1.5 30B",
   "category": "llm",
   "usage": "General and code; text, image and video input",
+  "inputs": [
+    "text",
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

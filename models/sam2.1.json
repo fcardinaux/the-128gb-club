@@ -3,6 +3,13 @@
   "name": "SAM 2.1 hiera-large",
   "category": "image",
   "usage": "Object selection (click or box) to make masks for editing",
+  "inputs": [
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "mask"
+  ],
   "sources": [
     {
       "kind": "huggingface",

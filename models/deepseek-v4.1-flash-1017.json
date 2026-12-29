@@ -3,6 +3,13 @@
   "name": "DeepSeek V4.1-Flash (1017, 1214)",
   "category": "llm",
   "usage": "General and code, very large MoE; on 128 GB, pruned Coder build or 1-bit, with the Engram tables on the SSD",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

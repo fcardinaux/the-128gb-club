@@ -3,6 +3,12 @@
   "name": "t0-gamma (The Forecasting Company)",
   "category": "timeseries",
   "usage": "Time-series forecasting: most accurate Apache model, official MLX",
+  "inputs": [
+    "series"
+  ],
+  "outputs": [
+    "series"
+  ],
   "sources": [
     {
       "kind": "huggingface",

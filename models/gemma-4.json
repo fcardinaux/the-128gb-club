@@ -3,6 +3,15 @@
   "name": "Gemma 4 (Google): 31B, 26B-A4B, 12B, E4B",
   "category": "vision",
   "usage": "Image analysis (captions, OCR, handwriting) and general assistant; 12B and E4B also take audio",
+  "inputs": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "MapAnything, Apache variant (Meta)",
   "category": "vision",
   "usage": "Multi-view 3D reconstruction: metric points, depth, camera poses and intrinsics from one or more photos (stereo pairs included)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "3d"
+  ],
   "sources": [
     {
       "kind": "huggingface",

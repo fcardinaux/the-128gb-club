@@ -3,6 +3,13 @@
   "name": "Wan 2.2 I2V-A14B",
   "category": "video",
   "usage": "Quality video from an image",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "video"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,13 @@
   "name": "IndexTTS-2 and 2.5 (bilibili)",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

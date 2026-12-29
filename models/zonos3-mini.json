@@ -3,6 +3,13 @@
   "name": "ZONOS3-Mini (Zyphra)",
   "category": "tts",
   "usage": "Speech synthesis: fast, 43 languages, cloning and voice design",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

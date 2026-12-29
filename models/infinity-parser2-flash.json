@@ -3,6 +3,12 @@
   "name": "Infinity-Parser2-Flash (infly)",
   "category": "ocr",
   "usage": "OCR (document parsing)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

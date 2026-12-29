@@ -3,6 +3,12 @@
   "name": "Unlimited-OCR-2 (Baidu)",
   "category": "ocr",
   "usage": "OCR (long documents, one pass)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

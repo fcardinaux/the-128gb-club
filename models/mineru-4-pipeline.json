@@ -3,6 +3,12 @@
   "name": "MinerU-4 pipeline models (OpenDataLab)",
   "category": "ocr",
   "usage": "OCR pipeline components (layout, formulas, tables)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

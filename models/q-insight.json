@@ -3,6 +3,12 @@
   "name": "Q-Insight",
   "category": "image",
   "usage": "Image quality scoring with explanation of degradations (VLM)",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

@@ -3,6 +3,12 @@
   "name": "Chandra OCR 2 (Datalab)",
   "category": "ocr",
   "usage": "OCR",
+  "inputs": [
+    "image"
+  ],
+  "outputs": [
+    "text"
+  ],
   "sources": [
     {
       "kind": "huggingface",

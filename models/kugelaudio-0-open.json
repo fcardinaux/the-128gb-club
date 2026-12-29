@@ -3,6 +3,12 @@
   "name": "KugelAudio-0-open",
   "category": "tts",
   "usage": "Speech synthesis",
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "audio"
+  ],
   "sources": [
     {
       "kind": "huggingface",

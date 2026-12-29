@@ -3,6 +3,13 @@
   "name": "Qwen-Image-Edit-2511",
   "category": "image",
   "usage": "Image editing",
+  "inputs": [
+    "text",
+    "image"
+  ],
+  "outputs": [
+    "image"
+  ],
   "sources": [
     {
       "kind": "huggingface",

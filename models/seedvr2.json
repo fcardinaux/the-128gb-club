@@ -3,6 +3,14 @@
   "name": "SeedVR2 3B / 7B (numz safetensors repack)",
   "category": "image",
   "usage": "Upscaling and restoration of real-world degradations, one step, no prompt",
+  "inputs": [
+    "image",
+    "video"
+  ],
+  "outputs": [
+    "image",
+    "video"
+  ],
   "sources": [
     {
       "kind": "huggingface",
