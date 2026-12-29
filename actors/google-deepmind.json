@@ -1,0 +1,25 @@
+{
+  "id": "google-deepmind",
+  "name": "Google DeepMind",
+  "type": "company",
+  "country": "United Kingdom",
+  "summary": "AI laboratory of Alphabet, Google's parent company, based in London.",
+  "role": "Publisher of the open-weight Gemma models; its Gemini models are proprietary.",
+  "people": "Founded by Demis Hassabis (now chairman), Shane Legg and Mustafa Suleyman; Koray Kavukcuoglu, senior vice president",
+  "actors": [
+    "demis-hassabis"
+  ],
+  "tools": [],
+  "funding": "Part of Alphabet; bought by Google in 2014.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+    }
+  ],
+  "checked": "2026-12-29"
+}

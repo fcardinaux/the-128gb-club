@@ -8,7 +8,8 @@
   "people": "Founded in 2016 by Clément Delangue (CEO), Julien Chaumond (CTO) and Thomas Wolf (CSO)",
   "actors": [
     "clement-delangue",
-    "georgi-gerganov"
+    "georgi-gerganov",
+    "nvidia"
   ],
   "tools": [
     "runtimes/llama.cpp"

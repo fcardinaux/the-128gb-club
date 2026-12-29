@@ -1,0 +1,25 @@
+{
+  "id": "moonshot-ai",
+  "name": "Moonshot AI",
+  "type": "company",
+  "country": "China",
+  "summary": "AI company in Beijing, founded in March 2023.",
+  "role": "Publisher of the open-weight Kimi models; Kimi K3 has its own licence, with conditions for large hosters.",
+  "people": "Founded by Yang Zhilin (CEO), Zhou Xinyu and Wu Yuxin",
+  "actors": [
+    "yang-zhilin"
+  ],
+  "tools": [],
+  "funding": "Funding round closed on 30.07.2026 at a valuation of 35 billion dollars.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Moonshot_AI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moonshot_AI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "comfy-org",
+  "name": "Comfy Org",
+  "type": "company",
+  "country": "United States",
+  "summary": "Company in San Francisco behind ComfyUI.",
+  "role": "ComfyUI (GPLv3), a node-based interface for local image, video and sound models.",
+  "people": "The original author signs as comfyanonymous",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia: ComfyUI",
+    "url": "https://en.wikipedia.org/wiki/ComfyUI"
+  },
+  "sources": [
+    {
+      "label": "about",
+      "url": "https://www.comfy.org/about"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ComfyUI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

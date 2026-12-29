@@ -1,0 +1,23 @@
+{
+  "id": "z-ai",
+  "name": "Z.ai (Zhipu)",
+  "type": "company",
+  "country": "China",
+  "summary": "AI company in Beijing, founded in 2019 from Tsinghua University.",
+  "role": "Publisher of the open-weight GLM models, under the MIT licence since July 2025.",
+  "people": "Tang Jie, co-founder; Zhang Peng, CEO",
+  "actors": [],
+  "tools": [],
+  "funding": "Listed in Hong Kong since 08.01.2026.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Z.ai"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Z.ai"
+    }
+  ],
+  "checked": "2026-12-29"
+}

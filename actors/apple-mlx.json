@@ -1,0 +1,24 @@
+{
+  "id": "apple-mlx",
+  "name": "Apple (MLX team)",
+  "type": "company",
+  "country": "United States",
+  "summary": "Machine-learning research team of Apple.",
+  "role": "MLX (MIT), the array library for Apple silicon on which mlx-lm and other local tools rest.",
+  "people": "First authors of MLX: Awni Hannun (left in February 2026), Jagrit Digani, Angelos Katharopoulos and Ronan Collobert",
+  "actors": [
+    "awni-hannun"
+  ],
+  "tools": [
+    "runtimes/mlx-lm"
+  ],
+  "funding": "Part of Apple.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "MLX repository",
+      "url": "https://github.com/ml-explore/mlx"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI company and public benefit corporation, developer of ChatGPT and the GPT models.",
+  "role": "Publisher of the open-weight gpt-oss models and of Whisper (speech recognition); its main models are proprietary.",
+  "people": "Sam Altman, co-founder and CEO; Greg Brockman, co-founder and president",
+  "actors": [
+    "sam-altman",
+    "peter-steinberger"
+  ],
+  "tools": [],
+  "funding": "Valued at 852 billion dollars in March 2026; has filed for a stock-market listing.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

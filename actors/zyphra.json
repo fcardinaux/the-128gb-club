@@ -1,0 +1,23 @@
+{
+  "id": "zyphra",
+  "name": "Zyphra",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI company in San Francisco.",
+  "role": "Publisher of the ZONOS speech models and of language models, several of them under Apache 2.0.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "about",
+      "url": "https://www.zyphra.com/about"
+    },
+    {
+      "label": "publications",
+      "url": "https://www.zyphra.com/our-work"
+    }
+  ],
+  "checked": "2026-12-29"
+}

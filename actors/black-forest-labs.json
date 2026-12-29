@@ -1,0 +1,23 @@
+{
+  "id": "black-forest-labs",
+  "name": "Black Forest Labs",
+  "type": "company",
+  "country": "Germany",
+  "summary": "Image-generation company in Freiburg, founded in 2024 by former Stability AI employees.",
+  "role": "Publisher of the Flux models; the licence varies: FLUX.2 klein 4B is under Apache 2.0, others are non-commercial or proprietary.",
+  "people": "Robin Rombach, Andreas Blattmann and Patrick Esser, among the founders",
+  "actors": [],
+  "tools": [],
+  "funding": "450 million dollars announced at the end of 2025.",
+  "wikipedia": {
+    "label": "Wikipedia: Flux",
+    "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
+    }
+  ],
+  "checked": "2026-12-29"
+}

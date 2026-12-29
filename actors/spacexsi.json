@@ -1,0 +1,25 @@
+{
+  "id": "spacexsi",
+  "name": "SpaceXSI (formerly xAI)",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI company founded by Elon Musk in 2023, renamed several times (xAI, SpaceXAI).",
+  "role": "Develops the Grok models and the open-source agent Grok Build.",
+  "people": "Elon Musk, founder; Michael Nicolls, president",
+  "actors": [],
+  "tools": [
+    "agents/grok-build"
+  ],
+  "funding": "Subsidiary of SpaceX since 02.02.2026.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/SpaceXSI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceXSI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

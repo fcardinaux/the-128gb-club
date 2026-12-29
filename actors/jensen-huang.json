@@ -1,0 +1,24 @@
+{
+  "id": "jensen-huang",
+  "name": "Jensen Huang",
+  "type": "person",
+  "country": "Taiwan, United States",
+  "summary": "Electrical engineer and business executive.",
+  "role": "Co-founder and CEO of Nvidia, whose processors train and run most large models.",
+  "actors": [
+    "nvidia"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+    }
+  ],
+  "checked": "2026-12-29"
+}

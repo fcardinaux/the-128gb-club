@@ -1,0 +1,21 @@
+{
+  "id": "element-labs",
+  "name": "Element Labs",
+  "type": "company",
+  "country": "United States",
+  "summary": "Company behind LM Studio.",
+  "role": "LM Studio, a desktop application to run open models; the application is proprietary.",
+  "actors": [],
+  "tools": [
+    "runtimes/lm-studio"
+  ],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "terms of LM Studio, 23.08.2026",
+      "url": "https://lmstudio.ai/terms"
+    }
+  ],
+  "checked": "2026-12-29"
+}

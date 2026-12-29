@@ -1,0 +1,22 @@
+{
+  "id": "fei-fei-li",
+  "name": "Fei-Fei Li",
+  "type": "person",
+  "country": "United States",
+  "summary": "Computer scientist, professor at Stanford; chief scientist of AMD since it bought World Labs in 2026.",
+  "role": "Known for ImageNet, the image collection that helped launch modern computer vision.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+    }
+  ],
+  "checked": "2026-12-29"
+}

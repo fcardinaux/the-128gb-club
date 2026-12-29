@@ -1,0 +1,24 @@
+{
+  "id": "sam-altman",
+  "name": "Sam Altman",
+  "type": "person",
+  "country": "United States",
+  "summary": "Entrepreneur and investor.",
+  "role": "Co-founder and CEO of OpenAI.",
+  "actors": [
+    "openai"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+    }
+  ],
+  "checked": "2026-12-29"
+}

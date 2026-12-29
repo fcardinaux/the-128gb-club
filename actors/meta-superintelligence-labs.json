@@ -1,0 +1,25 @@
+{
+  "id": "meta-superintelligence-labs",
+  "name": "Meta Superintelligence Labs",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI division of Meta Platforms, created in June 2025.",
+  "role": "Publisher of the Muse models; Muse Glimmer has open weights, under the Apache licence.",
+  "people": "Alexandr Wang, chief AI officer; Nat Friedman, products and applied research",
+  "actors": [
+    "yann-lecun"
+  ],
+  "tools": [],
+  "funding": "Part of Meta Platforms.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs"
+    }
+  ],
+  "checked": "2026-12-29"
+}

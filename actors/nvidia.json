@@ -1,0 +1,30 @@
+{
+  "id": "nvidia",
+  "name": "Nvidia",
+  "type": "company",
+  "country": "United States",
+  "summary": "Maker of graphics processors and of the CUDA software.",
+  "role": "Publishes open models such as Nemotron; agreed on 03.09.2026 to buy Hugging Face.",
+  "people": "Jensen Huang, co-founder and CEO",
+  "actors": [
+    "jensen-huang",
+    "hugging-face"
+  ],
+  "tools": [],
+  "funding": "Listed on Nasdaq.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nvidia"
+    },
+    {
+      "label": "announcement, 03.09.2026",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

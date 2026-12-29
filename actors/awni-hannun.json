@@ -6,7 +6,8 @@
   "summary": "Researcher; at Apple until February 2026, at Anthropic since.",
   "role": "Co-creator of MLX, Apple's machine-learning library, on which mlx-lm rests.",
   "actors": [
-    "anthropic"
+    "anthropic",
+    "apple-mlx"
   ],
   "tools": [
     "runtimes/mlx-lm"

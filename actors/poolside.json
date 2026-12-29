@@ -1,0 +1,23 @@
+{
+  "id": "poolside",
+  "name": "Poolside",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI company founded in 2023, specialised in programming.",
+  "role": "Publisher of the open-weight Laguna models.",
+  "people": "Jason Warner and Eiso Kant, co-founders",
+  "actors": [],
+  "tools": [],
+  "funding": "500 million dollar Series B (October 2024); Nvidia announced in October 2025 an investment of up to 1 billion dollars.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Poolside_AI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Poolside_AI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

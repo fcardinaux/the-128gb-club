@@ -1,0 +1,26 @@
+{
+  "id": "simon-willison",
+  "name": "Simon Willison",
+  "type": "person",
+  "country": "United Kingdom",
+  "summary": "Independent open-source developer, co-creator of the Django web framework and creator of Datasette.",
+  "role": "Writes about language models, coding agents and their security; coined the term \"prompt injection\".",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Simon_Willison"
+  },
+  "sources": [
+    {
+      "label": "about",
+      "url": "https://simonwillison.net/about/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Simon_Willison"
+    }
+  ],
+  "checked": "2026-12-29"
+}

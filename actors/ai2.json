@@ -1,0 +1,23 @@
+{
+  "id": "ai2",
+  "name": "Allen Institute for AI (Ai2)",
+  "type": "research",
+  "country": "United States",
+  "summary": "Non-profit research institute in Seattle, founded in 2014 by Paul Allen.",
+  "role": "Publisher of the fully open OLMo models (weights, code and data) and of olmOCR.",
+  "people": "Peter Clark, interim CEO since March 2026",
+  "actors": [],
+  "tools": [],
+  "funding": "Non-profit organisation.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Allen_Institute_for_AI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Allen_Institute_for_AI"
+    }
+  ],
+  "checked": "2026-12-29"
+}
