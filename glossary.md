@@ -130,7 +130,7 @@ The translation columns are left empty when the English term is used as is in th
 | Claude Code | Anthropic's coding agent, used in the terminal. | | | |
 | ComfyUI | Node-based application to run image, video and music models. | | | |
 | ditto | macOS copy command that keeps all file attributes. | | | |
-| DwarfStar (`antirez/ds4`) | Runtime by antirez for DeepSeek V4 on Apple Silicon. | | | |
+| DwarfStar (`antirez/ds4`) | Runtime by antirez for a short list of models (DeepSeek V4 and others), on Apple silicon, DGX Spark and Strix Halo. | | | |
 | FluidSynth | Plays MIDI with a SoundFont. | | | |
 | Goose | Open-source agent that runs on your machine and uses MCP tools. | | | |
 | Hermes Agent | Open-source personal assistant agent; hermes-webui is a web interface for it. | | | |
@@ -156,6 +156,7 @@ The translation columns are left empty when the English term is used as is in th
 | MuseScore, LilyPond | Music notation software (scores). | | | |
 | music21 | Python library to analyse and convert music (MIDI, MusicXML). | | | |
 | ntfy | Push notification service. | | | |
+| oMLX | Open-source inference server and menu bar app for MLX models on Apple silicon; keeps its cache in memory and on the SSD. | | | |
 | Ollama | Easy runtime for LLMs, built on llama.cpp; has its own model library and storage (`blobs`). | | | |
 | Runtime (inference engine) | The program that loads a model and runs it. | moteur d'inférence | Inferenz-Engine | motore di inferenza |
 | shasum | Computes file hashes (SHA-256) to check files. | | | |
