@@ -1176,7 +1176,7 @@ Input: text, image. Output: text.
 
 File: [`models/qwen3-embedding.json`](models/qwen3-embedding.json).
 
-Sources: ollama `qwen3-embedding`.
+Sources: ollama `qwen3-embedding`; huggingface `Qwen/Qwen3-Embedding-8B`.
 
 Input: text. Output: vector.
 
@@ -1525,7 +1525,7 @@ Input: image. Output: text.
 
 File: [`models/glm-ocr.json`](models/glm-ocr.json).
 
-Sources: ollama `glm-ocr`.
+Sources: ollama `glm-ocr`; huggingface `zai-org/GLM-OCR`.
 
 Input: image. Output: text.
 

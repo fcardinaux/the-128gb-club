@@ -13,6 +13,10 @@
     {
       "kind": "ollama",
       "tag": "qwen3-embedding"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "Qwen/Qwen3-Embedding-8B"
     }
   ],
   "facts": {

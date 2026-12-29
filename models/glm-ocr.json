@@ -13,6 +13,10 @@
     {
       "kind": "ollama",
       "tag": "glm-ocr"
+    },
+    {
+      "kind": "huggingface",
+      "repo": "zai-org/GLM-OCR"
     }
   ],
   "facts": {
