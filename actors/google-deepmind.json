@@ -7,7 +7,8 @@
   "role": "Publisher of the open-weight Gemma models; its Gemini models are proprietary.",
   "people": "Founded by Demis Hassabis (now chairman), Shane Legg and Mustafa Suleyman; Koray Kavukcuoglu, senior vice president",
   "actors": [
-    "demis-hassabis"
+    "demis-hassabis",
+    "mustafa-suleyman"
   ],
   "tools": [],
   "funding": "Part of Alphabet; bought by Google in 2014.",

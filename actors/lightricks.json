@@ -1,0 +1,23 @@
+{
+  "id": "lightricks",
+  "name": "Lightricks",
+  "type": "company",
+  "country": "Israel",
+  "summary": "Image and video software company in Jerusalem, founded in 2013.",
+  "role": "Publisher of the LTX video models, with open weights.",
+  "people": "Founded by Zeev Farbman, Nir Pochter, Yaron Inger, Amit Goldstein and Itai Tsiddon",
+  "actors": [],
+  "tools": [],
+  "funding": "335 million dollars in total at the Series D of 2021.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lightricks"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lightricks"
+    }
+  ],
+  "checked": "2026-12-29"
+}

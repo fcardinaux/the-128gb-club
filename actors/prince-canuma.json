@@ -1,0 +1,19 @@
+{
+  "id": "prince-canuma",
+  "name": "Prince Canuma",
+  "type": "person",
+  "country": "Poland",
+  "summary": "Machine-learning engineer.",
+  "role": "Shows mlx-vlm, a tool that runs vision models on Apple silicon, among the main projects of the profile.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "GitHub profile",
+      "url": "https://github.com/Blaizzy"
+    }
+  ],
+  "checked": "2026-12-29"
+}

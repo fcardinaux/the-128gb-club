@@ -1,0 +1,27 @@
+{
+  "id": "tencent",
+  "name": "Tencent",
+  "type": "company",
+  "country": "China",
+  "summary": "Technology group in Shenzhen, founded in 1998.",
+  "role": "Publisher of the Hy models (formerly Hunyuan), several of them with open weights; Hy3 is under Apache 2.0.",
+  "people": "Pony Ma, co-founder, chairman and CEO; Martin Lau, president",
+  "actors": [],
+  "tools": [],
+  "funding": "Listed in Hong Kong; the largest shareholder is Naspers, through Prosus.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tencent"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tencent"
+    },
+    {
+      "label": "Tencent Hy on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tencent_Hunyuan"
+    }
+  ],
+  "checked": "2026-12-29"
+}

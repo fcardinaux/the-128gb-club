@@ -6,7 +6,9 @@
   "summary": "AI division of Microsoft, created in March 2024.",
   "role": "Develops the MAI models; other Microsoft teams publish open models such as VibeVoice (speech) and MoGe (3D geometry).",
   "people": "Mustafa Suleyman, CEO, in charge of superintelligence; Jacob Andreou, in charge of Copilot",
-  "actors": [],
+  "actors": [
+    "mustafa-suleyman"
+  ],
   "tools": [],
   "funding": "Part of Microsoft.",
   "wikipedia": {

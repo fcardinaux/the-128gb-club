@@ -1,0 +1,19 @@
+{
+  "id": "eurollm",
+  "name": "EuroLLM",
+  "type": "research",
+  "country": "European Union",
+  "summary": "European research project: Instituto Superior Técnico (Lisbon), University of Edinburgh, Sorbonne University, University of Amsterdam, Unbabel, Naver Labs and others.",
+  "role": "Publisher of the open EuroLLM models, which cover the 24 official languages of the European Union.",
+  "actors": [],
+  "tools": [],
+  "funding": "Support from Horizon Europe, the European Research Council and EuroHPC.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://eurollm.io"
+    }
+  ],
+  "checked": "2026-12-29"
+}

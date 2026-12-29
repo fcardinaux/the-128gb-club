@@ -4,7 +4,7 @@
   "type": "person",
   "country": null,
   "summary": "Programmer, creator of llama.cpp and of the ggml library.",
-  "role": "llama.cpp and the GGUF format, on which many local tools rest; with his team at Hugging Face since February 2026.",
+  "role": "llama.cpp and the GGUF format, on which many local tools rest; at Hugging Face, with the ggml team, since February 2026.",
   "actors": [
     "hugging-face"
   ],

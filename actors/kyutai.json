@@ -1,0 +1,24 @@
+{
+  "id": "kyutai",
+  "name": "Kyutai",
+  "type": "research",
+  "country": "France",
+  "summary": "Open-science AI laboratory in Paris.",
+  "role": "Publisher of open speech models, such as Kyutai TTS and Pocket TTS.",
+  "people": "Patrick Pérez, CEO; Alexandre Défossez, head of research; Laurent Mazaré, head of engineering",
+  "actors": [],
+  "tools": [],
+  "funding": "Funded by the Iliad group, CMA CGM and Schmidt Sciences.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://kyutai.org"
+    },
+    {
+      "label": "team",
+      "url": "https://kyutai.org/team/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

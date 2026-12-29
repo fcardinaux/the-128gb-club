@@ -1,0 +1,20 @@
+{
+  "id": "nx-ai",
+  "name": "NXAI",
+  "type": "company",
+  "country": "Austria",
+  "summary": "AI company in Linz, built around the xLSTM architecture.",
+  "role": "Publisher of the TiRex time-series forecasting models.",
+  "people": "Albert Ortig, CEO; Sepp Hochreiter, co-founder and chief scientist",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "company",
+      "url": "https://www.nx-ai.com/en/company"
+    }
+  ],
+  "checked": "2026-12-29"
+}

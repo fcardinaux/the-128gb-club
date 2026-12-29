@@ -1,0 +1,22 @@
+{
+  "id": "yoshua-bengio",
+  "name": "Yoshua Bengio",
+  "type": "person",
+  "country": "Canada",
+  "summary": "Researcher, professor at the Université de Montréal; co-president of LawZero.",
+  "role": "One of the founders of deep learning; chairs the International AI Safety Report.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio"
+    }
+  ],
+  "checked": "2026-12-29"
+}

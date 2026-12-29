@@ -1,0 +1,27 @@
+{
+  "id": "baidu",
+  "name": "Baidu",
+  "type": "company",
+  "country": "China",
+  "summary": "Internet and AI company in Beijing, founded in 2000.",
+  "role": "Its PaddlePaddle team publishes PaddleOCR (Apache 2.0), for reading documents.",
+  "people": "Robin Li, co-founder and CEO; Eric Xu, co-founder",
+  "actors": [],
+  "tools": [],
+  "funding": "Listed on Nasdaq and in Hong Kong.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baidu"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baidu"
+    },
+    {
+      "label": "PaddleOCR repository",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    }
+  ],
+  "checked": "2026-12-29"
+}

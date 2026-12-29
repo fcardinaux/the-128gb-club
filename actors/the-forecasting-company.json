@@ -1,0 +1,20 @@
+{
+  "id": "the-forecasting-company",
+  "name": "The Forecasting Company",
+  "type": "company",
+  "country": "France",
+  "summary": "Research laboratory in Paris, specialised in forecasting.",
+  "role": "Publisher of the open-weight t0 time-series models.",
+  "people": "Geoffrey Négiar, co-founder and CEO; Joachim Fainberg, co-founder and CTO",
+  "actors": [],
+  "tools": [],
+  "funding": "Backed by Y Combinator; amounts: not found.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "company",
+      "url": "https://theforecastingcompany.com/company/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

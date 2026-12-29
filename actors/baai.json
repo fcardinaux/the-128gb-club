@@ -1,0 +1,23 @@
+{
+  "id": "baai",
+  "name": "Beijing Academy of Artificial Intelligence (BAAI)",
+  "type": "research",
+  "country": "China",
+  "summary": "Non-profit research laboratory in Beijing, founded in 2018.",
+  "role": "Publisher of the BGE models for search (embeddings and rerankers).",
+  "people": "Zhang Hongjiang, founder",
+  "actors": [],
+  "tools": [],
+  "funding": "Non-profit organisation.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beijing_Academy_of_Artificial_Intelligence"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beijing_Academy_of_Artificial_Intelligence"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -6,7 +6,9 @@
   "summary": "Neutral foundation under the Linux Foundation, for the protocols and projects of AI agents.",
   "role": "Hosts goose, the Model Context Protocol (MCP), AGENTS.md, Agent2Agent (A2A) and agentgateway.",
   "actors": [
-    "anthropic"
+    "anthropic",
+    "block",
+    "openai"
   ],
   "tools": [
     "agents/goose"
@@ -20,6 +22,10 @@
     {
       "label": "about",
       "url": "https://aaif.io/about"
+    },
+    {
+      "label": "Linux Foundation, 09.12.2025",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
     }
   ],
   "checked": "2026-12-29"

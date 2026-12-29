@@ -1,0 +1,27 @@
+{
+  "id": "zed-industries",
+  "name": "Zed Industries",
+  "type": "company",
+  "country": null,
+  "summary": "Company behind the Zed code editor.",
+  "role": "Zed, an open-source editor (mostly GPL 3.0), and its open Zeta code-completion models.",
+  "people": "Nathan Sobo, co-founder and CEO; Antonio Scandurra and Max Brunsfeld, co-founders",
+  "actors": [],
+  "tools": [],
+  "funding": "32 million dollars from Sequoia Capital, announced in 2025.",
+  "wikipedia": {
+    "label": "Wikipedia: Zed",
+    "url": "https://en.wikipedia.org/wiki/Zed_(text_editor)"
+  },
+  "sources": [
+    {
+      "label": "team",
+      "url": "https://zed.dev/team"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zed_(text_editor)"
+    }
+  ],
+  "checked": "2026-12-29"
+}

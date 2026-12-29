@@ -1,0 +1,23 @@
+{
+  "id": "stability-ai",
+  "name": "Stability AI",
+  "type": "company",
+  "country": "United Kingdom",
+  "summary": "Generative-AI company in London, founded in 2019.",
+  "role": "Publisher of the Stable Diffusion image models, whose weights are available.",
+  "people": "Founded by Emad Mostaque and Cyrus Hodes; Prem Akkaraju, CEO since June 2024",
+  "actors": [],
+  "tools": [],
+  "funding": "76 million dollar Series B in 2026.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stability_AI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stability_AI"
+    }
+  ],
+  "checked": "2026-12-29"
+}

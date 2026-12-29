@@ -1,0 +1,26 @@
+{
+  "id": "jack-dorsey",
+  "name": "Jack Dorsey",
+  "type": "person",
+  "country": "United States",
+  "summary": "Entrepreneur, co-founder of Twitter.",
+  "role": "Co-founder and head of Block, which developed the goose agent.",
+  "actors": [
+    "block"
+  ],
+  "tools": [
+    "agents/goose"
+  ],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jack_Dorsey"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jack_Dorsey"
+    }
+  ],
+  "checked": "2026-12-29"
+}

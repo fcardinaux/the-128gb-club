@@ -1,0 +1,25 @@
+{
+  "id": "amazon",
+  "name": "Amazon (Chronos)",
+  "type": "company",
+  "country": "United States",
+  "summary": "Online commerce and cloud company; its research teams publish models.",
+  "role": "Publisher of the Chronos time-series forecasting models; code under Apache 2.0.",
+  "actors": [
+    "agentic-ai-foundation"
+  ],
+  "tools": [],
+  "funding": "Listed company.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "Chronos repository",
+      "url": "https://github.com/amazon-science/chronos-forecasting"
+    },
+    {
+      "label": "Linux Foundation, 09.12.2025",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ibm",
+  "name": "IBM (Granite)",
+  "type": "company",
+  "country": "United States",
+  "summary": "Technology company; its research division develops the Granite models.",
+  "role": "Granite: open-weight models for language, documents and time series, under Apache 2.0 according to IBM.",
+  "actors": [],
+  "tools": [],
+  "funding": "Listed company.",
+  "wikipedia": {
+    "label": "Wikipedia: IBM Granite",
+    "url": "https://en.wikipedia.org/wiki/IBM_Granite"
+  },
+  "sources": [
+    {
+      "label": "Granite",
+      "url": "https://www.ibm.com/granite"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IBM_Granite"
+    }
+  ],
+  "checked": "2026-12-29"
+}

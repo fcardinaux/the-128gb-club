@@ -7,8 +7,9 @@
   "role": "Publisher of the open-weight gpt-oss models and of Whisper (speech recognition); its main models are proprietary.",
   "people": "Sam Altman, co-founder and CEO; Greg Brockman, co-founder and president",
   "actors": [
-    "sam-altman",
-    "peter-steinberger"
+    "agentic-ai-foundation",
+    "peter-steinberger",
+    "sam-altman"
   ],
   "tools": [],
   "funding": "Valued at 852 billion dollars in March 2026; has filed for a stock-market listing.",

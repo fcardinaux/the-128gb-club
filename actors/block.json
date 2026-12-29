@@ -1,0 +1,32 @@
+{
+  "id": "block",
+  "name": "Block",
+  "type": "company",
+  "country": "United States",
+  "summary": "Financial-services technology company, owner of Square and Cash App.",
+  "role": "Developed the goose agent, given to the Agentic AI Foundation in December 2025.",
+  "people": "Jack Dorsey, co-founder, chairman and CEO",
+  "actors": [
+    "jack-dorsey",
+    "agentic-ai-foundation"
+  ],
+  "tools": [
+    "agents/goose"
+  ],
+  "funding": "Listed company.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Block,_Inc."
+  },
+  "sources": [
+    {
+      "label": "Linux Foundation, 09.12.2025",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Block,_Inc."
+    }
+  ],
+  "checked": "2026-12-29"
+}
