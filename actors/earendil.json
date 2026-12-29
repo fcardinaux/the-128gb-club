@@ -2,6 +2,9 @@
   "id": "earendil",
   "name": "Earendil",
   "type": "company",
+  "fields": [
+    "agents"
+  ],
   "country": null,
   "summary": "Public benefit corporation founded in 2025, maker of Pi.",
   "role": "Pi (coding agent) and Pi Roam (shared workspace), both MIT; paid service Radius.",

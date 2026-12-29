@@ -1,0 +1,43 @@
+{
+  "id": "deeplearning-ai",
+  "name": "DeepLearning.AI",
+  "type": "company",
+  "fields": [
+    "teaching"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": null,
+  "summary": "Online school for AI, founded in 2017.",
+  "role": "Courses on machine learning, language models and agents, many of them on Coursera.",
+  "people": "Andrew Ng, founder",
+  "actors": [
+    "andrew-ng",
+    "laurence-moroney"
+  ],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "Courses",
+      "url": "https://www.deeplearning.ai/courses"
+    },
+    {
+      "label": "Newsletter, The Batch",
+      "url": "https://www.deeplearning.ai/the-batch"
+    },
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/c/Deeplearningai"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "about",
+      "url": "https://www.deeplearning.ai/about/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

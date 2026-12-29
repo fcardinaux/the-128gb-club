@@ -2,6 +2,9 @@
   "id": "amazon",
   "name": "Amazon (Chronos)",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "Online commerce and cloud company; its research teams publish models.",
   "role": "Publisher of the Chronos time-series forecasting models; code under Apache 2.0.",

@@ -2,6 +2,9 @@
   "id": "anomaly",
   "name": "Anomaly",
   "type": "company",
+  "fields": [
+    "agents"
+  ],
   "country": null,
   "summary": "Company behind opencode and the Blood programming language.",
   "role": "opencode (coding agent, MIT); [Blood](https://github.com/anomalyco/blood), a language compiled to native code and WebAssembly (MIT, \"early pre-alpha\"); also SST and OpenTUI.",

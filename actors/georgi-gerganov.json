@@ -2,6 +2,9 @@
   "id": "georgi-gerganov",
   "name": "Georgi Gerganov",
   "type": "person",
+  "fields": [
+    "runtimes"
+  ],
   "country": null,
   "summary": "Programmer, creator of llama.cpp and of the ggml library.",
   "role": "llama.cpp and the GGUF format, on which many local tools rest; at Hugging Face, with the ggml team, since February 2026.",

@@ -1,0 +1,36 @@
+{
+  "id": "guillaume-saint-cirgue",
+  "name": "Guillaume Saint-Cirgue (Machine Learnia)",
+  "type": "person",
+  "fields": [
+    "video",
+    "teaching"
+  ],
+  "content_languages": [
+    "French"
+  ],
+  "country": null,
+  "summary": "Data scientist, founder of Machine Learnia in 2019.",
+  "role": "Tutorials and courses on machine learning and Python, on video; free guide and paid training.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@MachineLearnia"
+    },
+    {
+      "label": "Website and courses",
+      "url": "https://machinelearnia.com"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://machinelearnia.com"
+    }
+  ],
+  "checked": "2026-12-29"
+}

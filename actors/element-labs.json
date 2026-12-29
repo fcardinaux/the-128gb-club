@@ -2,6 +2,9 @@
   "id": "element-labs",
   "name": "Element Labs",
   "type": "company",
+  "fields": [
+    "runtimes"
+  ],
   "country": "United States",
   "summary": "Company behind LM Studio.",
   "role": "LM Studio, a desktop application to run open models; the application is proprietary.",

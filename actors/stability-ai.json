@@ -2,6 +2,9 @@
   "id": "stability-ai",
   "name": "Stability AI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United Kingdom",
   "summary": "Generative-AI company in London, founded in 2019.",
   "role": "Publisher of the Stable Diffusion image models, whose weights are available.",

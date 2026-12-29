@@ -2,6 +2,9 @@
   "id": "block",
   "name": "Block",
   "type": "company",
+  "fields": [
+    "agents"
+  ],
   "country": "United States",
   "summary": "Financial-services technology company, owner of Square and Cash App.",
   "role": "Developed the goose agent, given to the Agentic AI Foundation in December 2025.",

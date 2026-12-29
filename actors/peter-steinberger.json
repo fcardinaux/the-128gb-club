@@ -2,6 +2,9 @@
   "id": "peter-steinberger",
   "name": "Peter Steinberger",
   "type": "person",
+  "fields": [
+    "agents"
+  ],
   "country": "Austria",
   "summary": "Programmer, founder of PSPDFKit; at OpenAI since February 2026.",
   "role": "Creator of OpenClaw, since entrusted to a foundation.",

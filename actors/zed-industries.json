@@ -2,6 +2,10 @@
   "id": "zed-industries",
   "name": "Zed Industries",
   "type": "company",
+  "fields": [
+    "models",
+    "agents"
+  ],
   "country": null,
   "summary": "Company behind the Zed code editor.",
   "role": "Zed, an open-source editor (mostly GPL 3.0), and its open Zeta code-completion models.",

@@ -1,0 +1,43 @@
+{
+  "id": "jeremy-howard",
+  "name": "Jeremy Howard",
+  "type": "person",
+  "fields": [
+    "teaching",
+    "research"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": "Australia",
+  "summary": "Entrepreneur and teacher, founding CEO of Answer.AI, honorary professor at the University of Queensland.",
+  "role": "Co-founder of fast.ai: deep-learning courses for programmers and an open-source library.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "Courses, fast.ai",
+      "url": "https://course.fast.ai/"
+    },
+    {
+      "label": "Blog, fast.ai",
+      "url": "https://www.fast.ai"
+    },
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/user/howardjeremyp"
+    }
+  ],
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jeremy_Howard_(entrepreneur)"
+  },
+  "sources": [
+    {
+      "label": "about fast.ai",
+      "url": "https://www.fast.ai/about.html"
+    }
+  ],
+  "checked": "2026-12-29"
+}

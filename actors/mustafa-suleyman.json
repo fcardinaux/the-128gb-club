@@ -2,6 +2,9 @@
   "id": "mustafa-suleyman",
   "name": "Mustafa Suleyman",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "United Kingdom",
   "summary": "Entrepreneur, co-founder of DeepMind and of Inflection AI.",
   "role": "CEO of Microsoft AI.",

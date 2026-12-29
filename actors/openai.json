@@ -2,6 +2,9 @@
   "id": "openai",
   "name": "OpenAI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI company and public benefit corporation, developer of ChatGPT and the GPT models.",
   "role": "Publisher of the open-weight gpt-oss models and of Whisper (speech recognition); its main models are proprietary.",

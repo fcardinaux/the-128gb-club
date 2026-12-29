@@ -2,6 +2,9 @@
   "id": "mario-zechner",
   "name": "Mario Zechner",
   "type": "person",
+  "fields": [
+    "agents"
+  ],
   "country": "Austria",
   "summary": "Software developer; at Earendil since April 2026.",
   "role": "Creator of Pi.",

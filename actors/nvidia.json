@@ -2,6 +2,10 @@
   "id": "nvidia",
   "name": "Nvidia",
   "type": "company",
+  "fields": [
+    "models",
+    "hardware"
+  ],
   "country": "United States",
   "summary": "Maker of graphics processors and of the CUDA software.",
   "role": "Publishes open models such as Nemotron; agreed on 03.09.2026 to buy Hugging Face.",

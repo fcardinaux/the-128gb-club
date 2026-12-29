@@ -2,6 +2,9 @@
   "id": "geoffrey-hinton",
   "name": "Geoffrey Hinton",
   "type": "person",
+  "fields": [
+    "research"
+  ],
   "country": "United Kingdom, Canada",
   "summary": "Researcher, winner of the 2024 Nobel Prize in Physics, professor emeritus at the University of Toronto.",
   "role": "One of the founders of deep learning, on which all these models rest.",

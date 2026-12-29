@@ -1,0 +1,22 @@
+{
+  "id": "cvat-ai",
+  "name": "CVAT.ai",
+  "type": "company",
+  "fields": [
+    "labelling"
+  ],
+  "country": null,
+  "summary": "Company behind CVAT.",
+  "role": "CVAT (MIT for the community edition), a tool to label images and videos, which can run entirely on one's own machines.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "CVAT repository",
+      "url": "https://github.com/cvat-ai/cvat"
+    }
+  ],
+  "checked": "2026-12-29"
+}

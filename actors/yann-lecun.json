@@ -2,6 +2,9 @@
   "id": "yann-lecun",
   "name": "Yann LeCun",
   "type": "person",
+  "fields": [
+    "research"
+  ],
   "country": "France, United States",
   "summary": "Researcher, winner of the 2018 Turing Award, professor at New York University; at Meta from 2013 to 2025.",
   "role": "Long-standing advocate of open research; works on world models rather than language models.",

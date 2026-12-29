@@ -2,6 +2,9 @@
   "id": "dario-amodei",
   "name": "Dario Amodei",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "Researcher; worked on GPT-2 and GPT-3 at OpenAI.",
   "role": "Co-founder and CEO of Anthropic.",

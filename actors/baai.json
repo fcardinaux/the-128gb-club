@@ -2,6 +2,10 @@
   "id": "baai",
   "name": "Beijing Academy of Artificial Intelligence (BAAI)",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "China",
   "summary": "Non-profit research laboratory in Beijing, founded in 2018.",
   "role": "Publisher of the BGE models for search (embeddings and rerankers).",

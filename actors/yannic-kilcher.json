@@ -1,0 +1,41 @@
+{
+  "id": "yannic-kilcher",
+  "name": "Yannic Kilcher",
+  "type": "person",
+  "fields": [
+    "video",
+    "teaching",
+    "research"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": null,
+  "summary": "Author of a video channel on machine-learning research.",
+  "role": "Analyses research papers; founder of OpenAssistant, an open alternative to ChatGPT built by volunteers and closed in 2023.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/yannickilcher"
+    },
+    {
+      "label": "Website",
+      "url": "https://www.ykilcher.com"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://www.ykilcher.com"
+    },
+    {
+      "label": "Simon Willison, 04.11.2023",
+      "url": "https://www.simonwillison.net/2023/Nov/4/open-assistant"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -2,6 +2,9 @@
   "id": "agentic-ai-foundation",
   "name": "Agentic AI Foundation",
   "type": "foundation",
+  "fields": [
+    "agents"
+  ],
   "country": null,
   "summary": "Neutral foundation under the Linux Foundation, for the protocols and projects of AI agents.",
   "role": "Hosts goose, the Model Context Protocol (MCP), AGENTS.md, Agent2Agent (A2A) and agentgateway.",

@@ -1,0 +1,41 @@
+{
+  "id": "laurence-moroney",
+  "name": "Laurence Moroney",
+  "type": "person",
+  "fields": [
+    "teaching"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": "United States",
+  "summary": "Teacher and author, based in Seattle; adviser to AI start-ups.",
+  "role": "Teaches the TensorFlow Developer and PyTorch for Deep Learning certificates of DeepLearning.AI, on Coursera.",
+  "actors": [
+    "deeplearning-ai"
+  ],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "Courses on Coursera",
+      "url": "https://www.coursera.org/instructor/lmoroney"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "Coursera profile",
+      "url": "https://www.coursera.org/instructor/lmoroney"
+    },
+    {
+      "label": "PyTorch certificate",
+      "url": "https://www.coursera.org/professional-certificates/pytorch-for-deep-learning"
+    },
+    {
+      "label": "TensorFlow certificate",
+      "url": "https://www.coursera.org/professional-certificates/tensorflow-in-practice"
+    }
+  ],
+  "checked": "2026-12-29"
+}

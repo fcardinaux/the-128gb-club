@@ -1,0 +1,44 @@
+{
+  "id": "sebastian-raschka",
+  "name": "Sebastian Raschka",
+  "type": "person",
+  "fields": [
+    "teaching",
+    "research"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": null,
+  "summary": "Research engineer on language models, formerly professor of statistics at the University of Wisconsin-Madison.",
+  "role": "Author of the book \"Build a Large Language Model (From Scratch)\" and of the newsletter Ahead of AI; compares open-weight models, also run locally.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "Newsletter, Ahead of AI",
+      "url": "https://magazine.sebastianraschka.com"
+    },
+    {
+      "label": "Courses",
+      "url": "https://sebastianraschka.com/teaching/"
+    },
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/c/SebastianRaschka"
+    },
+    {
+      "label": "Website",
+      "url": "https://sebastianraschka.com"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://sebastianraschka.com"
+    }
+  ],
+  "checked": "2026-12-29"
+}

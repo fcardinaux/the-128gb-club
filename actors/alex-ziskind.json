@@ -1,0 +1,31 @@
+{
+  "id": "alex-ziskind",
+  "name": "Alex Ziskind",
+  "type": "person",
+  "fields": [
+    "video"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": null,
+  "summary": "Software developer, author of a video channel for developers.",
+  "role": "Tests computers with local models: Macs, small PCs, DGX Spark and graphics cards.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@AZisk"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "episode list",
+      "url": "https://podwise.ai/podcasts/24668"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -2,6 +2,9 @@
   "id": "zyphra",
   "name": "Zyphra",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI company in San Francisco.",
   "role": "Publisher of the ZONOS speech models and of language models, several of them under Apache 2.0.",

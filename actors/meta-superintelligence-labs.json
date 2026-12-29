@@ -2,6 +2,9 @@
   "id": "meta-superintelligence-labs",
   "name": "Meta Superintelligence Labs",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI division of Meta Platforms, created in June 2025.",
   "role": "Publisher of the Muse models; Muse Glimmer has open weights, under the Apache licence.",

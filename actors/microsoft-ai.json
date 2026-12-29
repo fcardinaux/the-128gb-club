@@ -2,6 +2,9 @@
   "id": "microsoft-ai",
   "name": "Microsoft AI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI division of Microsoft, created in March 2024.",
   "role": "Develops the MAI models; other Microsoft teams publish open models such as VibeVoice (speech) and MoGe (3D geometry).",

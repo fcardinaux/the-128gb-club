@@ -2,6 +2,9 @@
   "id": "mistral-ai",
   "name": "Mistral AI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "France",
   "summary": "AI company in Paris.",
   "role": "Publisher of open-weight models, among them Mistral 5 Nano; the licence varies from one model to another.",

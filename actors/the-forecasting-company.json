@@ -2,6 +2,9 @@
   "id": "the-forecasting-company",
   "name": "The Forecasting Company",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "France",
   "summary": "Research laboratory in Paris, specialised in forecasting.",
   "role": "Publisher of the open-weight t0 time-series models.",

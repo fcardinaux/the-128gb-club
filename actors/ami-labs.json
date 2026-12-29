@@ -2,6 +2,10 @@
   "id": "ami-labs",
   "name": "AMI Labs",
   "type": "company",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "France",
   "summary": "Advanced Machine Intelligence: research company building world models, which learn from video and sensors rather than mainly from text.",
   "role": "Announces open publications and open-source code; open weights: not found.",

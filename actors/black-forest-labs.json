@@ -2,6 +2,9 @@
   "id": "black-forest-labs",
   "name": "Black Forest Labs",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "Germany",
   "summary": "Image-generation company in Freiburg, founded in 2024 by former Stability AI employees.",
   "role": "Publisher of the Flux models; the licence varies: FLUX.2 klein 4B is under Apache 2.0, others are non-commercial or proprietary.",

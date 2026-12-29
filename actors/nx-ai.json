@@ -2,6 +2,9 @@
   "id": "nx-ai",
   "name": "NXAI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "Austria",
   "summary": "AI company in Linz, built around the xLSTM architecture.",
   "role": "Publisher of the TiRex time-series forecasting models.",

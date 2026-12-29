@@ -2,6 +2,9 @@
   "id": "tencent",
   "name": "Tencent",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Technology group in Shenzhen, founded in 1998.",
   "role": "Publisher of the Hy models (formerly Hunyuan), several of them with open weights; Hy3 is under Apache 2.0.",

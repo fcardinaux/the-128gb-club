@@ -2,6 +2,9 @@
   "id": "andrej-karpathy",
   "name": "Andrej Karpathy",
   "type": "person",
+  "fields": [
+    "research"
+  ],
   "country": "Slovakia, Canada",
   "summary": "Researcher, one of the founders of OpenAI; at Anthropic since 2026.",
   "role": "Coined the term \"vibe coding\" in 2025.",

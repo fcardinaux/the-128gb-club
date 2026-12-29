@@ -1,0 +1,34 @@
+{
+  "id": "landing-ai",
+  "name": "Landing AI",
+  "type": "company",
+  "fields": [
+    "agents",
+    "labelling"
+  ],
+  "country": "United States",
+  "summary": "Computer-vision company in Mountain View, founded in 2017.",
+  "role": "LandingLens, a service to label images and train vision models on them; document extraction (ADE); VisionAgent, an open-source agent that writes code for vision tasks.",
+  "people": "Andrew Ng, founder and executive chairman; Dan Maloney, CEO since August 2024",
+  "actors": [
+    "andrew-ng"
+  ],
+  "tools": [],
+  "funding": "Series A led by McRock Capital (November 2021), 57 million dollars according to Wikipedia's page on Andrew Ng.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "about",
+      "url": "https://landing.ai/about-us"
+    },
+    {
+      "label": "LandingLens",
+      "url": "https://landing.ai/landinglens"
+    },
+    {
+      "label": "Andrew Ng on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -2,6 +2,9 @@
   "id": "comfy-org",
   "name": "Comfy Org",
   "type": "company",
+  "fields": [
+    "runtimes"
+  ],
   "country": "United States",
   "summary": "Company in San Francisco behind ComfyUI.",
   "role": "ComfyUI (GPLv3), a node-based interface for local image, video and sound models.",

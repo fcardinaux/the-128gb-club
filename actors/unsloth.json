@@ -2,6 +2,10 @@
   "id": "unsloth",
   "name": "Unsloth",
   "type": "company",
+  "fields": [
+    "models",
+    "runtimes"
+  ],
   "country": "United States",
   "summary": "Start-up founded in 2023, known for its compressed versions of open models.",
   "role": "Publishes GGUF files of most large open models soon after their release, and tools to fine-tune them.",

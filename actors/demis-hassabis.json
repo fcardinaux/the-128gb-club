@@ -2,6 +2,10 @@
   "id": "demis-hassabis",
   "name": "Demis Hassabis",
   "type": "person",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "United Kingdom",
   "summary": "Researcher, winner of the 2024 Nobel Prize in Chemistry for work on proteins (AlphaFold).",
   "role": "Co-founder and chairman of Google DeepMind, its CEO until 2026; chief scientist of Alphabet.",

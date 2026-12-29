@@ -1,0 +1,36 @@
+{
+  "id": "nerdy-kings",
+  "name": "Nerdy Kings",
+  "type": "person",
+  "fields": [
+    "video",
+    "teaching"
+  ],
+  "content_languages": [
+    "French"
+  ],
+  "country": null,
+  "summary": "Video channel on AI, whose author publishes under this name.",
+  "role": "Tests and compares language models and AI tools, for a general audience.",
+  "actors": [],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@NerdyKings"
+    },
+    {
+      "label": "Website",
+      "url": "https://www.nerdykings.com/"
+    }
+  ],
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://www.nerdykings.com/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

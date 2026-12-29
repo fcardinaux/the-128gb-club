@@ -2,6 +2,9 @@
   "id": "armin-ronacher",
   "name": "Armin Ronacher",
   "type": "person",
+  "fields": [
+    "agents"
+  ],
   "country": "Austria",
   "summary": "Programmer, creator of the Flask web framework for Python; at Earendil.",
   "role": "Works on Pi and Pi Roam.",

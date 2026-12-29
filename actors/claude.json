@@ -2,6 +2,9 @@
   "id": "claude",
   "name": "Claude",
   "type": "ai",
+  "fields": [
+    "models"
+  ],
   "country": null,
   "summary": "Family of AI models by Anthropic, first released in March 2023; proprietary, so not a model that runs on a 128 GB machine.",
   "role": "Listed for transparency: Claude, through the Claude Code agent, researched and drafted a large part of this repository, this page included, under the direction of its author.",

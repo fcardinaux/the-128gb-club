@@ -2,6 +2,9 @@
   "id": "lightricks",
   "name": "Lightricks",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "Israel",
   "summary": "Image and video software company in Jerusalem, founded in 2013.",
   "role": "Publisher of the LTX video models, with open weights.",

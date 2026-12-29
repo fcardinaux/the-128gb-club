@@ -2,6 +2,9 @@
   "id": "poolside",
   "name": "Poolside",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI company founded in 2023, specialised in programming.",
   "role": "Publisher of the open-weight Laguna models.",

@@ -2,6 +2,10 @@
   "id": "tii",
   "name": "Technology Innovation Institute",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "United Arab Emirates",
   "summary": "Public research institute in Abu Dhabi, founded in 2020.",
   "role": "Publisher of the Falcon models.",

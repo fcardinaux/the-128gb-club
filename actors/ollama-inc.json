@@ -2,6 +2,9 @@
   "id": "ollama-inc",
   "name": "Ollama Inc.",
   "type": "company",
+  "fields": [
+    "runtimes"
+  ],
   "country": null,
   "summary": "Company behind Ollama.",
   "role": "Ollama, a runtime with its own model library (MIT); optional cloud models.",

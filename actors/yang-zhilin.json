@@ -2,6 +2,9 @@
   "id": "yang-zhilin",
   "name": "Yang Zhilin",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Researcher and entrepreneur, co-author of XLNet and Transformer-XL.",
   "role": "Co-founder and CEO of Moonshot AI, publisher of the Kimi models.",

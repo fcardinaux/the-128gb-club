@@ -2,6 +2,9 @@
   "id": "ibm",
   "name": "IBM (Granite)",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "Technology company; its research division develops the Granite models.",
   "role": "Granite: open-weight models for language, documents and time series, under Apache 2.0 according to IBM.",

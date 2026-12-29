@@ -2,6 +2,9 @@
   "id": "francois-chollet",
   "name": "François Chollet",
   "type": "person",
+  "fields": [
+    "research"
+  ],
   "country": "France",
   "summary": "Software engineer, at Google until November 2024.",
   "role": "Creator of the Keras library and of the ARC-AGI benchmark.",

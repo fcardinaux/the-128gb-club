@@ -2,6 +2,10 @@
   "id": "google-deepmind",
   "name": "Google DeepMind",
   "type": "company",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "United Kingdom",
   "summary": "AI laboratory of Alphabet, Google's parent company, based in London.",
   "role": "Publisher of the open-weight Gemma models; its Gemini models are proprietary.",

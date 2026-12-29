@@ -2,6 +2,9 @@
   "id": "ilya-sutskever",
   "name": "Ilya Sutskever",
   "type": "person",
+  "fields": [
+    "research"
+  ],
   "country": "Israel, Canada",
   "summary": "Researcher, co-author of AlexNet; co-founder of OpenAI and its former chief scientist.",
   "role": "Co-founder and CEO of Safe Superintelligence.",

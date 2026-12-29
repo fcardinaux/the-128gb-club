@@ -2,6 +2,10 @@
   "id": "apple-mlx",
   "name": "Apple (MLX team)",
   "type": "company",
+  "fields": [
+    "runtimes",
+    "hardware"
+  ],
   "country": "United States",
   "summary": "Machine-learning research team of Apple.",
   "role": "MLX (MIT), the array library for Apple silicon on which mlx-lm and other local tools rest.",

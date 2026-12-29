@@ -2,6 +2,9 @@
   "id": "moonshot-ai",
   "name": "Moonshot AI",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "AI company in Beijing, founded in March 2023.",
   "role": "Publisher of the open-weight Kimi models; Kimi K3 has its own licence, with conditions for large hosters.",

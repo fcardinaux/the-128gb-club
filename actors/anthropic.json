@@ -2,6 +2,9 @@
   "id": "anthropic",
   "name": "Anthropic",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "AI company and public benefit corporation, developer of the Claude models.",
   "role": "Its models are proprietary, without open weights. Author of the Model Context Protocol (MCP), which many local agents use, given to the Agentic AI Foundation.",

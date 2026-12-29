@@ -2,6 +2,9 @@
   "id": "baidu",
   "name": "Baidu",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Internet and AI company in Beijing, founded in 2000.",
   "role": "Its PaddlePaddle team publishes PaddleOCR (Apache 2.0), for reading documents.",

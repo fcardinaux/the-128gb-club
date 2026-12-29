@@ -2,6 +2,9 @@
   "id": "z-ai",
   "name": "Z.ai (Zhipu)",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "AI company in Beijing, founded in 2019 from Tsinghua University.",
   "role": "Publisher of the open-weight GLM models, under the MIT licence since July 2025.",

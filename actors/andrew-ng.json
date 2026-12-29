@@ -1,0 +1,50 @@
+{
+  "id": "andrew-ng",
+  "name": "Andrew Ng",
+  "type": "person",
+  "fields": [
+    "research",
+    "teaching"
+  ],
+  "content_languages": [
+    "English"
+  ],
+  "country": "United Kingdom, United States",
+  "summary": "Researcher and teacher, adjunct professor at Stanford; started the Google Brain project in 2011.",
+  "role": "Founder of DeepLearning.AI, co-founder of Coursera with Daphne Koller; publishes aisuite (MIT), a library with one interface to many model providers, Ollama included.",
+  "actors": [
+    "deeplearning-ai",
+    "landing-ai"
+  ],
+  "tools": [],
+  "funding": null,
+  "links": [
+    {
+      "label": "Courses",
+      "url": "https://www.andrewng.org/courses"
+    },
+    {
+      "label": "Writing",
+      "url": "https://www.andrewng.org/writing"
+    }
+  ],
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+  },
+  "sources": [
+    {
+      "label": "personal site",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "label": "aisuite repository",
+      "url": "https://github.com/andrewyng/aisuite"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    }
+  ],
+  "checked": "2026-12-29"
+}

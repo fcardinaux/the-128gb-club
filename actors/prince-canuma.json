@@ -2,6 +2,9 @@
   "id": "prince-canuma",
   "name": "Prince Canuma",
   "type": "person",
+  "fields": [
+    "runtimes"
+  ],
   "country": "Poland",
   "summary": "Machine-learning engineer.",
   "role": "Shows mlx-vlm, a tool that runs vision models on Apple silicon, among the main projects of the profile.",

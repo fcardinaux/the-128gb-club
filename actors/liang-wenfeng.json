@@ -2,6 +2,9 @@
   "id": "liang-wenfeng",
   "name": "Liang Wenfeng",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Entrepreneur, co-founder of the hedge fund High-Flyer.",
   "role": "Founder and CEO of DeepSeek.",

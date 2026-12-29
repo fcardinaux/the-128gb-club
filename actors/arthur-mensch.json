@@ -2,6 +2,9 @@
   "id": "arthur-mensch",
   "name": "Arthur Mensch",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "France",
   "summary": "Researcher and entrepreneur, formerly at DeepMind.",
   "role": "Co-founder and CEO of Mistral AI.",

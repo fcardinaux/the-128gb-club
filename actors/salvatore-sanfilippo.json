@@ -2,6 +2,9 @@
   "id": "salvatore-sanfilippo",
   "name": "Salvatore Sanfilippo (antirez)",
   "type": "person",
+  "fields": [
+    "runtimes"
+  ],
   "country": "Italy",
   "summary": "Programmer, creator of the Redis database.",
   "role": "Author of DwarfStar, a small engine for a short list of open models.",

@@ -2,6 +2,10 @@
   "id": "nous-research",
   "name": "Nous Research",
   "type": "company",
+  "fields": [
+    "models",
+    "agents"
+  ],
   "country": null,
   "summary": "AI research company, maker of Hermes Agent.",
   "role": "Hermes Agent (MIT) and open models; paid service Nous Portal.",

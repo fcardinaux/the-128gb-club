@@ -2,6 +2,10 @@
   "id": "deepseek",
   "name": "DeepSeek",
   "type": "company",
+  "fields": [
+    "models",
+    "agents"
+  ],
   "country": "China",
   "summary": "AI company in Hangzhou.",
   "role": "Publisher of the DeepSeek open-weight models and of the DeepSeek Harness agent.",

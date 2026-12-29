@@ -2,6 +2,10 @@
   "id": "ai2",
   "name": "Allen Institute for AI (Ai2)",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "United States",
   "summary": "Non-profit research institute in Seattle, founded in 2014 by Paul Allen.",
   "role": "Publisher of the fully open OLMo models (weights, code and data) and of olmOCR.",

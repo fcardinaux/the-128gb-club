@@ -2,6 +2,10 @@
   "id": "spacexsi",
   "name": "SpaceXSI (formerly xAI)",
   "type": "company",
+  "fields": [
+    "models",
+    "agents"
+  ],
   "country": "United States",
   "summary": "AI company founded by Elon Musk in 2023, renamed several times (xAI, SpaceXAI).",
   "role": "Develops the Grok models and the open-source agent Grok Build.",

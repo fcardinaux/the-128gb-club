@@ -2,6 +2,10 @@
   "id": "hugging-face",
   "name": "Hugging Face",
   "type": "company",
+  "fields": [
+    "models",
+    "runtimes"
+  ],
   "country": "United States",
   "summary": "Company behind the Hub, where most open models are published, and the Transformers library.",
   "role": "Hosts the models; employs the llama.cpp team since February 2026.",

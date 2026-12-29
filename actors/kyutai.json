@@ -2,6 +2,10 @@
   "id": "kyutai",
   "name": "Kyutai",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "France",
   "summary": "Open-science AI laboratory in Paris.",
   "role": "Publisher of open speech models, such as Kyutai TTS and Pocket TTS.",

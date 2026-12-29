@@ -2,6 +2,10 @@
   "id": "eurollm",
   "name": "EuroLLM",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "European Union",
   "summary": "European research project: Instituto Superior Técnico (Lisbon), University of Edinburgh, Sorbonne University, University of Amsterdam, Unbabel, Naver Labs and others.",
   "role": "Publisher of the open EuroLLM models, which cover the 24 official languages of the European Union.",

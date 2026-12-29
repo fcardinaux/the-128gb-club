@@ -2,6 +2,10 @@
   "id": "swiss-ai",
   "name": "Swiss AI Initiative (Apertus)",
   "type": "research",
+  "fields": [
+    "models",
+    "research"
+  ],
   "country": "Switzerland",
   "summary": "Open research programme started in December 2023 by the AI centres of ETH Zurich and EPFL, with the CSCS supercomputing centre.",
   "role": "Publisher of Apertus, the fully open Swiss language model developed by EPFL (Lausanne), ETH Zurich and CSCS.",

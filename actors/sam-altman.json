@@ -2,6 +2,9 @@
   "id": "sam-altman",
   "name": "Sam Altman",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "United States",
   "summary": "Entrepreneur and investor.",
   "role": "Co-founder and CEO of OpenAI.",

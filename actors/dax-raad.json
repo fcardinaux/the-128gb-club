@@ -2,6 +2,9 @@
   "id": "dax-raad",
   "name": "Dax Raad",
   "type": "person",
+  "fields": [
+    "agents"
+  ],
   "country": null,
   "summary": "Programmer, co-founder of Anomaly.",
   "role": "One of the authors of opencode.",

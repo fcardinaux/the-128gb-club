@@ -2,6 +2,10 @@
   "id": "jensen-huang",
   "name": "Jensen Huang",
   "type": "person",
+  "fields": [
+    "models",
+    "hardware"
+  ],
   "country": "Taiwan, United States",
   "summary": "Electrical engineer and business executive.",
   "role": "Co-founder and CEO of Nvidia, whose processors train and run most large models.",

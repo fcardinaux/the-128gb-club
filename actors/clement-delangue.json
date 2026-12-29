@@ -2,6 +2,9 @@
   "id": "clement-delangue",
   "name": "Clément Delangue",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "France",
   "summary": "Entrepreneur.",
   "role": "Co-founder and CEO of Hugging Face.",

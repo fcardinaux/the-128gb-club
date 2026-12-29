@@ -2,6 +2,9 @@
   "id": "junyang-lin",
   "name": "Junyang Lin",
   "type": "person",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Researcher, technical lead of Qwen at Alibaba until March 2026.",
   "role": "Led the Qwen models; founded the start-up Pragmatik Labs in 2026.",

@@ -2,6 +2,9 @@
   "id": "openclaw-foundation",
   "name": "OpenClaw Foundation",
   "type": "foundation",
+  "fields": [
+    "agents"
+  ],
   "country": "United States",
   "summary": "Independent non-profit (501(c)(3)) in charge of OpenClaw.",
   "role": "Develops OpenClaw (MIT) in the open.",

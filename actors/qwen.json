@@ -2,6 +2,9 @@
   "id": "qwen",
   "name": "Qwen (Alibaba)",
   "type": "company",
+  "fields": [
+    "models"
+  ],
   "country": "China",
   "summary": "Model team of Alibaba.",
   "role": "Publisher of the Qwen models, most of them with open weights, often under Apache 2.0.",
