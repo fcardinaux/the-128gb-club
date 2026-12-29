@@ -86,6 +86,7 @@ The translation columns are left empty when the English term is used as is in th
 | Baseline (seasonal naive) | Simple reference forecast, e.g. repeating last week or last year; a forecasting model is useful only if it beats it. | prévision de référence (naïve saisonnière) | Referenzprognose (saisonal naiv) | previsione di riferimento (naïve stagionale) |
 | Code completion (FIM) | Completes code at the cursor; FIM = fill in the middle. | autocomplétion de code | Code-Vervollständigung | completamento del codice |
 | Colourisation | Adds colours to a black-and-white photo. | colorisation | Kolorierung | colorazione |
+| Data labelling (annotation) | Marking examples by hand, e.g. drawing boxes around objects in images, to train or test a model. | étiquetage, annotation de données | Datenannotation | etichettatura dei dati |
 | Covariates | Extra series known to influence the forecast (prices, holidays, weather). | covariables | Kovariaten | covariate |
 | CRPS, MASE | Error measures for forecasts: CRPS for probabilistic forecasts, MASE relative to a naive forecast; lower is better. | | | |
 | Diarisation | Who speaks when, in a recording. | segmentation par locuteur | Sprecherdiarisierung | diarizzazione |
@@ -146,6 +147,7 @@ The translation columns are left empty when the English term is used as is in th
 | Hugging Face Hub | The site and service that hosts most open models. | | | |
 | `huggingface_hub` | Python library to read and download from the Hub (`model_info`, `snapshot_download`). | | | |
 | llama.cpp | Reference runtime for GGUF models; `llama-server` gives an API. | | | |
+| Label Studio, CVAT | Open-source tools to label training data: images and video, plus text and sound for Label Studio. | | | |
 | LM Studio | Desktop application to run LLMs (llama.cpp and MLX). | | | |
 | Maia | Chess engine trained to play like humans of a given rating (CSSLab). | | | |
 | matchering | Automatic mastering against a reference track. | | | |
@@ -170,6 +172,8 @@ The translation columns are left empty when the English term is used as is in th
 | whisper.cpp | Runtime for Whisper speech recognition. | | | |
 
 ## Organisations and publishers
+
+Longer entries, with people, funding and sources, are in [`actors.md`](actors.md).
 
 | Term | Explanation | French | German | Italian |
 |---|---|---|---|---|
