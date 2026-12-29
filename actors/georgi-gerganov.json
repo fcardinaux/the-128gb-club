@@ -1,0 +1,26 @@
+{
+  "id": "georgi-gerganov",
+  "name": "Georgi Gerganov",
+  "type": "person",
+  "country": null,
+  "summary": "Programmer, creator of llama.cpp and of the ggml library.",
+  "role": "llama.cpp and the GGUF format, on which many local tools rest; with his team at Hugging Face since February 2026.",
+  "actors": [
+    "hugging-face"
+  ],
+  "tools": [
+    "runtimes/llama.cpp"
+  ],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia: llama.cpp",
+    "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+  },
+  "sources": [
+    {
+      "label": "Simon Willison, 20.02.2026",
+      "url": "https://simonwillison.net/2026/Feb/20/ggmlai-joins-hugging-face/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

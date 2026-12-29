@@ -28,7 +28,7 @@
     "text": "GGUF; imports safetensors; has an MLX runtime"
   },
   "maintainers": "Ollama Inc.",
-  "funding": "Not found",
+  "funding": "65 million dollar Series B led by Theory Ventures, 09.07.2026; 88 million in total ([TechCrunch](https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/))",
   "data": "Models from its library. Automatic update downloads on macOS and Windows. \"Limited device and usage metadata (such as app version and request counts)\" may be collected; prompts are not, when run locally. Optional cloud models, which can be turned off (`OLLAMA_NO_CLOUD=1`)",
   "advisories": "None. The security policy asks for private reports on GitHub",
   "sources": [

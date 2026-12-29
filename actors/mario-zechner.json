@@ -1,0 +1,28 @@
+{
+  "id": "mario-zechner",
+  "name": "Mario Zechner",
+  "type": "person",
+  "country": "Austria",
+  "summary": "Software developer; at Earendil since April 2026.",
+  "role": "Creator of Pi.",
+  "actors": [
+    "earendil",
+    "armin-ronacher"
+  ],
+  "tools": [
+    "agents/pi"
+  ],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "personal site",
+      "url": "https://mariozechner.at"
+    },
+    {
+      "label": "Ronacher, 08.04.2026",
+      "url": "https://lucumr.pocoo.org/2026/4/8/mario-and-earendil/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

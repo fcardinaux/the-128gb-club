@@ -1,0 +1,22 @@
+{
+  "id": "swiss-ai",
+  "name": "Swiss AI Initiative",
+  "type": "research",
+  "country": "Switzerland",
+  "summary": "Open research programme started in December 2023 by the AI centres of ETH Zurich and EPFL, with the CSCS supercomputing centre.",
+  "role": "Publisher of Apertus, a fully open Swiss language model.",
+  "actors": [],
+  "tools": [],
+  "funding": "Public research; computing on the Alps supercomputer of CSCS.",
+  "wikipedia": {
+    "label": "Wikipedia: Apertus",
+    "url": "https://en.wikipedia.org/wiki/Apertus_(LLM)"
+  },
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://www.swiss-ai.org"
+    }
+  ],
+  "checked": "2026-12-29"
+}

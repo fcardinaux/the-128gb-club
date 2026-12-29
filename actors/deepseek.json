@@ -1,0 +1,27 @@
+{
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "type": "company",
+  "country": "China",
+  "summary": "AI company in Hangzhou.",
+  "role": "Publisher of the DeepSeek open-weight models and of the DeepSeek Harness agent.",
+  "people": "Liang Wenfeng, founder and CEO",
+  "actors": [
+    "liang-wenfeng"
+  ],
+  "tools": [
+    "agents/deepseek-harness"
+  ],
+  "funding": "Long funded by the hedge fund High-Flyer; about 50 billion yuan (about 7 billion dollars) raised in 2026, according to press reports, of which 20 billion from its founder.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/DeepSeek"
+  },
+  "sources": [
+    {
+      "label": "The Next Web, 16.06.2026",
+      "url": "https://thenextweb.com/news/deepseek-closes-7bn-plus-round-with-an-unusual-structure"
+    }
+  ],
+  "checked": "2026-12-29"
+}

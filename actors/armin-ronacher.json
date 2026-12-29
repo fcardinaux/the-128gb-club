@@ -1,0 +1,28 @@
+{
+  "id": "armin-ronacher",
+  "name": "Armin Ronacher",
+  "type": "person",
+  "country": "Austria",
+  "summary": "Programmer, creator of the Flask web framework for Python; at Earendil.",
+  "role": "Works on Pi and Pi Roam.",
+  "actors": [
+    "earendil",
+    "mario-zechner"
+  ],
+  "tools": [
+    "agents/pi",
+    "agents/pi-roam"
+  ],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Armin_Ronacher"
+  },
+  "sources": [
+    {
+      "label": "Ronacher, 08.04.2026",
+      "url": "https://lucumr.pocoo.org/2026/4/8/mario-and-earendil/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

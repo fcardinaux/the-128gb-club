@@ -1,0 +1,20 @@
+{
+  "id": "unsloth",
+  "name": "Unsloth",
+  "type": "company",
+  "country": "United States",
+  "summary": "Start-up founded in 2023, known for its compressed versions of open models.",
+  "role": "Publishes GGUF files of most large open models soon after their release, and tools to fine-tune them.",
+  "people": "Daniel Han and Michael Han, founders",
+  "actors": [],
+  "tools": [],
+  "funding": "Y Combinator (summer 2024); amounts: not found in a reliable source.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "Y Combinator",
+      "url": "https://www.ycombinator.com/companies/unsloth-ai"
+    }
+  ],
+  "checked": "2026-12-29"
+}

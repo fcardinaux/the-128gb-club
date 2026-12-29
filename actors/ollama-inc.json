@@ -1,0 +1,25 @@
+{
+  "id": "ollama-inc",
+  "name": "Ollama Inc.",
+  "type": "company",
+  "country": null,
+  "summary": "Company behind Ollama.",
+  "role": "Ollama, a runtime with its own model library (MIT); optional cloud models.",
+  "people": "Jeff Morgan, founder and CEO; Michael Chiang, co-founder",
+  "actors": [],
+  "tools": [
+    "runtimes/ollama"
+  ],
+  "funding": "65 million dollar Series B led by Theory Ventures (09.07.2026); 88 million in total.",
+  "wikipedia": {
+    "label": "Wikipedia: Ollama (software)",
+    "url": "https://en.wikipedia.org/wiki/Ollama"
+  },
+  "sources": [
+    {
+      "label": "TechCrunch, 09.07.2026",
+      "url": "https://techcrunch.com/2026/07/09/popular-open-source-ai-developer-tool-ollama-raises-65m-grows-to-nearly-9m-users/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

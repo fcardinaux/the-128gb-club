@@ -1,0 +1,30 @@
+{
+  "id": "nous-research",
+  "name": "Nous Research",
+  "type": "company",
+  "country": null,
+  "summary": "AI research company, maker of Hermes Agent.",
+  "role": "Hermes Agent (MIT) and open models; paid service Nous Portal.",
+  "people": "Founded in 2023 by Jeffrey Quesnelle, Karan Malhotra, Ryan Teknium and Shivani Mitra",
+  "actors": [],
+  "tools": [
+    "agents/hermes-agent"
+  ],
+  "funding": "90 million dollar Series B led by Robot Ventures, at 1.5 billion dollars (07.10.2026).",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://nousresearch.com"
+    },
+    {
+      "label": "SiliconANGLE, 07.10.2026",
+      "url": "https://siliconangle.com/2026/10/07/nvidia-samsung-back-90m-round-for-ai-agent-startup-nous-research/"
+    },
+    {
+      "label": "TechCrunch, 13.07.2026",
+      "url": "https://techcrunch.com/?p=3141670"
+    }
+  ],
+  "checked": "2026-12-29"
+}

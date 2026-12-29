@@ -1,0 +1,32 @@
+{
+  "id": "anomaly",
+  "name": "Anomaly",
+  "type": "company",
+  "country": null,
+  "summary": "Company behind opencode and the Blood programming language.",
+  "role": "opencode (coding agent, MIT); [Blood](https://github.com/anomalyco/blood), a language compiled to native code and WebAssembly (MIT, \"early pre-alpha\"); also SST and OpenTUI.",
+  "people": "Jay V, co-founder and CEO; Frank Wang, co-founder and CTO; Dax Raad, co-founder",
+  "actors": [
+    "dax-raad"
+  ],
+  "tools": [
+    "agents/opencode"
+  ],
+  "funding": "A round of undisclosed amount after the launch of opencode.",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "press page",
+      "url": "https://opencode.ai/press"
+    },
+    {
+      "label": "Blood repository",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "label": "Tech Funding News, 13.01.2026",
+      "url": "https://techfundingnews.com/opencode-the-background-story-on-the-most-popular-open-source-coding-agent-in-the-world/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

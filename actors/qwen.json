@@ -1,0 +1,25 @@
+{
+  "id": "qwen",
+  "name": "Qwen (Alibaba)",
+  "type": "company",
+  "country": "China",
+  "summary": "Model team of Alibaba.",
+  "role": "Publisher of the Qwen models, most of them with open weights, often under Apache 2.0.",
+  "people": "Zhou Jingren, head of the Tongyi Lab (as of March 2026)",
+  "actors": [
+    "junyang-lin"
+  ],
+  "tools": [],
+  "funding": "Part of Alibaba.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Qwen"
+  },
+  "sources": [
+    {
+      "label": "Pandaily, 05.03.2026",
+      "url": "https://pandaily.com/alibaba-approves-qwen-lead-lin-junyang-s-resignation-cto-zhou-jingren-assumes-control-deep-mind-s-zhou-hao-joins"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "claude",
+  "name": "Claude",
+  "type": "ai",
+  "country": null,
+  "summary": "Family of AI models by Anthropic, first released in March 2023; proprietary, so not a model that runs on a 128 GB machine.",
+  "role": "Listed for transparency: Claude, through the Claude Code agent, researched and drafted a large part of this repository, this page included, under the direction of its author.",
+  "actors": [
+    "anthropic"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+  },
+  "sources": [
+    {
+      "label": "commits of this repository",
+      "url": "https://github.com/fcardinaux/the-128gb-club/commits/main"
+    }
+  ],
+  "checked": "2026-12-29"
+}

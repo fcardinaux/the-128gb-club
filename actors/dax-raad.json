@@ -1,0 +1,23 @@
+{
+  "id": "dax-raad",
+  "name": "Dax Raad",
+  "type": "person",
+  "country": null,
+  "summary": "Programmer, co-founder of Anomaly.",
+  "role": "One of the authors of opencode.",
+  "actors": [
+    "anomaly"
+  ],
+  "tools": [
+    "agents/opencode"
+  ],
+  "funding": null,
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "Tech Funding News, 13.01.2026",
+      "url": "https://techfundingnews.com/opencode-the-background-story-on-the-most-popular-open-source-coding-agent-in-the-world/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

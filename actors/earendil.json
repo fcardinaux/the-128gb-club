@@ -1,0 +1,30 @@
+{
+  "id": "earendil",
+  "name": "Earendil",
+  "type": "company",
+  "country": null,
+  "summary": "Public benefit corporation founded in 2025, maker of Pi.",
+  "role": "Pi (coding agent) and Pi Roam (shared workspace), both MIT; paid service Radius.",
+  "people": "Armin Ronacher; Mario Zechner, author of Pi, since April 2026",
+  "actors": [
+    "mario-zechner",
+    "armin-ronacher"
+  ],
+  "tools": [
+    "agents/pi",
+    "agents/pi-roam"
+  ],
+  "funding": "25 million dollar seed round, led by USV, Accel and Balderton (21.12.2026).",
+  "wikipedia": null,
+  "sources": [
+    {
+      "label": "announcement, 21.12.2026",
+      "url": "https://earendil.com/posts/announcing-roam-and-seed/"
+    },
+    {
+      "label": "Ronacher, 08.04.2026",
+      "url": "https://lucumr.pocoo.org/2026/4/8/mario-and-earendil/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

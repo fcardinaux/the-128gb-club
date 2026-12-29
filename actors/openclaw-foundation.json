@@ -1,0 +1,30 @@
+{
+  "id": "openclaw-foundation",
+  "name": "OpenClaw Foundation",
+  "type": "foundation",
+  "country": "United States",
+  "summary": "Independent non-profit (501(c)(3)) in charge of OpenClaw.",
+  "role": "Develops OpenClaw (MIT) in the open.",
+  "actors": [
+    "peter-steinberger"
+  ],
+  "tools": [
+    "agents/openclaw"
+  ],
+  "funding": "Donations; OpenAI is one of the donors.",
+  "wikipedia": {
+    "label": "Wikipedia: OpenClaw",
+    "url": "https://en.wikipedia.org/wiki/OpenClaw"
+  },
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://openclaw.ai"
+    },
+    {
+      "label": "Steinberger, 14.02.2026",
+      "url": "https://steipete.me/posts/2026/openclaw"
+    }
+  ],
+  "checked": "2026-12-29"
+}

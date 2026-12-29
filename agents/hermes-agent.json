@@ -32,7 +32,7 @@
     "text": "Ollama, llama.cpp, LM Studio, any OpenAI-compatible endpoint; at least 64,000 tokens of context"
   },
   "maintainers": "Nous Research",
-  "funding": "Not found; Nous Research sells a subscription (Nous Portal)",
+  "funding": "90 million dollar Series B led by Robot Ventures, 07.10.2026 ([SiliconANGLE](https://siliconangle.com/2026/10/07/nvidia-samsung-back-90m-round-for-ai-agent-startup-nous-research/)); sells a subscription (Nous Portal)",
   "data": "Skills from its Skills Hub. Update by command (`hermes update`). General telemetry: not found; requests to Nous Portal carry a client and version tag",
   "advisories": "4: 3 high, 1 moderate. Latest: [GHSA-jhq9-2fj9-wjvq](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-jhq9-2fj9-wjvq), high, 16.12.2026 (file overwrite through the dashboard)",
   "sources": [

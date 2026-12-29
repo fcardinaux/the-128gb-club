@@ -1,0 +1,27 @@
+{
+  "id": "anthropic",
+  "name": "Anthropic",
+  "type": "company",
+  "country": "United States",
+  "summary": "AI company and public benefit corporation, developer of the Claude models.",
+  "role": "Its models are proprietary, without open weights. Author of the Model Context Protocol (MCP), which many local agents use, given to the Agentic AI Foundation.",
+  "people": "Founded in 2021 by former OpenAI employees, among them Dario Amodei, CEO, and Daniela Amodei, president",
+  "actors": [
+    "claude",
+    "agentic-ai-foundation",
+    "awni-hannun"
+  ],
+  "tools": [],
+  "funding": "Listed on Nasdaq since 19.11.2026.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  "sources": [
+    {
+      "label": "company page",
+      "url": "https://www.anthropic.com/company"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "liang-wenfeng",
+  "name": "Liang Wenfeng",
+  "type": "person",
+  "country": "China",
+  "summary": "Entrepreneur, co-founder of the hedge fund High-Flyer.",
+  "role": "Founder and CEO of DeepSeek.",
+  "actors": [
+    "deepseek"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng"
+  },
+  "sources": [
+    {
+      "label": "The Next Web, 16.06.2026",
+      "url": "https://thenextweb.com/news/deepseek-closes-7bn-plus-round-with-an-unusual-structure"
+    }
+  ],
+  "checked": "2026-12-29"
+}

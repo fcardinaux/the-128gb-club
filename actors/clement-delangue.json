@@ -1,0 +1,24 @@
+{
+  "id": "clement-delangue",
+  "name": "Clément Delangue",
+  "type": "person",
+  "country": "France",
+  "summary": "Entrepreneur.",
+  "role": "Co-founder and CEO of Hugging Face.",
+  "actors": [
+    "hugging-face"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cl%C3%A9ment_Delangue"
+  },
+  "sources": [
+    {
+      "label": "Hugging Face on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+    }
+  ],
+  "checked": "2026-12-29"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "type": "company",
+  "country": "United States",
+  "summary": "Company behind the Hub, where most open models are published, and the Transformers library.",
+  "role": "Hosts the models; employs the llama.cpp team since February 2026.",
+  "people": "Founded in 2016 by Clément Delangue (CEO), Julien Chaumond (CTO) and Thomas Wolf (CSO)",
+  "actors": [
+    "clement-delangue",
+    "georgi-gerganov"
+  ],
+  "tools": [
+    "runtimes/llama.cpp"
+  ],
+  "funding": "Nvidia agreed to buy it for about 12.9 billion dollars (03.09.2026); closing expected in the first half of 2027. Nvidia says that it \"will remain an open platform\".",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+  },
+  "sources": [
+    {
+      "label": "Nvidia, 03.09.2026",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "label": "Simon Willison, 20.02.2026",
+      "url": "https://simonwillison.net/2026/Feb/20/ggmlai-joins-hugging-face/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

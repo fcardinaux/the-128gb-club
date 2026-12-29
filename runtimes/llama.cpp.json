@@ -27,7 +27,7 @@
     ],
     "text": "GGUF; script to convert Hugging Face models"
   },
-  "maintainers": "`ggml-org`",
+  "maintainers": "`ggml-org`; its core team works at Hugging Face since 20.02.2026 ([Simon Willison](https://simonwillison.net/2026/Feb/20/ggmlai-joins-hugging-face/))",
   "funding": "Not found",
   "data": "Models from Hugging Face when asked (`-hf`). Telemetry and automatic update: not found",
   "advisories": "13: 2 critical, 6 high, 4 moderate, 1 low. Latest: [GHSA-j8rj-fmpv-wcxw](https://github.com/ggml-org/llama.cpp/security/advisories/GHSA-j8rj-fmpv-wcxw), critical, 26.03.2026 (RPC backend). The security policy advises against the RPC backend and `llama-server` on an untrusted network; private disclosure is disabled \"until further notice\"",

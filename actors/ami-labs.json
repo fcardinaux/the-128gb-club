@@ -1,0 +1,29 @@
+{
+  "id": "ami-labs",
+  "name": "AMI Labs",
+  "type": "company",
+  "country": "France",
+  "summary": "Advanced Machine Intelligence: research company building world models, which learn from video and sensors rather than mainly from text.",
+  "role": "Announces open publications and open-source code; open weights: not found.",
+  "people": "Yann LeCun, executive chairman; Alexandre LeBrun, CEO",
+  "actors": [
+    "yann-lecun"
+  ],
+  "tools": [],
+  "funding": "1.03 billion dollars raised, announced in March 2026.",
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Advanced_Machine_Intelligence_Labs"
+  },
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://amilabs.xyz"
+    },
+    {
+      "label": "TechCrunch, 09.03.2026",
+      "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+    }
+  ],
+  "checked": "2026-12-29"
+}

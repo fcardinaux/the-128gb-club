@@ -1,0 +1,24 @@
+{
+  "id": "arthur-mensch",
+  "name": "Arthur Mensch",
+  "type": "person",
+  "country": "France",
+  "summary": "Researcher and entrepreneur, formerly at DeepMind.",
+  "role": "Co-founder and CEO of Mistral AI.",
+  "actors": [
+    "mistral-ai"
+  ],
+  "tools": [],
+  "funding": null,
+  "wikipedia": {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Mensch"
+  },
+  "sources": [
+    {
+      "label": "about Mistral",
+      "url": "https://mistral.ai/about"
+    }
+  ],
+  "checked": "2026-12-29"
+}
