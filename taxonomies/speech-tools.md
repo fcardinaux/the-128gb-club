@@ -1,7 +1,7 @@
 # Taxonomy of local AI speech and voice tools
 
 Research of 15 November 2026, metadata and user feedback only. Companion of `image-tools.md` and `music-tools.md`.
-"Covered by documented models?" tells whether the task is already covered by models with a record in [`../model-comparison.md`](../model-comparison.md): speech recognition (Qwen3-ASR, Qwen3-ForcedAligner, VibeVoice-ASR, Voxtral Mini Realtime, Whisper large-v3-turbo) and 19 speech synthesis models.
+"Covered by documented models?" tells whether the task is already covered by models with a record in [`../model-comparison.md`](../model-comparison.md): speech recognition (Qwen3-ASR, Qwen3-ForcedAligner, VibeVoice-ASR, Voxtral Mini Realtime, Whisper large-v3-turbo, TinyASR) and 19 speech synthesis models.
 "Licence and format pitfalls" assume a strict policy: Apache 2.0 or MIT licences, safetensors or GGUF weights, no gated repository.
 Language notes focus on English, French, German and Italian.
 **Reddit could not be read**. Licences, gating, sizes and commits come from the Hugging Face API, read on 15.11.2026; commits are the first 12 characters.
@@ -23,7 +23,7 @@ Language notes focus on English, French, German and Italian.
 | # | Category → sub-tasks | Typical uses | Covered by documented models? | Licence and format pitfalls |
 |---|---|---|---|---|
 | 1 | **Transcription (ASR)** → files, long audio, multilingual, punctuation | Meetings, interviews, voice notes, subtitles | **Yes** (Qwen3-ASR, Whisper, VibeVoice-ASR, Voxtral) | NVIDIA Parakeet and Canary: CC BY 4.0; Kyutai STT: CC BY 4.0; SenseVoice: custom licence and `.pt` |
-| 2 | **Streaming and small on-device ASR** → live captions, dictation, low memory | Dictation, live captions | Partly (Voxtral Realtime) | Parakeet, the most praised dictation model, is CC BY 4.0; Moonshine tokenizer licence questioned |
+| 2 | **Streaming and small on-device ASR** → live captions, dictation, low memory | Dictation, live captions | **Yes** (Voxtral Realtime, TinyASR) | Parakeet, the most praised dictation model, is CC BY 4.0; Moonshine tokenizer licence questioned |
 | 3 | **Word timestamps and forced alignment** | Subtitles, karaoke, editing audio by text | **Yes** (Qwen3-ForcedAligner) | MMS aligner: CC BY-NC |
 | 4 | **Speaker diarisation** → who spoke when, overlap | Meetings, podcasts, interviews | Partly (VibeVoice-ASR labels speakers) | pyannote: gated, `.bin`, community-1 is CC BY 4.0; Sortformer: CC BY 4.0 or NVIDIA licence; DiariZen: CC BY-NC. **No compliant standalone model found** |
 | 5 | **Voice activity detection (VAD)** | Skip silence before ASR, voice assistants | No | TEN VAD: Apache 2.0 with extra conditions, ONNX; NVIDIA MarbleNet: NVIDIA licence |
@@ -69,7 +69,7 @@ Algolia API, comments only. Window: since 13.05.2026.
 
 ### 1–3. Transcription, streaming ASR and alignment
 
-Documented: Qwen3-ASR-1.7B (main multilingual model), Qwen3-ForcedAligner-0.6B (word timestamps), VibeVoice-ASR (long audio with speakers), Voxtral Mini 4B Realtime (streaming), Whisper large-v3-turbo (widest runtime support).
+Documented: Qwen3-ASR-1.7B (main multilingual model), Qwen3-ForcedAligner-0.6B (word timestamps), VibeVoice-ASR (long audio with speakers), Voxtral Mini 4B Realtime (streaming), Whisper large-v3-turbo (widest runtime support), TinyASR (very small, phones and browsers; added on 30.12.2026).
 
 | Repo | Licence | Size | Commit | Runtime | Feedback | Verdict |
 |---|---|---|---|---|---|---|

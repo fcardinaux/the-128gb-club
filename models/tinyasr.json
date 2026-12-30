@@ -1,0 +1,200 @@
+{
+  "id": "tinyasr",
+  "name": "TinyASR (Telegram)",
+  "category": "asr",
+  "usage": "Dictation and live transcription on phones, computers and in the browser; very small",
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "text"
+  ],
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "TelegramMessenger/TinyASR"
+    },
+    {
+      "kind": "github",
+      "repo": "dkaraush/tinyasr",
+      "role": "info",
+      "note": "Rust library with a C API and WebAssembly; training code in the Hugging Face repository"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "Apache 2.0",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "checked": "2026-12-30",
+      "note": "GPL-3.0 until 28.12.2026, changed to Apache 2.0 on 29.12.2026 (history of the repository). Older copies and conversions may still be tagged GPL-3.0."
+    },
+    "gated": {
+      "value": false,
+      "source": "https://huggingface.co/api/models/TelegramMessenger/TinyASR",
+      "checked": "2026-12-30"
+    },
+    "publisher": {
+      "value": "Telegram (TelegramMessenger)",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "checked": "2026-12-30"
+    },
+    "release_date": {
+      "value": "2026-12-17",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "checked": "2026-12-30",
+      "note": "Date of the first commit."
+    },
+    "parameters_total_b": {
+      "value": 0.06,
+      "source": "https://dkaraush.github.io/tinyasr/benchmark.html",
+      "checked": "2026-12-30",
+      "note": "About 60 million per language pack; approximate figure from the benchmark page."
+    },
+    "size_gb": {
+      "value": {
+        "one INT4 language pack (French and German)": 0.03,
+        "all 38 INT4 packs": 1.35,
+        "one float32 checkpoint (French and German)": 0.25,
+        "whole repository": 11.4
+      },
+      "source": "Hugging Face API, file sizes",
+      "checked": "2026-12-30"
+    },
+    "formats": {
+      "value": "own INT4 format (.tzf.gz) for the runtime; safetensors (float32 checkpoints)",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "checked": "2026-12-30",
+      "note": "Third-party GGUF, MLX, ONNX and CoreML conversions exist (not checked)."
+    },
+    "languages": {
+      "value": "75 according to the README, in 38 packs; includes en, fr, de, it",
+      "source": "https://github.com/dkaraush/tinyasr",
+      "checked": "2026-12-30",
+      "note": "The Hugging Face card lists 74 language codes. One pack covers one or a few languages (French and German together; English with Russian and Ukrainian)."
+    },
+    "runtimes": {
+      "value": "the publisher's Rust library (C API, WebAssembly for browsers), with kernels for Apple silicon",
+      "source": "https://github.com/dkaraush/tinyasr",
+      "checked": "2026-12-30",
+      "note": "Live transcription with a second, more accurate pass, word timestamps, punctuation, voice detection (Silero). No speaker separation mentioned."
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2026-12-30"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2026-12-30",
+      "scope": "Released on 17.12.2026; comments since the release. Sources: Hacker News (first 20 of 96 search hits: four posts about the model, no user report), Hugging Face discussions (4 of 14 read), GitHub issues (first page of titles, 3 read), one published test. **Reddit not read**.",
+      "summary": "Remarkably small and fast, made for dictation. In the publisher's own benchmark (FLEURS, word error rate), it is behind larger open models in English (7.8 %, against 3.4 % for Qwen3-ASR-1.7B and 4.7 % for Whisper large-v3-turbo) and behind Apple Speech in English, French (8.8 % against 7.1 %) and German (7.7 % against 6.8 %); it does better than Apple and Google's on-device engines in most less common languages. Recent bugs: words lost after a pause or in fast speech.",
+      "feedback": "thin",
+      "verdict": "About 35 MB per language pack, very fast; less accurate than larger models in English, young and still buggy"
+    },
+    "speed": [
+      {
+        "machine": "M5 Pro",
+        "runtime": "publisher's library, 4 threads",
+        "quantisation": "INT4",
+        "value": "about 155× real time (publisher)",
+        "measured_by": "web",
+        "url": "https://github.com/dkaraush/tinyasr",
+        "date": "2026-12-30"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "Ten FLEURS clips in each of 12 languages: 6.1 % word errors on average, against 4.8 % for Cohere Nano and 9.8 % for Qwen3-ASR 0.6B; first in Polish, Chinese and Vietnamese; 57× real time on four processor cores ([JP Caparas, 30.12.2026](https://news.sulat.com/2026/12/30/telegram-tinyasr/)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://news.sulat.com/2026/12/30/telegram-tinyasr/",
+          "site": "other",
+          "date": "2026-12-30",
+          "label": "JP Caparas"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "On an 8-core Xeon without GPU, 57× real time with 4 threads and under 100 MiB of additional memory; 9 % word errors on 8 clean English clips, 17.5 % with strong noise; live mode much slower (4.3×) ([chakkdeainews, 30.12.2026](https://huggingface.co/TelegramMessenger/TinyASR/discussions/11)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR/discussions/11",
+          "site": "huggingface",
+          "date": "2026-12-30",
+          "label": "chakkdeainews"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
+      "text": "Arabic, 15 recordings of one speaker: fast, with good voice detection, but English terms are written in Arabic letters ([SMSMy, 28.12.2026](https://huggingface.co/TelegramMessenger/TinyASR/discussions/5)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR/discussions/5",
+          "site": "huggingface",
+          "date": "2026-12-28",
+          "label": "SMSMy"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "In file mode, speech after a pause can be lost; seen on macOS and Debian ([m0nty81, 30.12.2026](https://github.com/dkaraush/tinyasr/issues/107)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://github.com/dkaraush/tinyasr/issues/107",
+          "site": "github",
+          "date": "2026-12-30",
+          "label": "m0nty81"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Fast speech: no words for long stretches with beam search, while the simpler greedy mode works; on an M-series Mac ([kessenma, 29.12.2026](https://github.com/dkaraush/tinyasr/issues/91)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://github.com/dkaraush/tinyasr/issues/91",
+          "site": "github",
+          "date": "2026-12-29",
+          "label": "kessenma"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Arabic: 4.5 % word errors on FLEURS, but 16.9 % on colloquial Egyptian sentences ([mahmoudangelovic, 27.12.2026](https://github.com/dkaraush/tinyasr/issues/44)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://github.com/dkaraush/tinyasr/issues/44",
+          "site": "github",
+          "date": "2026-12-27",
+          "label": "mahmoudangelovic"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Chinese song lyrics almost entirely wrong; the developer answers that the models are trained for dictation, not songs ([sunnyboxs, 26.12.2026](https://huggingface.co/TelegramMessenger/TinyASR/discussions/2)).",
+      "searched": "2026-12-30",
+      "refs": [
+        {
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR/discussions/2",
+          "site": "huggingface",
+          "date": "2026-12-26",
+          "label": "sunnyboxs"
+        }
+      ]
+    }
+  ]
+}
