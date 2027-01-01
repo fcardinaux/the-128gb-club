@@ -1,0 +1,167 @@
+{
+  "id": "neutts-mini-1",
+  "name": "NeuTTS Mini 1 (Neuphonic)",
+  "category": "tts",
+  "usage": "Speech synthesis on phones and computers without a GPU: very small, nine languages, voice cloning",
+  "inputs": [
+    "text",
+    "audio"
+  ],
+  "outputs": [
+    "audio"
+  ],
+  "sources": [
+    {
+      "kind": "huggingface",
+      "repo": "neuphonic/neutts-mini-1"
+    },
+    {
+      "kind": "github",
+      "repo": "neuphonic/neutts",
+      "role": "info",
+      "note": "Python, Swift, Android and C libraries"
+    }
+  ],
+  "facts": {
+    "licence": {
+      "value": "NeuTTS Open License 1.1 (custom)",
+      "source": "https://github.com/neuphonic/neutts/blob/main/LICENSE",
+      "checked": "2027-01-01",
+      "note": "Research and limited commercial use are free. Commercial use, generated audio included, is not licensed for an entity with an annual revenue of 1 million US dollars or more. Bundled parts: voice encoder and parts of Qwen3-TTS under Apache 2.0, Japanese dictionary under BSD 3-Clause."
+    },
+    "gated": {
+      "value": true,
+      "source": "https://huggingface.co/api/models/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01",
+      "note": "Automatic approval after accepting the licence and giving affiliation and role; the download needs a Hugging Face token."
+    },
+    "publisher": {
+      "value": "Neuphonic",
+      "source": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01"
+    },
+    "release_date": {
+      "value": "2026-12-15",
+      "source": "https://huggingface.co/api/models/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01",
+      "note": "Date the repository was created."
+    },
+    "parameters_total_b": {
+      "value": 0.05,
+      "source": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01",
+      "note": "Speech model about 37 million, audio decoder about 10.7 million."
+    },
+    "size_gb": {
+      "value": {
+        "speech model and decoder (Q8_0)": 0.08,
+        "voice encoder, for cloning only": 0.05,
+        "whole repository": 0.41
+      },
+      "source": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01"
+    },
+    "formats": {
+      "value": "GGUF (Q8_0); Core ML folders for the Apple Neural Engine",
+      "source": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "checked": "2027-01-01",
+      "note": "The GGUF files are run by the publisher's own engine; llama.cpp is not mentioned for this model."
+    },
+    "languages": {
+      "value": "9: en, fr, de, es, pt, it, ko, zh, ja; three French voices",
+      "source": "https://github.com/neuphonic/neutts",
+      "checked": "2027-01-01",
+      "note": "The model card gives no error figure for French."
+    },
+    "runtimes": {
+      "value": "the publisher's engine: Python package neutts, Swift, Android, C library; processor or Apple Neural Engine",
+      "source": "https://github.com/neuphonic/neutts",
+      "checked": "2027-01-01",
+      "note": "Apple silicon with macOS 13 or later, Linux, Windows. No MLX or ONNX version mentioned. At most 30 seconds of speech per call. The Python library sends anonymous usage counts unless NEUTTS_TELEMETRY=0 is set."
+    },
+    "fits_128gb": {
+      "value": true,
+      "source": "size_gb",
+      "checked": "2027-01-01"
+    }
+  },
+  "appraisals": {
+    "web": {
+      "searched": "2027-01-01",
+      "scope": "Released on 15.12.2026; comments since the release. Sources: Hacker News (no comment found), Hugging Face discussions (4 listed, 2 read), GitHub issues (first page of open issues, 2 on this model read), one published test. **Reddit not read**.",
+      "summary": "Very small and fast without a GPU, with cloning included. The publisher claims first place on the Open TTS Leaderboard (23.12.2026) with 2.4 % errors on average over nine languages with the built-in voices; that measures whether the words are understood, not whether the voice sounds natural. One independent test in English confirms the low memory use and good intelligibility. Reported problems: some English words mispronounced, Chinese voices unreliable on English text. No user report found for French, German or Italian.",
+      "feedback": "thin",
+      "verdict": "About 80 MB, fast without a GPU, nine languages and cloning; custom licence, gated, French quality untested by users"
+    },
+    "speed": [
+      {
+        "machine": "cloud server (GCP n2-standard-16), no GPU",
+        "runtime": "neutts 2.1.0, 4 threads",
+        "quantisation": "Q8_0",
+        "value": "about 17× real time, first audio after 29 ms",
+        "measured_by": "web",
+        "url": "https://computingforgeeks.com/run-neutts-mini-1-locally/",
+        "date": "2026-12-31"
+      },
+      {
+        "machine": "cloud server (GCP n2-standard-16), no GPU",
+        "runtime": "neutts 2.1.0, 8 threads",
+        "quantisation": "Q8_0",
+        "value": "about 24× real time, first audio after 20 ms",
+        "measured_by": "web",
+        "url": "https://computingforgeeks.com/run-neutts-mini-1-locally/",
+        "date": "2026-12-31"
+      },
+      {
+        "machine": "43 Android phones (median)",
+        "runtime": "publisher's library",
+        "quantisation": "Q8_0",
+        "value": "about 10× real time, first audio after 47 ms (publisher)",
+        "measured_by": "web",
+        "url": "https://github.com/neuphonic/neutts",
+        "date": "2027-01-01"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "sentiment": "positive",
+      "text": "English only, on a server without GPU: under 300 MiB of memory, and one word wrong out of 204 when the audio was transcribed back with Whisper small ([Josphat Mutai, 31.12.2026](https://computingforgeeks.com/run-neutts-mini-1-locally/)).",
+      "searched": "2027-01-01",
+      "refs": [
+        {
+          "url": "https://computingforgeeks.com/run-neutts-mini-1-locally/",
+          "site": "blog",
+          "date": "2026-12-31",
+          "label": "Josphat Mutai"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "Several English words mispronounced, which the older NeuTTS Nano reads correctly; also reports that the Python library still contacts an outside server with telemetry turned off (no trace given, no answer from the publisher on this point) ([sirovub, 27.12.2026](https://huggingface.co/neuphonic/neutts-mini-1/discussions/2)).",
+      "searched": "2027-01-01",
+      "refs": [
+        {
+          "url": "https://huggingface.co/neuphonic/neutts-mini-1/discussions/2",
+          "site": "huggingface",
+          "date": "2026-12-27",
+          "label": "sirovub"
+        }
+      ]
+    },
+    {
+      "sentiment": "negative",
+      "text": "English text read by the built-in Chinese voices starts with unrelated speech and is cut off at the end; English voices are not affected ([YSSYHS, 25.12.2026](https://github.com/neuphonic/neutts/issues/143)).",
+      "searched": "2027-01-01",
+      "refs": [
+        {
+          "url": "https://github.com/neuphonic/neutts/issues/143",
+          "site": "github",
+          "date": "2026-12-25",
+          "label": "YSSYHS"
+        }
+      ]
+    }
+  ]
+}

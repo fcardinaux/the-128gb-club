@@ -1,0 +1,64 @@
+{
+  "id": "mlx-lm",
+  "kind": "training",
+  "name": "mlx-lm (fine-tuning)",
+  "command": "mlx_lm.lora",
+  "use": "Adapt a language model to new data on a Mac, from the command line, with examples in JSONL files or a Hugging Face dataset. The same package also runs the models: see [its runtime record](https://github.com/fcardinaux/the-128gb-club/blob/main/runtimes/mlx-lm.json)",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT (copyright Apple Inc.)"
+  },
+  "version": {
+    "text": "0.32.2",
+    "date": "2026-10-16"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux"
+    ],
+    "text": "Apple silicon; Python 3.11 or later. The package also has Linux options (CUDA, CPU), but the pages read describe no training there. Example given for a Mac with 32 GB: Mistral 7B, 4 layers, one example at a time, about 250 tokens per second on an M1 Max (authors' figure)"
+  },
+  "trains": {
+    "tags": [
+      "Language models"
+    ],
+    "text": "Language models only"
+  },
+  "methods": {
+    "tags": [
+      "LoRA or QLoRA",
+      "Full training or fine-tuning"
+    ],
+    "text": "LoRA (default), DoRA, full fine-tuning; QLoRA when the model is already quantised. Reinforcement or preference learning: not found"
+  },
+  "frameworks": {
+    "tags": [
+      "MLX"
+    ],
+    "text": "MLX. The documentation names Mistral, Llama, Phi-2, Mixtral, Qwen2, Gemma, OLMo, MiniCPM and InternLM2. Export to GGUF only for Mistral, Mixtral and Llama types, in fp16"
+  },
+  "maintainers": "`ml-explore`; a maintainer wrote on 10.09.2026 that a new team was being built and that development would be \"slow for a long while\" ([discussion](https://github.com/ml-explore/mlx-lm/discussions/1411))",
+  "funding": "Not found",
+  "data": "Models and datasets from Hugging Face when named. Uploads only with `--upload-repo`; training reports go to Weights & Biases or SwanLab only with `--report-to`. Telemetry: not found",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/ml-explore/mlx-lm"
+    },
+    {
+      "label": "fine-tuning guide",
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/ml-explore/mlx-lm/releases"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/ml-explore/mlx-lm/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

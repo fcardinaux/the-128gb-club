@@ -2,13 +2,13 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "software.schema.json",
   "title": "Software record",
-  "description": "One runtime or one agent: facts read in its official pages. One file per tool in runtimes/ or agents/. Texts may contain Markdown links and `code`; tags are what a reader can filter on.",
+  "description": "One runtime, one agent or one training tool: facts read in its official pages. One file per tool in runtimes/, agents/ or training/. Texts may contain Markdown links and `code`; tags are what a reader can filter on.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "kind", "name", "use", "licence", "version", "platforms", "maintainers", "funding", "data", "advisories", "sources", "checked"],
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$", "description": "Same as the file name without .json" },
-    "kind": { "enum": ["runtime", "agent"] },
+    "kind": { "enum": ["runtime", "agent", "training"] },
     "name": { "type": "string", "minLength": 1 },
     "command": { "type": "string", "description": "Command name, when it differs from the name" },
     "use": { "$ref": "#/$defs/text", "description": "What it is for" },
@@ -51,6 +51,30 @@
         "text": { "$ref": "#/$defs/text" }
       }
     },
+    "trains": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Training tools only: kinds of models it trains, or of data it labels, with an official example, guide or statement; one or several. Image recognition: classification, detection, segmentation",
+      "properties": {
+        "tags": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["Language models", "Image recognition", "Image generation", "Video", "Speech and sound", "Tables", "Time series", "3D"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "methods": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Training tools only: training methods, or preparation of the data, stated by the project",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["LoRA or QLoRA", "Full training or fine-tuning", "Reinforcement or preference learning", "Federated learning", "Data labelling"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "frameworks": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Training tools only: machine-learning frameworks it works with",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["PyTorch", "TensorFlow", "JAX", "scikit-learn", "XGBoost", "Hugging Face", "MLX"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
     "maintainers": { "$ref": "#/$defs/text" },
     "funding": { "$ref": "#/$defs/text" },
     "data": { "$ref": "#/$defs/text", "description": "What it downloads or sends" },
@@ -69,8 +93,15 @@
   "allOf": [
     {
       "if": { "properties": { "kind": { "const": "runtime" } } },
-      "then": { "required": ["formats"], "properties": { "uses": false, "local_models": false } },
-      "else": { "required": ["uses", "local_models"], "properties": { "formats": false, "speeds": false } }
+      "then": { "required": ["formats"], "properties": { "uses": false, "local_models": false, "frameworks": false, "methods": false, "trains": false } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "agent" } } },
+      "then": { "required": ["uses", "local_models"], "properties": { "formats": false, "speeds": false, "frameworks": false, "methods": false, "trains": false } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "training" } } },
+      "then": { "required": ["trains", "methods", "frameworks"], "properties": { "uses": false, "local_models": false, "formats": false, "speeds": false } }
     }
   ],
   "$defs": {

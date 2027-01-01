@@ -4,7 +4,8 @@
   "type": "company",
   "fields": [
     "agents",
-    "labelling"
+    "labelling",
+    "training"
   ],
   "country": "United States",
   "summary": "Computer-vision company in Mountain View, founded in 2017.",
@@ -13,7 +14,9 @@
   "actors": [
     "andrew-ng"
   ],
-  "tools": [],
+  "tools": [
+    "training/landinglens"
+  ],
   "funding": "Series A led by McRock Capital (November 2021), 57 million dollars according to Wikipedia's page on Andrew Ng.",
   "wikipedia": null,
   "sources": [

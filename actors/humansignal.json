@@ -3,13 +3,16 @@
   "name": "HumanSignal",
   "type": "company",
   "fields": [
-    "labelling"
+    "labelling",
+    "training"
   ],
   "country": null,
   "summary": "Company behind Label Studio, founded in 2019.",
   "role": "Label Studio (Apache 2.0), a tool to label images, text, sound and video, which can be installed locally.",
   "actors": [],
-  "tools": [],
+  "tools": [
+    "training/label-studio"
+  ],
   "funding": "30 million dollars raised, from Redpoint Ventures, Unusual Ventures, Bow Capital and Swift Ventures.",
   "wikipedia": null,
   "sources": [

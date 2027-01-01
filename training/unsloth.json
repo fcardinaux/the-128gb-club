@@ -1,0 +1,82 @@
+{
+  "id": "unsloth",
+  "kind": "training",
+  "name": "Unsloth",
+  "use": "Fine-tune open models on one machine, from Python or a graphical application (Desktop, Studio); also runs models",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0 for the core package; AGPL-3.0 for Unsloth Desktop and the Studio interface"
+  },
+  "version": {
+    "text": "0.1.945-beta",
+    "date": "2026-12-31"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "Linux, Windows, macOS 14 or later on Apple silicon (training with MLX). NVIDIA, AMD and Intel graphics processors; without one, much slower and text models only. Python 3.13 recommended. Memory estimates by the publisher, for the graphics card: 14B, 8.5 GB in QLoRA and 33 GB in 16-bit LoRA; 70B, 41 GB and 164 GB"
+  },
+  "trains": {
+    "tags": [
+      "Language models",
+      "Image generation",
+      "Video",
+      "Speech and sound"
+    ],
+    "text": "Language models, including those that read images and video; speech synthesis and recognition; embedding models; adapters (LoRA) for image and video generation. On a Mac, embedding models are not supported; for speech, image and video generation, not checked"
+  },
+  "methods": {
+    "tags": [
+      "LoRA or QLoRA",
+      "Full training or fine-tuning",
+      "Reinforcement or preference learning"
+    ],
+    "text": "LoRA, QLoRA, full fine-tuning, continued pretraining, GRPO, DPO, ORPO, KTO. On a Mac: the same, without PPO, reward models or embedding models. A GGUF file cannot be trained directly with MLX"
+  },
+  "frameworks": {
+    "tags": [
+      "PyTorch",
+      "Hugging Face",
+      "MLX"
+    ],
+    "text": "PyTorch and Hugging Face TRL; MLX on Apple silicon"
+  },
+  "maintainers": "Daniel Han, Michael Han and the Unsloth team; repository created on 29.11.2023, about 86,400 stars on 01.01.2027",
+  "funding": "[Y Combinator](https://www.ycombinator.com/companies/unsloth-ai) (summer 2024); amounts: not found",
+  "data": "Models from Hugging Face. The server listens on the local machine by default, with its tools switched on; a Cloudflare tunnel only on request. Telemetry: not found in the pages read",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "label": "requirements",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements"
+    },
+    {
+      "label": "fine-tuning on a Mac",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/fine-tune-on-mac"
+    },
+    {
+      "label": "security",
+      "url": "https://unsloth.ai/docs/new/studio/security"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/unslothai/unsloth/releases"
+    },
+    {
+      "label": "documentation index",
+      "url": "https://unsloth.ai/docs/llms.txt"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/unslothai/unsloth/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

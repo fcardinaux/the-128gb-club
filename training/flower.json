@@ -1,0 +1,84 @@
+{
+  "id": "flower",
+  "kind": "training",
+  "name": "Flower",
+  "command": "flwr",
+  "use": "Federated learning: several sites or devices train one shared model without gathering their data. An optional package simulates the sites",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "1.47.0",
+    "date": "2026-12-17"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux"
+    ],
+    "text": "Linux and macOS, Python 3.11 or later. Examples exist for Android and iOS devices. Windows: not stated"
+  },
+  "trains": {
+    "tags": [
+      "Language models",
+      "Image recognition",
+      "Speech and sound",
+      "Tables"
+    ],
+    "text": "Any kind of model, through the framework chosen. Official examples: image classification, medical images, tables, language models, speech classification, robotics"
+  },
+  "methods": {
+    "tags": [
+      "Federated learning"
+    ],
+    "text": "Federated learning; an official example fine-tunes a language model this way"
+  },
+  "frameworks": {
+    "tags": [
+      "PyTorch",
+      "TensorFlow",
+      "JAX",
+      "scikit-learn",
+      "XGBoost",
+      "Hugging Face",
+      "MLX"
+    ],
+    "text": "PyTorch, TensorFlow, JAX, scikit-learn, XGBoost, CatBoost, Hugging Face Transformers, MLX (official example), and others"
+  },
+  "maintainers": "Flower Labs; repository created on 17.02.2020, about 7,300 stars on 01.01.2027",
+  "funding": "20 million US dollars in February 2024, led by Felicis, after 3.6 million led by First Spark Ventures ([announcement](https://flower.ai/blog/2024-02-15-announcing-series-a))",
+  "data": "Usage data unless `FLWR_TELEMETRY_ENABLED=0` is set: version, system, Python, hardware, execution mode and a random identifier; no personal data according to the publisher. Differential privacy and secure aggregation are options to set up",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/flwrlabs/flower"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/flwrlabs/flower/releases"
+    },
+    {
+      "label": "installation",
+      "url": "https://flower.ai/docs/framework/how-to-install-flower.html"
+    },
+    {
+      "label": "telemetry",
+      "url": "https://flower.ai/docs/framework/ref-telemetry.html"
+    },
+    {
+      "label": "MLX example",
+      "url": "https://github.com/flwrlabs/flower/tree/main/examples/quickstart-mlx"
+    },
+    {
+      "label": "examples",
+      "url": "https://flower.ai/docs/examples/"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/flwrlabs/flower/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

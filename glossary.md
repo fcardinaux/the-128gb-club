@@ -18,6 +18,7 @@ The translation columns are left empty when the English term is used as is in th
 | Context window | How many tokens a model can take into account at once. | fenêtre de contexte | Kontextfenster | finestra di contesto |
 | Dense model | Every parameter is used for every token. | modèle dense | dichtes Modell | modello denso |
 | Distillation | Training a small model to imitate a big one. | distillation | Destillation | distillazione |
+| Federated learning | Several sites train one shared model without gathering their data: each trains on its own data and sends only model updates. The updates can still reveal something about the data, hence extra protections. | apprentissage fédéré | föderiertes Lernen | apprendimento federato |
 | Fine-tune | A model trained further from another one, for a task or a language. | affinage, modèle affiné | Feinabstimmung, feinabgestimmtes Modell | fine-tuning, modello affinato |
 | Hallucination | A confident but false answer. | hallucination | Halluzination | allucinazione |
 | Image-text-to-text | Hugging Face label for a model that takes images and text and answers in text (questions on a photo, a chart, a screenshot). Reading text in an image (OCR) is only one of its uses. | image et texte vers texte | Bild und Text zu Text | da immagine e testo a testo |
@@ -133,6 +134,8 @@ The translation columns are left empty when the English term is used as is in th
 | ComfyUI | Node-based application to run image, video and music models. | | | |
 | ditto | macOS copy command that keeps all file attributes. | | | |
 | DwarfStar (`antirez/ds4`) | Runtime by antirez for a short list of models (DeepSeek V4 and others), on Apple silicon, DGX Spark and Strix Halo. | | | |
+| Flower (`flwr`) | Open-source software for federated learning, of Flower Labs ([record](training/flower.json)). | | | |
+| NVIDIA FLARE | NVIDIA's open-source software for federated learning ([record](training/nvidia-flare.json)). | | | |
 | FluidSynth | Plays MIDI with a SoundFont. | | | |
 | Goose | Open-source agent that runs on your machine and uses MCP tools. | | | |
 | Hermes Agent | Open-source personal assistant agent; hermes-webui is a web interface for it. | | | |
@@ -148,7 +151,7 @@ The translation columns are left empty when the English term is used as is in th
 | Hugging Face Hub | The site and service that hosts most open models. | | | |
 | `huggingface_hub` | Python library to read and download from the Hub (`model_info`, `snapshot_download`). | | | |
 | llama.cpp | Reference runtime for GGUF models; `llama-server` gives an API. | | | |
-| Label Studio, CVAT | Open-source tools to label training data: images and video, plus text and sound for Label Studio. | | | |
+| Label Studio, CVAT | Open-source tools to label training data: images, video and sound, plus text and time series for Label Studio, 3D for CVAT (records: [Label Studio](training/label-studio.json), [CVAT](training/cvat.json)). | | | |
 | LM Studio | Desktop application to run LLMs (llama.cpp and MLX). | | | |
 | Maia | Chess engine trained to play like humans of a given rating (CSSLab). | | | |
 | matchering | Automatic mastering against a reference track. | | | |
@@ -222,8 +225,10 @@ Longer entries, with people, funding and sources, are in [`actors.md`](actors.md
 | CC BY-NC | Creative Commons, non-commercial use only. | | | |
 | CC BY-NC-SA | Creative Commons, non-commercial use, derivatives under the same licence. | | | |
 | Commit (revision) | A fixed version of a repository, identified by a hash. Pinning it freezes the version. | commit, révision | Commit, Revision | commit, revisione |
+| Differential privacy | Adds measured noise to results or model updates, so that little can be learned about any one person in the data. | confidentialité différentielle | Differential Privacy | privacy differenziale |
 | Gated repository | A repository that requires an account, a token and accepting conditions before download. | dépôt à accès restreint | zugangsbeschränktes Repository | repository ad accesso limitato |
 | Hash (SHA-256) | A fingerprint of a file; any change gives a different hash. | empreinte | Prüfsumme, Hashwert | impronta, hash |
+| Homomorphic encryption | Encryption that allows calculations on data without decrypting it; slow. | chiffrement homomorphe | homomorphe Verschlüsselung | crittografia omomorfica |
 | MIT | Very short permissive licence. | | | |
 | Pin | Fix a version so that it does not change. | épingler, figer | festlegen | fissare |
 | Responsible use guidelines | Publisher's rules on intended use, referred to by a model card in addition to the licence (e.g. Ai2's). | règles d'usage responsable | Richtlinien zur verantwortungsvollen Nutzung | linee guida per l'uso responsabile |

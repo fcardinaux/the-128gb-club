@@ -4,7 +4,8 @@
   "type": "company",
   "fields": [
     "models",
-    "hardware"
+    "hardware",
+    "training"
   ],
   "country": "United States",
   "summary": "Maker of graphics processors and of the CUDA software.",
@@ -14,7 +15,9 @@
     "jensen-huang",
     "hugging-face"
   ],
-  "tools": [],
+  "tools": [
+    "training/nvidia-flare"
+  ],
   "funding": "Listed on Nasdaq.",
   "wikipedia": {
     "label": "Wikipedia",

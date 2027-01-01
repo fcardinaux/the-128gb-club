@@ -23,7 +23,7 @@ from software_table import day, link, table
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = Path(__file__).resolve().parent / "actor.schema.json"
 TYPES = {"company": "Companies", "foundation": "Foundations", "research": "Research", "person": "People", "ai": "AI"}
-FIELDS = {"models": "Models", "runtimes": "Runtimes and local tools", "agents": "Agents", "research": "Research", "teaching": "Teaching", "video": "Video channels",
+FIELDS = {"models": "Models", "runtimes": "Runtimes and local tools", "agents": "Agents", "training": "Training tools", "research": "Research", "teaching": "Teaching", "video": "Video channels",
           "labelling": "Data labelling", "hardware": "Hardware"}
 INTRO = [
     "# Actors", "",
@@ -73,7 +73,7 @@ def cmd_render() -> int:
     for r in recs:
         del r["_file"]
     names = {r["id"]: r["name"] for r in recs}
-    tools = {f"{d}/{p.stem}": json.loads(p.read_text())["name"] for d in ("agents", "runtimes") for p in (ROOT / d).glob("*.json")}
+    tools = {f"{d}/{p.stem}": json.loads(p.read_text())["name"] for d in ("agents", "runtimes", "training") for p in (ROOT / d).glob("*.json")}
     out = list(INTRO)
     for kind, title in TYPES.items():
         group = [r for r in recs if r["type"] == kind]

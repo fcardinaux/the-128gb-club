@@ -1,0 +1,68 @@
+{
+  "id": "cvat",
+  "kind": "training",
+  "name": "CVAT",
+  "use": "Label images and video for computer vision, in a web page served by one's own machine; prepares the data, does not train by itself",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT for the community edition; some optional models have other licences, non-commercial included. Paid online and Enterprise versions"
+  },
+  "version": {
+    "text": "2.87.0",
+    "date": "2026-12-22"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "Docker, with instructions for Linux (Ubuntu), Windows (WSL2) and macOS. Apple silicon: not stated. Chrome is the only browser supported according to the installation page"
+  },
+  "trains": {
+    "tags": [
+      "Image recognition",
+      "Video",
+      "Speech and sound",
+      "3D"
+    ],
+    "text": "Labels images, video, 3D point clouds and, recently, sound"
+  },
+  "methods": {
+    "tags": [
+      "Data labelling"
+    ],
+    "text": "Data labelling, with optional models that propose labels. Training: not found"
+  },
+  "frameworks": {
+    "tags": [],
+    "text": "Not tied to a framework: more than 20 export formats, among them COCO, YOLO, Pascal VOC and Datumaro"
+  },
+  "maintainers": "CVAT.ai; repository created on 29.06.2018, about 17,400 stars on 01.01.2027",
+  "funding": "Not found",
+  "data": "The README says that no data leaves one's own installation. A local activity log, with user names and addresses, is on by default; a way to switch it off: not found",
+  "advisories": "At least 30 since 2024, about half of them high; the latest, of 23.12.2026, are corrected in 2.87.0",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/cvat-ai/cvat"
+    },
+    {
+      "label": "release 2.87.0",
+      "url": "https://github.com/cvat-ai/cvat/releases/tag/v2.87.0"
+    },
+    {
+      "label": "installation",
+      "url": "https://docs.cvat.ai/docs/administration/community/basics/installation/"
+    },
+    {
+      "label": "analytics",
+      "url": "https://docs.cvat.ai/docs/administration/community/advanced/analytics/"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/cvat-ai/cvat/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

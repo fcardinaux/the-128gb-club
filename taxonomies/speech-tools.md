@@ -1,7 +1,7 @@
 # Taxonomy of local AI speech and voice tools
 
 Research of 15 November 2026, metadata and user feedback only. Companion of `image-tools.md` and `music-tools.md`.
-"Covered by documented models?" tells whether the task is already covered by models with a record in [`../model-comparison.md`](../model-comparison.md): speech recognition (Qwen3-ASR, Qwen3-ForcedAligner, VibeVoice-ASR, Voxtral Mini Realtime, Whisper large-v3-turbo, TinyASR) and 19 speech synthesis models.
+"Covered by documented models?" tells whether the task is already covered by models with a record in [`../model-comparison.md`](../model-comparison.md): speech recognition (Qwen3-ASR, Qwen3-ForcedAligner, VibeVoice-ASR, Voxtral Mini Realtime, Whisper large-v3-turbo, TinyASR) and 20 speech synthesis models.
 "Licence and format pitfalls" assume a strict policy: Apache 2.0 or MIT licences, safetensors or GGUF weights, no gated repository.
 Language notes focus on English, French, German and Italian.
 **Reddit could not be read**. Licences, gating, sizes and commits come from the Hugging Face API, read on 15.11.2026; commits are the first 12 characters.
@@ -28,7 +28,7 @@ Language notes focus on English, French, German and Italian.
 | 4 | **Speaker diarisation** → who spoke when, overlap | Meetings, podcasts, interviews | Partly (VibeVoice-ASR labels speakers) | pyannote: gated, `.bin`, community-1 is CC BY 4.0; Sortformer: CC BY 4.0 or NVIDIA licence; DiariZen: CC BY-NC. **No compliant standalone model found** |
 | 5 | **Voice activity detection (VAD)** | Skip silence before ASR, voice assistants | No | TEN VAD: Apache 2.0 with extra conditions, ONNX; NVIDIA MarbleNet: NVIDIA licence |
 | 6 | **Speech enhancement** → denoise, dereverberate, bandwidth restoration | Noisy recordings, old tapes, calls | No | Many originals are `.pt`/`.ckpt`; no compliant dedicated dereverberation model found |
-| 7 | **Speech synthesis (TTS)** → preset voices, cloning, voice design, long form | Read-aloud, audiobooks, assistants | **Yes** (19 records) | Many strong models are non-commercial or custom (F5-TTS, Fish Audio S2, Higgs, IndexTTS, Spark-TTS, OmniVoice) |
+| 7 | **Speech synthesis (TTS)** → preset voices, cloning, voice design, long form | Read-aloud, audiobooks, assistants | **Yes** (20 records) | Many strong models are non-commercial or custom (F5-TTS, Fish Audio S2, Higgs, IndexTTS, Spark-TTS, OmniVoice, NeuTTS) |
 | 8 | **Voice conversion** → change the voice of a recording | Dubbing your own voice, privacy | No | Seed-VC GPL-3.0; OpenVoice and RVC `.pth`; Vevo CC BY-NC. **Ethics**: never convert to a real person's voice without consent |
 | 9 | **Speech-to-speech conversation** → full duplex, omni models | Voice assistants | No | Moshi weights CC BY 4.0; PersonaPlex NVIDIA licence; LFM audio models custom licence |
 | 10 | **Speech translation** → speech in, translated text or speech out | Travel, meetings, subtitles in another language | No | SeamlessM4T: CC BY-NC and `.pt`; Hibiki: CC BY / CC BY-NC-SA |

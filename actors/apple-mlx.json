@@ -4,7 +4,8 @@
   "type": "company",
   "fields": [
     "runtimes",
-    "hardware"
+    "hardware",
+    "training"
   ],
   "country": "United States",
   "summary": "Machine-learning research team of Apple.",
@@ -14,7 +15,8 @@
     "awni-hannun"
   ],
   "tools": [
-    "runtimes/mlx-lm"
+    "runtimes/mlx-lm",
+    "training/mlx-lm"
   ],
   "funding": "Part of Apple.",
   "wikipedia": null,

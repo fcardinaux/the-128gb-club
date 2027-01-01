@@ -86,9 +86,9 @@
   },
   "appraisals": {
     "web": {
-      "searched": "2026-12-30",
-      "scope": "Released on 17.12.2026; comments since the release. Sources: Hacker News (first 20 of 96 search hits: four posts about the model, no user report), Hugging Face discussions (4 of 14 read), GitHub issues (first page of titles, 3 read), one published test. **Reddit not read**.",
-      "summary": "Remarkably small and fast, made for dictation. In the publisher's own benchmark (FLEURS, word error rate), it is behind larger open models in English (7.8 %, against 3.4 % for Qwen3-ASR-1.7B and 4.7 % for Whisper large-v3-turbo) and behind Apple Speech in English, French (8.8 % against 7.1 %) and German (7.7 % against 6.8 %); it does better than Apple and Google's on-device engines in most less common languages. Recent bugs: words lost after a pause or in fast speech.",
+      "searched": "2027-01-01",
+      "scope": "Released on 17.12.2026; comments since the release. Sources: Hacker News (first 20 of 96 search hits on 30.12.2026, then the 3 comments since: no user report), Hugging Face discussions (4 of 14 read), GitHub issues (first page of titles, 3 read), two published articles. **Reddit not read**.",
+      "summary": "Remarkably small and fast, made for dictation. In the publisher's own benchmark (FLEURS, word error rate), it is behind larger open models in English (7.8 %, against 3.4 % for Qwen3-ASR-1.7B and 4.7 % for Whisper large-v3-turbo) and behind Apple Speech in English, French (8.8 % against 7.1 %) and German (7.7 % against 6.8 %); it does better than Apple and Google's on-device engines in most less common languages. Results in English depend strongly on the recordings: good on parliamentary speeches, near the bottom on company earnings calls. Words lost in fast speech: corrected on 01.01.2027; words lost after a pause: still open on that date.",
       "feedback": "thin",
       "verdict": "About 35 MB per language pack, very fast; less accurate than larger models in English, young and still buggy"
     },
@@ -133,6 +133,19 @@
     },
     {
       "sentiment": "neutral",
+      "text": "Article reporting an evaluation by Artificial Analysis, in English: 3.3 % word errors on parliamentary speeches (VoxPopuli), ahead of 19 of 71 other models, but only one model does worse on company earnings calls (Earnings22) ([Martin Chen, 31.12.2026](https://www.remio.ai/articles/tinyasr-benchmark-reveals-a-speech-accuracy-gap)).",
+      "searched": "2027-01-01",
+      "refs": [
+        {
+          "url": "https://www.remio.ai/articles/tinyasr-benchmark-reveals-a-speech-accuracy-gap",
+          "site": "other",
+          "date": "2026-12-31",
+          "label": "Martin Chen"
+        }
+      ]
+    },
+    {
+      "sentiment": "neutral",
       "text": "Arabic, 15 recordings of one speaker: fast, with good voice detection, but English terms are written in Arabic letters ([SMSMy, 28.12.2026](https://huggingface.co/TelegramMessenger/TinyASR/discussions/5)).",
       "searched": "2026-12-30",
       "refs": [
@@ -146,8 +159,8 @@
     },
     {
       "sentiment": "negative",
-      "text": "In file mode, speech after a pause can be lost; seen on macOS and Debian ([m0nty81, 30.12.2026](https://github.com/dkaraush/tinyasr/issues/107)).",
-      "searched": "2026-12-30",
+      "text": "In file mode, speech after a pause can be lost; seen on macOS and Debian; still open on 01.01.2027, with a first correction for recordings that start without silence ([m0nty81, 30.12.2026](https://github.com/dkaraush/tinyasr/issues/107)).",
+      "searched": "2027-01-01",
       "refs": [
         {
           "url": "https://github.com/dkaraush/tinyasr/issues/107",
@@ -159,8 +172,8 @@
     },
     {
       "sentiment": "negative",
-      "text": "Fast speech: no words for long stretches with beam search, while the simpler greedy mode works; on an M-series Mac ([kessenma, 29.12.2026](https://github.com/dkaraush/tinyasr/issues/91)).",
-      "searched": "2026-12-30",
+      "text": "Fast speech: no words for long stretches with beam search, while the simpler greedy mode works; on an M-series Mac; closed on 01.01.2027 with a guard that keeps the greedy result ([kessenma, 29.12.2026](https://github.com/dkaraush/tinyasr/issues/91)).",
+      "searched": "2027-01-01",
       "refs": [
         {
           "url": "https://github.com/dkaraush/tinyasr/issues/91",

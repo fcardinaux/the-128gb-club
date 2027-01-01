@@ -1,0 +1,73 @@
+{
+  "id": "label-studio",
+  "kind": "training",
+  "name": "Label Studio",
+  "use": "Label training data by hand, in a web page served by one's own machine; prepares the data, does not train by itself",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0; a paid Enterprise version adds single sign-on, roles and assisted labelling"
+  },
+  "version": {
+    "text": "1.23.2",
+    "date": "2026-09-29"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux, Windows; Python 3.10 or later (README), Homebrew or Docker. Apple silicon: not stated"
+  },
+  "trains": {
+    "tags": [
+      "Language models",
+      "Image recognition",
+      "Video",
+      "Speech and sound",
+      "Time series"
+    ],
+    "text": "Labels text, images, video, sound and time series"
+  },
+  "methods": {
+    "tags": [
+      "Data labelling"
+    ],
+    "text": "Data labelling. A separate server (ML backend) can connect a model, to propose labels or to start its training"
+  },
+  "frameworks": {
+    "tags": [],
+    "text": "Not tied to a framework: exports the labels, to the COCO and YOLO formats among others"
+  },
+  "maintainers": "HumanSignal; repository created on 19.06.2019, about 29,000 stars on 01.01.2027",
+  "funding": "30 million dollars raised by HumanSignal ([about](https://humansignal.com/about/))",
+  "data": "Usage data sent by default; switched off with `COLLECT_ANALYTICS=0`. Also checks for a new version by default (`LATEST_VERSION_CHECK`). The labelled data stays on the machine that runs the server",
+  "advisories": "At least 15, all published in 2026 among those read, two of them critical (corrected in 1.23.1); the latest, of 29.09.2026, are corrected in 1.23.2",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/HumanSignal/label-studio"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/HumanSignal/label-studio/releases"
+    },
+    {
+      "label": "installation",
+      "url": "https://labelstud.io/guide/install.html"
+    },
+    {
+      "label": "ML backend",
+      "url": "https://labelstud.io/guide/ml.html"
+    },
+    {
+      "label": "default settings",
+      "url": "https://github.com/HumanSignal/label-studio/blob/develop/label_studio/core/settings/base.py"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/HumanSignal/label-studio/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

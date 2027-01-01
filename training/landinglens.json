@@ -1,0 +1,82 @@
+{
+  "id": "landinglens",
+  "kind": "training",
+  "name": "LandingLens (commercial online service)",
+  "use": "Label images and train a vision model on them, in the browser. Training takes place on the publisher's servers, not on one's own machine",
+  "licence": {
+    "class": "other",
+    "text": "Commercial service, not open source (the Python client is MIT). Free plan: 1,000 credits a month, one credit per image for a fast training or a prediction; downloaded models for non-commercial use only. Enterprise plan: price on request"
+  },
+  "version": {
+    "text": "Online service; latest release note",
+    "date": "2026-11-23"
+  },
+  "platforms": {
+    "tags": [],
+    "text": "Browser for labelling and training. A trained model can be downloaded and run locally: with Docker on Linux, Windows and macOS (Apple silicon included), or with the LandingEdge application on Windows and Linux. Training on one's own machine: not found"
+  },
+  "trains": {
+    "tags": [
+      "Image recognition"
+    ],
+    "text": "Object detection, classification, segmentation, anomaly detection"
+  },
+  "methods": {
+    "tags": [
+      "Data labelling",
+      "Full training or fine-tuning"
+    ],
+    "text": "Data labelling, then training on the labelled images"
+  },
+  "frameworks": {
+    "tags": [],
+    "text": "Chosen by the service; trained models are downloaded as ONNX"
+  },
+  "maintainers": "Landing AI, founded by Andrew Ng",
+  "funding": "57 million dollars in a Series A led by McRock Capital (November 2021), according to Wikipedia",
+  "data": "Images are sent to the service; a version inside a customer's Snowflake account also exists. The terms let the publisher use customer content to operate and improve its services",
+  "advisories": "Not found. The publisher announces a SOC 2 Type II audit that covers LandingLens",
+  "sources": [
+    {
+      "label": "product page",
+      "url": "https://landing.ai/landinglens"
+    },
+    {
+      "label": "project types",
+      "url": "https://landinglens.docs.landing.ai/project-types"
+    },
+    {
+      "label": "plans",
+      "url": "https://landinglens.docs.landing.ai/plans"
+    },
+    {
+      "label": "training",
+      "url": "https://landinglens.docs.landing.ai/train-models"
+    },
+    {
+      "label": "model download",
+      "url": "https://landinglens.docs.landing.ai/download-models"
+    },
+    {
+      "label": "Docker",
+      "url": "https://landinglens.docs.landing.ai/landingedge/docker-deploy"
+    },
+    {
+      "label": "release notes",
+      "url": "https://landinglens.docs.landing.ai/landinglens-release-notes"
+    },
+    {
+      "label": "terms",
+      "url": "https://landing.ai/terms-of-service"
+    },
+    {
+      "label": "trust center",
+      "url": "https://trust.landing.ai/"
+    },
+    {
+      "label": "Andrew Ng on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    }
+  ],
+  "checked": "2027-01-01"
+}

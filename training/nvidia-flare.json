@@ -1,0 +1,80 @@
+{
+  "id": "nvidia-flare",
+  "kind": "training",
+  "name": "NVIDIA FLARE",
+  "command": "nvflare",
+  "use": "Federated learning: several organisations train or fine-tune one shared model, each on its own servers. The data stays on each site; only model updates are exchanged. A simulator runs a whole job with several virtual sites on one machine",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0; the repository also holds a CC BY 4.0 licence file"
+  },
+  "version": {
+    "text": "2.9.2 (2.10.0rc1 in test)",
+    "date": "2026-12-22"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux"
+    ],
+    "text": "Linux and macOS, Python 3.11 to 3.15. On macOS, homomorphic encryption (TenSEAL) and private set intersection are not available. No GPU needed for the first example. Apple GPU (MPS): not found"
+  },
+  "trains": {
+    "tags": [
+      "Language models",
+      "Image recognition",
+      "Tables"
+    ],
+    "text": "Any kind of model, through the framework chosen. Official examples: image classification, medical images, tables, language models, graphs"
+  },
+  "methods": {
+    "tags": [
+      "LoRA or QLoRA",
+      "Full training or fine-tuning",
+      "Federated learning"
+    ],
+    "text": "Federated learning. For language models: full or partial fine-tuning, and adapters (LoRA)"
+  },
+  "frameworks": {
+    "tags": [
+      "PyTorch",
+      "TensorFlow",
+      "JAX",
+      "scikit-learn",
+      "XGBoost",
+      "Hugging Face"
+    ],
+    "text": "PyTorch, TensorFlow, JAX, scikit-learn, XGBoost, Hugging Face, NVIDIA NeMo, Flower; others through its Python interface. Language models: with Hugging Face Transformers and NeMo. MLX: not found"
+  },
+  "maintainers": "NVIDIA; repository created on 23.07.2021, about 1,100 stars on 01.01.2027",
+  "funding": "NVIDIA",
+  "data": "Sites exchange model updates, not the raw data. Differential privacy, homomorphic encryption and confidential computing are options to set up; the README says that the privacy of an application still depends on its design, policies, data and validation. Telemetry: not found",
+  "advisories": "4, all from 2022: three critical (unsafe reading of data, CVE-2022-31604, CVE-2022-31605, CVE-2022-34668) and one high (CVE-2022-21822); corrected in 2.1.4 or earlier. The release notes of 22.12.2026 also announce security corrections",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/NVIDIA/NVFlare"
+    },
+    {
+      "label": "release 2.9.2",
+      "url": "https://github.com/NVIDIA/NVFlare/releases/tag/2.9.2"
+    },
+    {
+      "label": "installation",
+      "url": "https://nvflare.readthedocs.io/en/main/installation.html"
+    },
+    {
+      "label": "fine-tuning of language models",
+      "url": "https://nvflare.readthedocs.io/en/main/programming_guide/llm_fine_tuning.html"
+    },
+    {
+      "label": "examples",
+      "url": "https://github.com/NVIDIA/NVFlare/tree/main/examples"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/NVIDIA/NVFlare/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}
