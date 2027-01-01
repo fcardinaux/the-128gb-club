@@ -1,0 +1,67 @@
+{
+  "id": "build123d",
+  "kind": "companion",
+  "name": "build123d",
+  "use": "CAD parts written in Python, with exact solids",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "0.15.0, announced as the last one before 1.0",
+    "date": "2026-12-18"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "Python 3.12 or later, any system according to the package. Apple silicon: not stated"
+  },
+  "domains": {
+    "tags": [
+      "CAD and 3D printing"
+    ],
+    "text": "Exact solids (B-rep, Open CASCADE engine), in 2D and 3D"
+  },
+  "control": {
+    "tags": [
+      "Python"
+    ],
+    "text": "Python library; the picture comes from a separate viewer, in the browser or in VS Code. MCP server: not found"
+  },
+  "files": {
+    "tags": [
+      "STL",
+      "STEP",
+      "3MF",
+      "GLB",
+      "DXF"
+    ],
+    "text": "STEP, STL, 3MF, glTF, DXF; imports STEP and SVG"
+  },
+  "maintainers": "`gumyr`, `jdegenstein` and contributors; repository created on 05.07.2022, about 4,400 stars on 01.01.2027",
+  "funding": "Sponsors",
+  "data": "Telemetry: not found. A script is ordinary Python, without confinement",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/build123d/build123d"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/build123d/build123d/releases"
+    },
+    {
+      "label": "package",
+      "url": "https://pypi.org/project/build123d/"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/build123d/build123d/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

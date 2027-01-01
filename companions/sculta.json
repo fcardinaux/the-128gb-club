@@ -1,0 +1,77 @@
+{
+  "id": "sculta",
+  "kind": "companion",
+  "name": "Sculta",
+  "command": "sculta",
+  "use": "Small 3D modelling engine written in Rust for AI agents: a few lines of script give a part, a preview picture and a check for defects",
+  "licence": {
+    "class": "MIT",
+    "text": "MIT since version 0.6.0 (28.12.2026); GPL-3.0 or later before"
+  },
+  "version": {
+    "text": "0.6.0",
+    "date": "2026-12-28"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS (Apple silicon and Intel), Linux, Windows; no graphics card needed"
+  },
+  "domains": {
+    "tags": [
+      "CAD and 3D printing"
+    ],
+    "text": "Parts, enclosures, simple objects with materials. No animation, rigging or realistic rendering: left to other projects of the same author"
+  },
+  "control": {
+    "tags": [
+      "Own script language",
+      "Command line",
+      "Official MCP server"
+    ],
+    "text": "Own short language (Sculta-Pipe), command line, MCP server with four tools, instruction file (skill) for agents"
+  },
+  "files": {
+    "tags": [
+      "STL",
+      "STEP",
+      "3MF",
+      "GLB",
+      "OBJ",
+      "USD",
+      "DXF",
+      "SVG"
+    ],
+    "text": "GLB, glTF, STL, OBJ, 3MF, STEP, USD, PLY, DXF, SVG and others. FBX and .blend need Blender"
+  },
+  "maintainers": "`wrong-nebula` (about 70% of the commits); pull requests are not accepted. Repository created on 02.12.2026, about 43,500 stars on 01.01.2027",
+  "funding": "Not found",
+  "data": "Telemetry: not found. Limits on file access are options to set: `--root` for the MCP server, `--no-fs` for the command line. The README warns that sites such as sculta.cc do not belong to the project",
+  "advisories": "None. Open reports on 01.01.2027: a twisted shape with a wrong volume that passes the strict check ([#989](https://github.com/wrong-nebula/sculta/issues/989)), rounded rims exported as flat facets in STEP ([#997](https://github.com/wrong-nebula/sculta/issues/997)). The project's [own comparison](https://github.com/wrong-nebula/sculta/blob/main/docs/BENCHMARKS.md) with Blender's Python covers six small parts: 67% against 55% of success at the first try, 95.5% against 79.1% within three; not checked independently",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/wrong-nebula/sculta/releases"
+    },
+    {
+      "label": "security",
+      "url": "https://github.com/wrong-nebula/sculta/blob/main/SECURITY.md"
+    },
+    {
+      "label": "benchmarks",
+      "url": "https://github.com/wrong-nebula/sculta/blob/main/docs/BENCHMARKS.md"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/wrong-nebula/sculta/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

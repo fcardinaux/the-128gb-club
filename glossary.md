@@ -67,6 +67,9 @@ The translation columns are left empty when the English term is used as is in th
 | NOTICE file | File that lists the authors and original licences of the work a repository is derived from. | fichier NOTICE | NOTICE-Datei | file NOTICE |
 | NPZ (`.npz`) | NumPy archive of arrays; data only if loaded without `allow_pickle`. | | | |
 | ONNX | Open format for exchanging models between frameworks. | | | |
+| B-rep (boundary representation) | Solid described by its exact faces and edges, as in CAD software; a mesh only approaches curves with small flat facets. | représentation par les bords | Begrenzungsflächenmodell | rappresentazione per contorni |
+| Mesh | 3D object made of small flat facets, as in games and 3D printing. | maillage | Polygonnetz | mesh, maglia poligonale |
+| STEP, STL | 3D files: STEP keeps the exact solids (CAD, machining); STL only holds facets (3D printing). | | | |
 | Pickle (`.bin`, `.pt`, `.pth`, `.ckpt`, `.pkl`) | Python format that can run code when loaded, hence a security risk. Prefer safetensors or GGUF. | | | |
 | PTQ (post-training quantisation) | Quantisation applied after training, without retraining. | quantification après entraînement | Quantisierung nach dem Training | quantizzazione post-addestramento |
 | Q8_0, Q4_K_M, Q4K | GGUF quantisation levels: the number is the bits per weight; K = "k-quant" method. | | | |
@@ -137,6 +140,7 @@ The translation columns are left empty when the English term is used as is in th
 | DwarfStar (`antirez/ds4`) | Runtime by antirez for a short list of models (DeepSeek V4 and others), on Apple silicon, DGX Spark and Strix Halo. | | | |
 | Flower (`flwr`) | Open-source software for federated learning, of Flower Labs ([record](training/flower.json)). | | | |
 | NVIDIA FLARE | NVIDIA's open-source software for federated learning ([record](training/nvidia-flare.json)). | | | |
+| Blender, OpenSCAD, CadQuery, build123d, Sculta | 3D software that a model can drive by script ([records](companions.md)). | | | |
 | FluidSynth | Plays MIDI with a SoundFont. | | | |
 | Goose | Open-source agent that runs on your machine and uses MCP tools. | | | |
 | Hermes Agent | Open-source personal assistant agent; hermes-webui is a web interface for it. | | | |

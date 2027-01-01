@@ -1,0 +1,72 @@
+{
+  "id": "cadquery",
+  "kind": "companion",
+  "name": "CadQuery",
+  "use": "CAD parts written in Python, with exact solids",
+  "licence": {
+    "class": "Apache 2.0",
+    "text": "Apache 2.0"
+  },
+  "version": {
+    "text": "2.8.0",
+    "date": "2026-06-20"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux, Windows; Python 3.11 or later; conda advised rather than pip. Apple silicon: not stated"
+  },
+  "domains": {
+    "tags": [
+      "CAD and 3D printing"
+    ],
+    "text": "Exact solids (B-rep, Open CASCADE engine), assemblies"
+  },
+  "control": {
+    "tags": [
+      "Python"
+    ],
+    "text": "Python library. MCP server: not found"
+  },
+  "files": {
+    "tags": [
+      "STL",
+      "STEP",
+      "3MF",
+      "GLB",
+      "DXF",
+      "SVG"
+    ],
+    "text": "STEP, STL, 3MF, glTF/GLB (assemblies), DXF, SVG and others; imports STEP and DXF"
+  },
+  "maintainers": "David Cowden (first author), Adam Urbańczyk, Jeremy Wright and contributors; repository created on 28.10.2018, about 6,500 stars on 01.01.2027",
+  "funding": "Sponsors; consulting by the main maintainers",
+  "data": "Telemetry: not found. A script is ordinary Python, without confinement",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "repository",
+      "url": "https://github.com/CadQuery/cadquery"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/CadQuery/cadquery/releases"
+    },
+    {
+      "label": "installation",
+      "url": "https://cadquery.readthedocs.io/en/latest/installation.html"
+    },
+    {
+      "label": "import and export",
+      "url": "https://cadquery.readthedocs.io/en/latest/importexport.html"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/CadQuery/cadquery/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

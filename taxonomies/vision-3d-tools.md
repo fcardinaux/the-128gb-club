@@ -148,7 +148,7 @@ Documented: MapAnything (Apache variant).
 | nerfstudio | Apache 2.0 | 29.07.2025 | Partial (splatfacto failed) | Slowing |
 | gsplat | Apache 2.0 | 19.09.2026 | **No** (CUDA only) | Not for a Mac |
 
-Blender 5.3 added Gaussian-splat support (November 2026). Excluded: INRIA gaussian-splatting (non-commercial).
+Blender 5.3 added Gaussian-splat support (November 2026). 3D software that a language model can drive (Blender, CAD by script): [`companions.md`](../companions.md). Excluded: INRIA gaussian-splatting (non-commercial).
 
 ### 8. Image-to-3D generation
 

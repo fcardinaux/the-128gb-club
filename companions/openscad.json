@@ -1,0 +1,71 @@
+{
+  "id": "openscad",
+  "kind": "companion",
+  "name": "OpenSCAD",
+  "command": "openscad",
+  "use": "Solid parts described by a script: simple shapes added, cut and extruded",
+  "licence": {
+    "class": "other",
+    "text": "GPL-2.0"
+  },
+  "version": {
+    "text": "2021.01; test versions since, the latest 2026.12-RC2 of 01.01.2027",
+    "date": "2021-02-07"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Linux, Windows. On a Mac, the stable version is for Intel; the test versions also run natively on Apple silicon (macOS 12 or later)"
+  },
+  "domains": {
+    "tags": [
+      "CAD and 3D printing"
+    ],
+    "text": "Parts made of simple solids; no exact curved surfaces as in CAD software"
+  },
+  "control": {
+    "tags": [
+      "Own script language",
+      "Command line",
+      "Third-party MCP server"
+    ],
+    "text": "Own language; command line with export and animation options. MCP: only a third-party server, listed on the project's site"
+  },
+  "files": {
+    "tags": [
+      "STL",
+      "3MF"
+    ],
+    "text": "STL, OFF, 3MF. STEP: not found"
+  },
+  "maintainers": "Marius Kintel and contributors; about 11,100 stars on 01.01.2027",
+  "funding": "Donations (Open Collective)",
+  "data": "Telemetry: not found",
+  "advisories": "None",
+  "sources": [
+    {
+      "label": "site",
+      "url": "https://openscad.org/"
+    },
+    {
+      "label": "about",
+      "url": "https://openscad.org/about.html"
+    },
+    {
+      "label": "downloads",
+      "url": "https://openscad.org/downloads.html"
+    },
+    {
+      "label": "releases",
+      "url": "https://github.com/openscad/openscad/releases"
+    },
+    {
+      "label": "advisories",
+      "url": "https://github.com/openscad/openscad/security/advisories"
+    }
+  ],
+  "checked": "2027-01-01"
+}

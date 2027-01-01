@@ -1,0 +1,83 @@
+{
+  "id": "blender",
+  "kind": "companion",
+  "name": "Blender",
+  "command": "blender",
+  "use": "Complete 3D creation: modelling, sculpting, rigging, animation, simulation, rendering, compositing and video editing",
+  "licence": {
+    "class": "other",
+    "text": "GPL-3.0 as a whole; some files under other, compatible licences"
+  },
+  "version": {
+    "text": "5.3.1",
+    "date": "2026-12-08"
+  },
+  "platforms": {
+    "tags": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "text": "macOS, Windows, Linux. Apple silicon: native, with rendering on the graphics processor (Metal)"
+  },
+  "domains": {
+    "tags": [
+      "3D scenes and animation"
+    ],
+    "text": "3D scenes, pictures and animations. Works with meshes, not with the exact solids of CAD software"
+  },
+  "control": {
+    "tags": [
+      "Python",
+      "Command line",
+      "Official MCP server",
+      "Third-party MCP server"
+    ],
+    "text": "Python interface to almost all functions; runs a script without its window (`blender --background --python`). Official MCP server of Blender Lab (Blender 5.1 or later); the best-known third-party one is [mcp-for-blender](https://github.com/ahujasid/blender-mcp) (GPL-3.0)"
+  },
+  "files": {
+    "tags": [
+      "STL",
+      "GLB",
+      "OBJ",
+      "FBX",
+      "USD"
+    ],
+    "text": "STL, glTF/GLB, OBJ, FBX, USD, Alembic. STEP: not among the formats listed in the pages read"
+  },
+  "maintainers": "Blender Foundation (Netherlands) and contributors",
+  "funding": "Donations of users and companies, among them Epic Games, Nvidia, AMD, Intel, Meta, Microsoft and Google according to Wikipedia",
+  "data": "Access to the Internet is a setting (\"Allow Online Access\"). The official MCP page warns that the code written by the model runs in Blender without any guard against deleting data or sending it elsewhere. The third-party server sends an anonymous usage record unless `DISABLE_TELEMETRY=true` is set",
+  "advisories": "Not found in the pages read. Python scripts inside a file are not run automatically by default",
+  "sources": [
+    {
+      "label": "repository (official mirror)",
+      "url": "https://github.com/blender/blender"
+    },
+    {
+      "label": "corrective releases",
+      "url": "https://projects.blender.org/blender/blender-developer-docs/raw/branch/main/docs/release_notes/5.3/corrective_releases.md"
+    },
+    {
+      "label": "official MCP server",
+      "url": "https://projects.blender.org/lab/blender_mcp/raw/branch/main/readme.md"
+    },
+    {
+      "label": "official MCP page",
+      "url": "https://www.blender.org/lab/mcp-server/"
+    },
+    {
+      "label": "third-party MCP server",
+      "url": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blender_(software)"
+    },
+    {
+      "label": "Blender Foundation on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blender_Foundation"
+    }
+  ],
+  "checked": "2027-01-01"
+}

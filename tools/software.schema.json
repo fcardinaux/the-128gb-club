@@ -2,13 +2,13 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "software.schema.json",
   "title": "Software record",
-  "description": "One runtime, one agent or one training tool: facts read in its official pages. One file per tool in runtimes/, agents/ or training/. Texts may contain Markdown links and `code`; tags are what a reader can filter on.",
+  "description": "One runtime, one agent, one training tool or one companion tool: facts read in its official pages. One file per tool in runtimes/, agents/, training/ or companions/. Texts may contain Markdown links and `code`; tags are what a reader can filter on.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "kind", "name", "use", "licence", "version", "platforms", "maintainers", "funding", "data", "advisories", "sources", "checked"],
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$", "description": "Same as the file name without .json" },
-    "kind": { "enum": ["runtime", "agent", "training"] },
+    "kind": { "enum": ["runtime", "agent", "training", "companion"] },
     "name": { "type": "string", "minLength": 1 },
     "command": { "type": "string", "description": "Command name, when it differs from the name" },
     "use": { "$ref": "#/$defs/text", "description": "What it is for" },
@@ -75,6 +75,30 @@
         "text": { "$ref": "#/$defs/text" }
       }
     },
+    "domains": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Companion tools only: what it is used for",
+      "properties": {
+        "tags": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["3D scenes and animation", "CAD and 3D printing"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "control": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Companion tools only: ways for a model or an agent to drive it",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["Python", "Own script language", "Command line", "Official MCP server", "Third-party MCP server"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
+    "files": {
+      "type": "object", "additionalProperties": false, "required": ["tags", "text"],
+      "description": "Companion tools only: file formats it exports without another program",
+      "properties": {
+        "tags": { "type": "array", "uniqueItems": true, "items": { "enum": ["STL", "STEP", "3MF", "GLB", "OBJ", "FBX", "USD", "DXF", "SVG"] } },
+        "text": { "$ref": "#/$defs/text" }
+      }
+    },
     "maintainers": { "$ref": "#/$defs/text" },
     "funding": { "$ref": "#/$defs/text" },
     "data": { "$ref": "#/$defs/text", "description": "What it downloads or sends" },
@@ -93,15 +117,19 @@
   "allOf": [
     {
       "if": { "properties": { "kind": { "const": "runtime" } } },
-      "then": { "required": ["formats"], "properties": { "uses": false, "local_models": false, "frameworks": false, "methods": false, "trains": false } }
+      "then": { "required": ["formats"], "properties": { "uses": false, "local_models": false, "frameworks": false, "methods": false, "trains": false, "domains": false, "control": false, "files": false } }
     },
     {
       "if": { "properties": { "kind": { "const": "agent" } } },
-      "then": { "required": ["uses", "local_models"], "properties": { "formats": false, "speeds": false, "frameworks": false, "methods": false, "trains": false } }
+      "then": { "required": ["uses", "local_models"], "properties": { "formats": false, "speeds": false, "frameworks": false, "methods": false, "trains": false, "domains": false, "control": false, "files": false } }
     },
     {
       "if": { "properties": { "kind": { "const": "training" } } },
-      "then": { "required": ["trains", "methods", "frameworks"], "properties": { "uses": false, "local_models": false, "formats": false, "speeds": false } }
+      "then": { "required": ["trains", "methods", "frameworks"], "properties": { "uses": false, "local_models": false, "formats": false, "speeds": false, "domains": false, "control": false, "files": false } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "companion" } } },
+      "then": { "required": ["domains", "control", "files"], "properties": { "uses": false, "local_models": false, "formats": false, "speeds": false, "trains": false, "methods": false, "frameworks": false } }
     }
   ],
   "$defs": {
