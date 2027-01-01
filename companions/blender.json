@@ -33,7 +33,7 @@
       "Official MCP server",
       "Third-party MCP server"
     ],
-    "text": "Python interface to almost all functions; runs a script without its window (`blender --background --python`). Official MCP server of Blender Lab (Blender 5.1 or later); the best-known third-party one is [mcp-for-blender](https://github.com/ahujasid/blender-mcp) (GPL-3.0)"
+    "text": "Python interface to almost all functions; runs a script without its window (`blender --background --python`). Official MCP server of Blender Lab (version 1.0.2, GPL-3.0 or later, Blender 5.1 or later): runs Python, reads the scene, renders, searches the documentation; screenshots need Blender's window; the best-known third-party one is [mcp-for-blender](https://github.com/ahujasid/blender-mcp) (GPL-3.0)"
   },
   "files": {
     "tags": [
