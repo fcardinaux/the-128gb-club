@@ -27,6 +27,7 @@ The translation columns are left empty when the English term is used as is in th
 | KV cache | Memory used to keep the context during generation; grows with the context length. | cache KV | KV-Cache | cache KV |
 | LLM (large language model) | A model that reads and writes text. | grand modèle de langage | großes Sprachmodell | modello linguistico di grandi dimensioni |
 | LoRA | A small add-on file that adapts a base model (often used for image models); also called an adapter. | adaptateur LoRA | LoRA-Adapter | adattatore LoRA |
+| QLoRA | LoRA on a quantised model: needs much less memory for the training. | | | |
 | MCP (Model Context Protocol) | Standard format to connect tools and data sources to agents. | | | |
 | Model | A trained neural network: its architecture plus its weights. | modèle | Modell | modello |
 | MoE (mixture of experts) | Only a few "experts" are active per token, e.g. 35B-A3B = 35B total, 3B active. Fast for its size, but all of it must fit in memory. | mélange d'experts | Mixture of Experts | miscela di esperti |
